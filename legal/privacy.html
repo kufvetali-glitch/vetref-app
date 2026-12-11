@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سياسة الخصوصية · Privacy Policy — VetRef</title><style>body{font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;max-width:860px;margin:0 auto;padding:24px 18px 60px;line-height:1.75;color:#1c1e21;background:#f7f9fc}
+header{display:flex;align-items:center;gap:12px;border-bottom:3px solid #0F6B6B;padding-bottom:12px;margin-bottom:20px}
+header .logo{width:44px;height:44px;border-radius:12px;background:#0F6B6B;color:#fff;display:grid;place-items:center;font-weight:700;font-size:22px;flex:none}
+h1{font-size:1.5rem;margin:0}h2{color:#0F6B6B;font-size:1.15rem;margin-top:28px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;background:#fff;display:block;overflow-x:auto}th,td{border:1px solid #dde3ea;padding:6px 8px;vertical-align:top}th{background:#eef4ff}
+blockquote{background:#fff8e1;border-inline-start:4px solid #f5b400;margin:0;padding:8px 14px}
+section{background:#fff;border-radius:14px;padding:8px 22px 18px;margin:18px 0;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+nav a{margin-inline-end:14px;color:#0F6B6B}.btn{display:inline-block;background:#0F6B6B;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+p,li,blockquote{max-inline-size:58ch;text-wrap:pretty}h1,h2{text-wrap:balance}@media (prefers-color-scheme:dark){body{background:#121417;color:#e4e6eb}section,table{background:#1c1f24}th{background:#1f2a3b}td,th{border-color:#333}blockquote{background:#2a2410}h2,nav a,a{color:#5CC9C0}header{border-bottom-color:#5CC9C0}}</style></head><body><header><div class="logo">V</div><div><h1>سياسة الخصوصية · Privacy Policy — VetRef</h1><nav><a href="privacy.html">الخصوصية · Privacy</a><a href="terms.html">الشروط · Terms</a><a href="delete-account.html">حذف الحساب · Delete account</a></nav></div></header><section dir="rtl" lang="ar"><h1>سياسة الخصوصية — تطبيق «المرجع الطبي البيطري» (VetRef)</h1>
+<blockquote>
+<p>كُتبت هذه السياسة من سلوك التطبيق الفعلي في الإصدار 1.6.0 (معرّف الحزمة <code>com.vetref.app</code>)، وليست نصاً عاماً.</p>
+</blockquote>
+<ul>
+<li><strong>آخر تحديث:</strong> 11 ديسمبر 2026</li>
+<li><strong>الجهة المسؤولة عن التطبيق:</strong> د. علي كريم</li>
+<li><strong>البريد للتواصل وطلبات الخصوصية وحذف الحساب:</strong> kufvetali@gmail.com</li>
+<li><strong>الدولة:</strong> العراق</li>
+</ul>
+<h2>1. لمن هذا التطبيق</h2>
+<p>التطبيق مرجع علمي للأطباء البيطريين. لا يُسمح بالحساب إلا بعد التحقق من هوية الطبيب البيطري وموافقة الإدارة.
+التطبيق غير موجَّه للأطفال.</p>
+<h2>2. البيانات التي نجمعها، ولماذا</h2>
+<table>
+<thead>
+<tr>
+<th>البيانات</th>
+<th>متى تُجمع</th>
+<th>لماذا</th>
+<th>أين تُحفظ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الاسم الكامل والبريد الإلكتروني</td>
+<td>عند إنشاء الحساب</td>
+<td>تسجيل الدخول، والتواصل، ومراجعة الطلب</td>
+<td>خادم Supabase (قاعدة بيانات الحساب)</td>
+</tr>
+<tr>
+<td>كلمة المرور</td>
+<td>عند إنشاء الحساب</td>
+<td>تسجيل الدخول</td>
+<td>Supabase Auth، مشفّرة (hash) ولا يراها أحد</td>
+</tr>
+<tr>
+<td>صورة هوية/إجازة مزاولة المهنة</td>
+<td>عند طلب الحساب</td>
+<td>التحقق من أن صاحب الحساب طبيب بيطري</td>
+<td>مخزن خاص (vet-ids) على Supabase، لا يراها إلا صاحبها والمدير</td>
+</tr>
+<tr>
+<td>حالة الحساب والصلاحية (قيد المراجعة/مقبول/مرفوض) وسبب الرفض</td>
+<td>عند مراجعة المدير</td>
+<td>إدارة الوصول</td>
+<td>Supabase</td>
+</tr>
+<tr>
+<td>الاشتراك (نوع الخطة وتاريخ الانتهاء) وإثبات الشراء من Google Play</td>
+<td>عند الاشتراك</td>
+<td>تفعيل الاشتراك</td>
+<td>Supabase. لا نستلم بيانات بطاقة الدفع أبداً؛ الدفع يتم داخل Google Play</td>
+</tr>
+<tr>
+<td>عنوان IP والبريد عند محاولة التسجيل</td>
+<td>عند إنشاء حساب</td>
+<td>الحد من التسجيل المزعج (10 محاولات للعنوان و5 للبريد في الساعة)</td>
+<td>Supabase، يُحذف تلقائياً بعد يوم تقريباً</td>
+</tr>
+<tr>
+<td>عدد مرات تحليل الذكاء الاصطناعي ووقتها</td>
+<td>عند استخدام «تحليل الحالة بالذكاء الاصطناعي»</td>
+<td>الحد اليومي (20 تحليلاً)</td>
+<td>Supabase</td>
+</tr>
+<tr>
+<td>صور الحالة ونص الأعراض المرسلة للتحليل</td>
+<td>فقط عندما تضغط زر التحليل بنفسك</td>
+<td>إرجاع تشخيص تفريقي مقترح</td>
+<td>تُرسل إلى خدمة الذكاء الاصطناعي (انظر 4) ولا نحفظها على خادمنا</td>
+</tr>
+<tr>
+<td>المفضلة والملاحظات والحسابات المحفوظة</td>
+<td>عند استخدامك للتطبيق</td>
+<td>ميزاتك الشخصية</td>
+<td><strong>على هاتفك فقط</strong> (قاعدة بيانات محلية). تُرفع إلى Supabase فقط إن فعّلت «المزامنة السحابية» بنفسك</td>
+</tr>
+<tr>
+<td>الصور والفيديوهات التي يضيفها المدير للأمراض والحالات</td>
+<td>عند الإضافة من الإدارة</td>
+<td>محتوى علمي يراه كل المستخدمين</td>
+<td>مخزن عام على Supabase</td>
+</tr>
+</tbody>
+</table>
+<p><strong>لا نجمع:</strong> الموقع الجغرافي، جهات الاتصال، الصور من المعرض إلا التي تختارها أنت، معرّف الإعلانات، سجل التصفح.
+<strong>لا يحتوي التطبيق على إعلانات ولا على أدوات تتبّع أو تحليلات تسويقية.</strong>
+الصلاحية الوحيدة التي يطلبها التطبيق من نظام أندرويد هي الإنترنت (وصلاحية الدفع من Google Play).</p>
+<h2>3. لا نبيع بياناتك</h2>
+<p>لا نبيع البيانات الشخصية ولا نؤجرها ولا نشاركها لأغراض إعلانية.</p>
+<h2>4. خدمات خارجية يتصل بها التطبيق</h2>
+<table>
+<thead>
+<tr>
+<th>الخدمة</th>
+<th>ما يُرسل إليها</th>
+<th>متى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase (استضافة الحسابات وقاعدة البيانات والتخزين)</td>
+<td>بيانات الحساب المذكورة أعلاه</td>
+<td>عند تسجيل الدخول والاستخدام</td>
+</tr>
+<tr>
+<td>OpenAI ChatGPT</td>
+<td>صور الحالة ونص الأعراض والنوع الحيواني فقط، بلا اسمك أو بريدك</td>
+<td>عند ضغطك زر «تحليل بالذكاء الاصطناعي»</td>
+</tr>
+<tr>
+<td>Anthropic Claude (احتياطي)</td>
+<td>نفس بيانات الحالة</td>
+<td>فقط إذا تعذّر ChatGPT وكان المفتاح مفعّلاً على الخادم</td>
+</tr>
+<tr>
+<td>Google Play (الفوترة)</td>
+<td>عملية الشراء</td>
+<td>عند الاشتراك</td>
+</tr>
+<tr>
+<td>Google Translate وMyMemory</td>
+<td>النص العلمي المعروض المطلوب ترجمته (لا بيانات شخصية)</td>
+<td>عند ضغط زر الترجمة</td>
+</tr>
+<tr>
+<td>Europe PMC</td>
+<td>كلمات البحث العلمي</td>
+<td>عند البحث في المصادر الأكاديمية</td>
+</tr>
+<tr>
+<td>YouTube</td>
+<td>طلب صورة مصغّرة لفيديو أضافه المدير</td>
+<td>عند عرض فيديو مرتبط</td>
+</tr>
+<tr>
+<td>GitHub Pages</td>
+<td>تحميل نسخة الويب/الآيفون</td>
+<td>عند فتح نسخة الويب</td>
+</tr>
+<tr>
+<td>Google Firebase Cloud Messaging (إشعارات الهاتف)</td>
+<td>رمز إشعار خاص بالجهاز (لا يحوي اسمك أو بريدك)، يُحفظ مرتبطاً بحسابك لإيصال إشعارات الإدارة</td>
+<td>إذا سمحت بالإشعارات؛ يُحذف عند تسجيل الخروج</td>
+</tr>
+<tr>
+<td>Google AdSense (الموقع) وGoogle AdMob (تطبيق الأندرويد)</td>
+<td>عند تشغيل الإعلانات فقط: قد تستخدم Google ملفات تعريف الارتباط أو معرّف الإعلانات في الجهاز لعرض الإعلانات وقياسها، وفق <a href="https://policies.google.com/technologies/ads">سياسة Google للإعلانات</a></td>
+<td>عند عرض مكان إعلان (لا تُعرض للأدمن، ويمكن للإدارة إيقافها)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>تنبيه مهم عن تحليل الذكاء الاصطناعي:</strong> يُرسَل ما تختاره للتحليل إلى واجهة OpenAI البرمجية (ChatGPT). حسب سياسة OpenAI لا تُستخدم بيانات الواجهة البرمجية لتدريب نماذجها افتراضياً، وقد تحتفظ بها مدة أقصاها 30 يوماً لمراقبة إساءة الاستخدام ثم تُحذف. مع ذلك <strong>لا ترسل</strong> صوراً تُظهر وجوه أشخاص، أو أسماء مالكي الحيوانات، أو أي بيانات شخصية. أرسل صور الحيوان والفحوص فقط.</p>
+<h2>5. مدة الاحتفاظ</h2>
+<ul>
+<li>بيانات الحساب وصورة الهوية: ما دام الحساب موجوداً، وتُحذف عند حذف الحساب.</li>
+<li>سجل محاولات التسجيل: يُحذف تلقائياً بعد يوم تقريباً.</li>
+<li>البيانات المحلية: تبقى على هاتفك إلى أن تحذفها أو تحذف التطبيق.</li>
+</ul>
+<h2>6. حذف الحساب</h2>
+<ul>
+<li>من داخل التطبيق: <strong>الحساب ← حذف حسابي نهائياً</strong>، ثم اكتب كلمة «حذف» للتأكيد.
+  يُحذف فوراً: تسجيل الدخول، والملف الشخصي، وصورة الهوية، والاشتراك، والبيانات المتزامنة، وسجل استخدام الذكاء الاصطناعي، وسجل محاولات التسجيل.</li>
+<li>من خارج التطبيق: راسلنا على البريد أعلاه من نفس بريد الحساب، أو استخدم صفحة طلب الحذف. ننفّذ الطلب خلال 30 يوماً كحد أقصى.</li>
+<li>المحتوى العلمي الذي نشره المدير يبقى في المرجع دون ربطه باسمه.</li>
+</ul>
+<h2>7. الأمان</h2>
+<ul>
+<li>الاتصال مشفّر (HTTPS).</li>
+<li>جلسة الدخول مخزّنة مشفّرة على الهاتف.</li>
+<li>صور الهوية في مخزن خاص بصلاحيات تمنع غير صاحبها والمدير.</li>
+<li>كل جداول قاعدة البيانات محمية بسياسات صفّية (RLS).</li>
+<li>النسخ الاحتياطي التلقائي لنظام أندرويد مُعطّل حتى لا تُنسخ بيانات التطبيق إلى خوادم أخرى.</li>
+</ul>
+<h2>8. حقوقك</h2>
+<p>يحق لك الاطلاع على بياناتك وتصحيح اسمك وبريدك (من صفحة الحساب) وحذف حسابك، وأن تطلب نسخة من بياناتك عبر البريد.</p>
+<h2>9. تنبيه طبي</h2>
+<p>المعلومات العلمية في التطبيق مرجع مساعد للطبيب البيطري. نتيجة تحليل الذكاء الاصطناعي اقتراح وليست تشخيصاً، والقرار العلاجي مسؤولية الطبيب المعالج.</p>
+<h2>10. التعديلات</h2>
+<p>سننشر أي تعديل على هذه الصفحة مع تاريخ التحديث.</p></section><section dir="ltr" lang="en"><h1>Privacy Policy — "Veterinary Medical Reference" (VetRef)</h1>
+<blockquote>
+<p>Written from what version 1.6.0 of the app (package <code>com.vetref.app</code>) actually does.</p>
+</blockquote>
+<ul>
+<li><strong>Last updated:</strong> 11 December 2026</li>
+<li><strong>Developer / controller:</strong> Dr. Ali Kareem</li>
+<li><strong>Contact, privacy and account-deletion requests:</strong> kufvetali@gmail.com</li>
+<li><strong>Country:</strong> Iraq</li>
+</ul>
+<h2>1. Who the app is for</h2>
+<p>The app is a scientific reference for veterinarians. An account is opened only after the veterinarian's identity is checked and an administrator approves it. The app is not directed at children.</p>
+<h2>2. What we collect and why</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>When</th>
+<th>Why</th>
+<th>Stored</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full name, e-mail</td>
+<td>Sign-up</td>
+<td>Sign-in, contact, reviewing the application</td>
+<td>Supabase (account database)</td>
+</tr>
+<tr>
+<td>Password</td>
+<td>Sign-up</td>
+<td>Sign-in</td>
+<td>Supabase Auth, hashed; nobody can read it</td>
+</tr>
+<tr>
+<td>Photo of the veterinary ID / licence</td>
+<td>Account application</td>
+<td>Verifying that the user is a veterinarian</td>
+<td>Private Supabase bucket "vet-ids", visible only to the user and administrators</td>
+</tr>
+<tr>
+<td>Account status, role, rejection reason</td>
+<td>Admin review</td>
+<td>Access control</td>
+<td>Supabase</td>
+</tr>
+<tr>
+<td>Subscription (plan, end date) and Google Play purchase token</td>
+<td>Subscribing</td>
+<td>Activating the plan</td>
+<td>Supabase. We never receive card details; payment happens inside Google Play</td>
+</tr>
+<tr>
+<td>IP address and e-mail of sign-up attempts</td>
+<td>Sign-up</td>
+<td>Anti-abuse rate limit (10 per IP / 5 per e-mail per hour)</td>
+<td>Supabase, deleted automatically after about one day</td>
+</tr>
+<tr>
+<td>Count and time of AI analyses</td>
+<td>Using "AI case analysis"</td>
+<td>Daily limit (20)</td>
+<td>Supabase</td>
+</tr>
+<tr>
+<td>Case photos and findings text sent for analysis</td>
+<td>Only when you press the analysis button</td>
+<td>Returning a suggested differential diagnosis</td>
+<td>Sent to the AI service (section 4); not stored on our server</td>
+</tr>
+<tr>
+<td>Favourites, notes, saved calculations</td>
+<td>While you use the app</td>
+<td>Your personal features</td>
+<td><strong>On your phone only.</strong> Uploaded to Supabase only if you switch on cloud sync yourself</td>
+</tr>
+<tr>
+<td>Images/videos admins attach to diseases and cases</td>
+<td>When an admin adds them</td>
+<td>Scientific content for all users</td>
+<td>Public Supabase bucket</td>
+</tr>
+</tbody>
+</table>
+<p><strong>We do not collect:</strong> location, contacts, gallery photos other than the ones you pick, advertising ID, browsing history.
+<strong>No ads, no third-party analytics or tracking SDKs.</strong>
+The only Android permissions are Internet access (and Google Play Billing).</p>
+<h2>3. We do not sell your data</h2>
+<p>Personal data is never sold, rented or shared for advertising.</p>
+<h2>4. Outside services the app talks to</h2>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>What is sent</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase (accounts, database, storage)</td>
+<td>The account data above</td>
+<td>Sign-in and use</td>
+</tr>
+<tr>
+<td>OpenAI ChatGPT</td>
+<td>Case photos, findings text and species only — not your name or e-mail</td>
+<td>When you press "AI analysis"</td>
+</tr>
+<tr>
+<td>Anthropic Claude (fallback)</td>
+<td>The same case data</td>
+<td>Only if ChatGPT fails and the key is set on the server</td>
+</tr>
+<tr>
+<td>Google Play Billing</td>
+<td>The purchase</td>
+<td>Subscribing</td>
+</tr>
+<tr>
+<td>Google Translate, MyMemory</td>
+<td>Displayed scientific text you ask to translate (no personal data)</td>
+<td>Pressing "Translate"</td>
+</tr>
+<tr>
+<td>Europe PMC</td>
+<td>Your academic search words</td>
+<td>Academic source search</td>
+</tr>
+<tr>
+<td>YouTube</td>
+<td>Thumbnail request for a video an admin linked</td>
+<td>Viewing that video</td>
+</tr>
+<tr>
+<td>GitHub Pages</td>
+<td>Loading the web/iPhone version</td>
+<td>Opening the web version</td>
+</tr>
+<tr>
+<td>Google Firebase Cloud Messaging (phone notifications)</td>
+<td>A device notification token (no name or e-mail), stored with your account to deliver the administration's notifications</td>
+<td>If you allow notifications; deleted when you sign out</td>
+</tr>
+<tr>
+<td>Google AdSense (website) and Google AdMob (Android app)</td>
+<td>Only when ads are switched on: Google may use cookies or the device advertising ID to show and measure ads, under <a href="https://policies.google.com/technologies/ads">Google's advertising policy</a></td>
+<td>When an ad place is shown (never to admins; the administration can switch ads off)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important — AI analysis:</strong> what you choose to analyse is sent to the OpenAI API (ChatGPT). Under OpenAI's policy, API data is not used to train its models by default and may be kept for up to 30 days for abuse monitoring, then deleted. Still, <strong>do not send</strong> photos showing people's faces, animal owners' names or any personal information — only pictures of the animal and of test results.</p>
+<h2>5. Retention</h2>
+<ul>
+<li>Account data and ID image: for as long as the account exists; deleted with the account.</li>
+<li>Sign-up attempt log: deleted automatically after about one day.</li>
+<li>On-device data: stays until you delete it or remove the app.</li>
+</ul>
+<h2>6. Deleting your account</h2>
+<ul>
+<li>In the app: <strong>Account → Delete my account permanently</strong>, then type the confirmation word. This immediately deletes sign-in, profile, ID image, subscription, synced data, AI-usage records and sign-up log.</li>
+<li>Outside the app: e-mail us from the account's address, or use the deletion request page. Done within 30 days at most.</li>
+<li>Scientific content an administrator published stays in the reference without being linked to their name.</li>
+</ul>
+<h2>7. Security</h2>
+<p>HTTPS for all traffic; the sign-in session is stored encrypted on the phone; ID images are in a private bucket; every table is protected by row-level security; Android auto-backup is switched off so app data is not copied to other servers.</p>
+<h2>8. Your rights</h2>
+<p>You can see your data, correct your name and e-mail (Account page), delete your account, and ask for a copy of your data by e-mail.</p>
+<h2>9. Medical notice</h2>
+<p>The content is a reference aid for veterinarians. AI output is a suggestion, not a diagnosis; treatment decisions stay with the treating veterinarian.</p>
+<h2>10. Changes</h2>
+<p>Any change will be posted on this page with a new date.</p></section></body></html>
