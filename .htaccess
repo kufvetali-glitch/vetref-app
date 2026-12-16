@@ -1,0 +1,36 @@
+# VetRef web app — Apache / LiteSpeed (Hostinger, cPanel, Namecheap, GoDaddy…)
+Options -Indexes
+DirectoryIndex index.html
+
+# file types the app needs (the database engine is WebAssembly)
+AddType application/wasm .wasm
+AddType application/manifest+json .webmanifest
+
+# always HTTPS (the app's sign-in and offline mode need it)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # the page, the offline worker and the manifest must never be stale, so updates arrive
+  <FilesMatch "^(index\.html|sw\.js|manifest\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# files in assets/ have a fingerprint in their name: they can be cached for a year
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/wasm "access plus 1 year"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/wasm image/svg+xml
+</IfModule>
