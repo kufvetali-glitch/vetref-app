@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-wa7OOGFG+3C26Yh/+/uVF1LZ6tBjC6ZTZP3Y6qKbwU8=' 'sha256-+cIMyx0LrIcFCDq10P/Jmcui725QHWGJ/bgJKTuYI2k=' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://*.google.com https://*.gstatic.com; frame-src https:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob: https:; font-src 'self' data:; connect-src 'self' https: blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#0F6B6B" />
+    <meta name="google-adsense-account" content="ca-pub-8502133775820911" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8502133775820911" crossorigin="anonymous"></script>
+    <title>Veterinary Medical Reference</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="المرجع البيطري" />
+    <script>
+      // apply saved theme/lang before first paint (no flash)
+      try {
+        var th = localStorage.getItem('vetref.theme') || 'system';
+        if (th === 'system') th = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = th;
+        var lg = localStorage.getItem('vetref.lang') || 'ar';
+        document.documentElement.lang = lg; document.documentElement.dir = lg === 'ar' ? 'rtl' : 'ltr';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-CiGuYr-Q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BbMS2ZT8.css">
+    <style id="wis-css">/* 1.40.0 loading screen: light animated mark + rotating verses / hadiths / sayings about knowledge
+   (src/content/wisdom.ts). Shared by the first screen (index.html, before the app's code loads) and the app's own
+   loading screens. Only transform and opacity are animated. */
+.boot-splash { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; align-content: center; gap: 14px; padding: 24px;
+  background: radial-gradient(circle at 50% 30%, #eaf4f4 0%, #f5f7f6 62%); font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; color: #13262a; text-align: center; }
+:root[data-theme='dark'] .boot-splash { background: radial-gradient(circle at 50% 30%, #15303a 0%, #0c1718 65%); color: #e5eff0; }
+.boot-splash .boot-title { font-size: 20px; font-weight: 800; }
+.boot-splash .boot-sub { font-size: 14px; opacity: .7; }
+
+.loading-scene { display: grid; justify-items: center; gap: 12px; text-align: center; }
+
+.wl-mark { position: relative; inline-size: 104px; block-size: 104px; display: grid; place-items: center; }
+.wl-logo { inline-size: 64px; block-size: 64px; border-radius: 50%; box-shadow: 0 6px 18px rgb(15 107 107 / .25); }
+.wl-ring, .wl-halo { position: absolute; inset: 0; border-radius: 50%; will-change: transform, opacity; }
+.wl-ring { border: 3px solid rgb(15 107 107 / .14); border-block-start-color: #0F6B6B; border-inline-end-color: #FFB84D;
+  animation: wl-spin 1.6s cubic-bezier(.55, .15, .45, .85) infinite; }
+:root[data-theme='dark'] .wl-ring { border-color: rgb(76 195 204 / .18); border-block-start-color: #4cc3cc; border-inline-end-color: #FFB84D; }
+.wl-halo { inset: 10px; background: radial-gradient(circle, rgb(255 184 77 / .35) 0%, rgb(255 184 77 / 0) 70%); animation: wl-breathe 2.8s ease-in-out infinite; }
+@keyframes wl-spin { to { transform: rotate(360deg); } }
+@keyframes wl-breathe { 0%, 100% { transform: scale(.85); opacity: .5; } 50% { transform: scale(1.25); opacity: 1; } }
+
+.wl-dots { display: inline-flex; gap: 4px; margin-inline-start: 6px; vertical-align: middle; }
+.wl-dots i { inline-size: 5px; block-size: 5px; border-radius: 50%; background: currentColor; opacity: .25; animation: wl-dot 1.2s ease-in-out infinite; }
+.wl-dots i:nth-child(2) { animation-delay: .2s; } .wl-dots i:nth-child(3) { animation-delay: .4s; }
+@keyframes wl-dot { 0%, 100% { opacity: .25; transform: none; } 40% { opacity: 1; transform: translateY(-2px); } }
+
+.wis { display: grid; inline-size: min(88vw, 460px); margin-block-start: 6px; }
+.wis-item { grid-area: 1 / 1; margin: 0; padding: 14px 16px; border-radius: 16px; display: grid; gap: 6px; align-content: center; opacity: 0;
+  background: rgb(255 255 255 / .6); border: 1px solid rgb(15 107 107 / .12); }
+:root[data-theme='dark'] .wis-item { background: rgb(255 255 255 / .05); border-color: rgb(76 195 204 / .16); }
+.wis-kind { justify-self: center; font-size: 11.5px; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: rgb(15 107 107 / .1); color: #0F6B6B; }
+.wis-hadith .wis-kind { background: rgb(255 184 77 / .2); color: #8a5a00; }
+.wis-saying .wis-kind { background: rgb(19 38 42 / .07); color: inherit; opacity: .8; }
+:root[data-theme='dark'] .wis-kind { color: #4cc3cc; } :root[data-theme='dark'] .wis-hadith .wis-kind { color: #FFB84D; }
+.wis-text { margin: 0; font-size: 17px; line-height: 2; font-weight: 600; }
+.wis-quran .wis-text { font-family: 'Amiri Quran', 'Amiri', 'Traditional Arabic', 'Scheherazade New', 'IBM Plex Sans Arabic', serif; font-size: 19px; }
+.wis-src { font-size: 12.5px; opacity: .7; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wl-ring, .wl-halo, .wl-dots i { animation: none !important; }
+}
+.wis-item{animation:wis-cycle 175s linear infinite both;animation-delay:calc(var(--i) * 7s + var(--wis-shift, 0s))}@keyframes wis-cycle{0%{opacity:0;transform:translateY(10px)}0.4%{opacity:1;transform:none}3.6%{opacity:1;transform:none}4%{opacity:0;transform:translateY(-8px)}100%{opacity:0;transform:translateY(-8px)}}</style>
+    <script>try{var s=Math.floor(Math.random()*25)*7;window.__wisShift=-s;document.documentElement.style.setProperty('--wis-shift',(-s)+'s')}catch(e){}</script>
+  </head>
+  <body>
+    <div id="root"><div class="boot-splash" role="status"><div class="wl-mark" aria-hidden="true"><span class="wl-halo"></span><span class="wl-ring"></span><svg class="wl-logo" viewBox="0 0 512 512"><circle cx="256" cy="256" r="256" fill="#0F6B6B"/><g fill="#FFB84D"><circle cx="186" cy="166" r="22"/><circle cx="228" cy="124" r="22"/><circle cx="284" cy="124" r="22"/><circle cx="326" cy="166" r="22"/><ellipse cx="256" cy="204" rx="50" ry="38"/></g><g fill="#FFFFFF"><path d="M250 392C214 362 160 354 108 366L108 246C160 234 212 242 250 274Z"/><path d="M262 392C298 362 352 354 404 366L404 246C352 234 300 242 262 274Z"/></g></svg></div><div class="boot-title">المرجع الطبي البيطري</div><div class="boot-sub">جارٍ فتح التطبيق<span class="wl-dots" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="wis" aria-live="off"><figure class="wis-item wis-quran" style="--i:0"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾</blockquote><div class="wis-src">سورة العلق، الآية 1</div></figure><figure class="wis-item wis-hadith" style="--i:1"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ»</blockquote><div class="wis-src">عن أبي هريرة رضي الله عنه، رواه مسلم (2699)</div></figure><figure class="wis-item wis-saying" style="--i:2"><figcaption class="wis-kind">حكمة</figcaption><blockquote class="wis-text">العِلْمُ فِي الصِّغَرِ كَالنَّقْشِ عَلَى الحَجَرِ</blockquote><div class="wis-src">مثل عربي</div></figure><figure class="wis-item wis-quran" style="--i:3"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾</blockquote><div class="wis-src">سورة طه، الآية 114</div></figure><figure class="wis-item wis-hadith" style="--i:4"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«مَا أَنْزَلَ اللَّهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً»</blockquote><div class="wis-src">عن أبي هريرة رضي الله عنه، رواه البخاري (5678)</div></figure><figure class="wis-item wis-saying" style="--i:5"><figcaption class="wis-kind">حكمة</figcaption><blockquote class="wis-text">وَخَيْرُ جَلِيسٍ فِي الزَّمَانِ كِتَابُ</blockquote><div class="wis-src">المتنبي</div></figure><figure class="wis-item wis-quran" style="--i:6"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ﴾</blockquote><div class="wis-src">سورة الزمر، الآية 9</div></figure><figure class="wis-item wis-hadith" style="--i:7"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ»</blockquote><div class="wis-src">عن أبي هريرة رضي الله عنه، رواه مسلم (2244)</div></figure><figure class="wis-item wis-saying" style="--i:8"><figcaption class="wis-kind">حكمة</figcaption><blockquote class="wis-text">مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ</blockquote><div class="wis-src">مثل عربي</div></figure><figure class="wis-item wis-quran" style="--i:9"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ﴾</blockquote><div class="wis-src">سورة المجادلة، الآية 11</div></figure><figure class="wis-item wis-hadith" style="--i:10"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ»</blockquote><div class="wis-src">عن أبي هريرة رضي الله عنه، رواه مسلم (1631)</div></figure><figure class="wis-item wis-saying" style="--i:11"><figcaption class="wis-kind">حكمة</figcaption><blockquote class="wis-text">زَكَاةُ العِلْمِ نَشْرُهُ</blockquote><div class="wis-src">حكمة</div></figure><figure class="wis-item wis-quran" style="--i:12"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ﴾</blockquote><div class="wis-src">سورة العلق، الآية 5</div></figure><figure class="wis-item wis-hadith" style="--i:13"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«لِكُلِّ دَاءٍ دَوَاءٌ، فَإِذَا أُصِيبَ دَوَاءُ الدَّاءِ بَرَأَ بِإِذْنِ اللَّهِ عَزَّ وَجَلَّ»</blockquote><div class="wis-src">عن جابر بن عبد الله رضي الله عنهما، رواه مسلم (2204)</div></figure><figure class="wis-item wis-saying" style="--i:14"><figcaption class="wis-kind">حكمة</figcaption><blockquote class="wis-text">العِلْمُ صَيْدٌ وَالكِتَابَةُ قَيْدُهُ</blockquote><div class="wis-src">حكمة</div></figure><figure class="wis-item wis-quran" style="--i:15"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿وَمَا مِن دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُم﴾</blockquote><div class="wis-src">سورة الأنعام، الآية 38</div></figure><figure class="wis-item wis-hadith" style="--i:16"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ»</blockquote><div class="wis-src">عن معاوية رضي الله عنه، متفق عليه: البخاري (71) ومسلم (1037)</div></figure><figure class="wis-item wis-saying" style="--i:17"><figcaption class="wis-kind">حكمة</figcaption><blockquote class="wis-text">قِيمَةُ كُلِّ امْرِئٍ مَا يُحْسِنُهُ</blockquote><div class="wis-src">حكمة</div></figure><figure class="wis-item wis-quran" style="--i:18"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ﴾</blockquote><div class="wis-src">سورة فاطر، الآية 28</div></figure><figure class="wis-item wis-hadith" style="--i:19"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ»</blockquote><div class="wis-src">عن شداد بن أوس رضي الله عنه، رواه مسلم (1955)</div></figure><figure class="wis-item wis-quran" style="--i:20"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ﴾</blockquote><div class="wis-src">سورة يوسف، الآية 76</div></figure><figure class="wis-item wis-hadith" style="--i:21"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ»</blockquote><div class="wis-src">عن عثمان بن عفان رضي الله عنه، رواه البخاري (5027)</div></figure><figure class="wis-item wis-quran" style="--i:22"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا﴾</blockquote><div class="wis-src">سورة الإسراء، الآية 85</div></figure><figure class="wis-item wis-hadith" style="--i:23"><figcaption class="wis-kind">حديث نبوي</figcaption><blockquote class="wis-text">«بَلِّغُوا عَنِّي وَلَوْ آيَةً»</blockquote><div class="wis-src">عن عبد الله بن عمرو رضي الله عنهما، رواه البخاري (3461)</div></figure><figure class="wis-item wis-quran" style="--i:24"><figcaption class="wis-kind">آية قرآنية</figcaption><blockquote class="wis-text">﴿فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ﴾</blockquote><div class="wis-src">سورة النحل، الآية 43</div></figure></div></div></div>
+  </body>
+</html>
