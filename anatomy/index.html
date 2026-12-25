@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أطلس تشريح الكلب والقط</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<header>
+  <h1 data-t="title">أطلس تشريح الكلب والقط</h1>
+  <div id="species" class="seg"></div>
+  <div class="find">
+    <input id="q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" data-ph="find" placeholder="ابحث بالعربية أو الإنجليزية أو اللاتينية">
+    <div id="hits" role="listbox" hidden></div>
+  </div>
+  <button id="quiz" class="hot" data-t="quiz">تحدّي</button>
+  <button id="lang" lang="en">English</button>
+</header>
+<main>
+  <section id="stage">
+    <canvas id="c" tabindex="0" aria-label="3D"></canvas>
+    <div id="tags" aria-hidden="true"></div>
+    <div id="layers"></div>
+    <div id="load"><p id="loadt">جارٍ تحميل الهيكل والعضلات</p><div><i id="bar"></i></div></div>
+    <div id="views"></div>
+    <div id="tools">
+      <button id="undo" data-t="undo">تراجع</button>
+      <button id="ghost" aria-pressed="true" data-t="ghost">تشفيف</button>
+      <button id="iso" aria-pressed="false" data-t="iso">عزل</button>
+      <button id="hide" data-t="hide">إخفاء</button>
+      <button id="all" data-t="all">إظهار الكل</button>
+    </div>
+  </section>
+  <aside id="info" aria-live="polite"></aside>
+</main>
+<dialog id="about"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
