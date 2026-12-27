@@ -1,0 +1,1 @@
+import{u as e,j as s,cZ as r,d5 as i}from"./index-D8GMTRl-.js";function m(){const{t:a}=e();return s.jsxs("div",{className:"stack","data-page":"surgery-sims",children:[s.jsxs("h2",{className:"row",children:[s.jsx(r,{size:22}),a("simsTitle")]}),s.jsx("p",{className:"muted",children:a("simsIntro")}),s.jsx(i,{})]})}export{m as default};
