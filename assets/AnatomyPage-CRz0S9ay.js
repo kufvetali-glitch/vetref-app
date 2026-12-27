@@ -1,0 +1,1 @@
+import{u as e,j as n}from"./index-D8GMTRl-.js";function r(){const{t,lang:a}=e();return n.jsx("iframe",{className:"anatomy-frame","data-testid":"anatomy-frame",title:t("an_title"),src:`./anatomy/index.html?app=${a==="ar"?"ar":"en"}`},a)}export{r as default};
