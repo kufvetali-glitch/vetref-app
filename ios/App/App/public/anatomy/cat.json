@@ -1,0 +1,3593 @@
+[
+{
+"id": "adductor",
+"b": {
+"lv": "r",
+"ref": "H106",
+"en": "Medial circumflex femoral artery (from the deep femoral) and proximal caudal femoral artery.",
+"ar": "الشريان المنعطف الفخذي الإنسي (من الفخذي العميق)، والشريان الفخذي الذيلي الداني."
+},
+"chk": {
+"oi": "G95-96",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. adductor",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A44536",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Adductor",
+"s": "Large muscle of the medial thigh, deep to the gracilis.",
+"o": "Pelvic symphysis, through the symphyseal tendon, and the ventral surface of the pubis and ischium.",
+"i": "Caudal surface of the femur, along most of its length.",
+"a": "Adducts the limb and extends the hip.",
+"n": "Obturator nerve (n. obturatorius).",
+"c": "With the pectineus and gracilis it depends on the obturator nerve, which can be injured in pelvic fractures. The limb then tends to slide outward on slippery floors."
+},
+"ar": {
+"t": "المقرّبة",
+"s": "عضلة كبيرة في الجهة الإنسية للفخذ، عميقة تحت الرشيقة.",
+"o": "الارتفاق الحوضي عبر الوتر الارتفاقي، والسطح البطني للعانة والإسك.",
+"i": "السطح الذيلي لعظم الفخذ على معظم طوله.",
+"a": "تقرّب الطرف وتبسط مفصل الورك.",
+"n": "العصب السدادي (n. obturatorius).",
+"c": "إصابة العصب السدادي، كما في كسور الحوض، تجعل الطرف ينزلق إلى الخارج على الأرضيات الملساء."
+}
+},
+{
+"id": "anconeus",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Deep brachial artery (a. profunda brachii), with the triceps.",
+"ar": "الشريان العضدي العميق (a. profunda brachii)، مع ثلاثية الرؤوس."
+},
+"chk": {
+"oi": "D86",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. anconeus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A44036",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Anconeus",
+"s": "Small muscle covering the caudolateral side of the elbow joint.",
+"o": "Lateral epicondylar crest and the margins of the olecranon fossa of the humerus.",
+"i": "Lateral surface of the olecranon.",
+"a": "Extends the elbow and tenses its joint capsule.",
+"n": "Radial nerve (n. radialis)."
+},
+"ar": {
+"t": "المرفقية",
+"s": "عضلة صغيرة تغطي الجانب الذيلي الوحشي لمفصل المرفق.",
+"o": "العرف اللقيمي الوحشي وحواف الحفرة الزُّجية لعظم العضد.",
+"i": "السطح الوحشي للزُّج.",
+"a": "تبسط المرفق وتشدّ محفظته.",
+"n": "العصب الكعبري (n. radialis)."
+}
+},
+{
+"id": "atlas",
+"f": [
+{
+"ref": "H30",
+"en": "Its wings are large and easily felt. The cat has no nuchal ligament attaching here or to the skull.",
+"ar": "جناحاه كبيران ويسهل جسهما. وليس في القط رباط قفوي يرتكز هنا أو على الجمجمة."
+}
+],
+"sys": "skeletal",
+"nav": "Atlas",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Atlas",
+"s": "First cervical vertebra (C1). A bony ring without a body, with wide wings, that carries the skull and allows the nodding movement.",
+"c": "The atlanto-occipital joint flexes and extends the head, the \"yes\" movement.\nThe atlantoaxial joint rotates the head, the \"no\" movement.\nThe wings are palpable on each side of the neck, just caudal to the skull.\nThe cerebellomedullary cistern is punctured between the occipital bone and the dorsal arch, with the head flexed.\nCats show atlantoaxial instability much less often than toy-breed dogs."
+},
+"ar": {
+"t": "الأطلس (C1)",
+"s": "الفقرة الرقبية الأولى. حلقة عظمية بلا جسم، لها جناحان عريضان، تحمل الجمجمة وتسمح بحركة الإيماء.",
+"c": "يُبزل الصهريج المخيخي النخاعي بين القذالي والقوس الظهرية والرأس مثني."
+}
+},
+{
+"id": "axis",
+"f": [
+{
+"ref": "H30-31",
+"en": "It has a prominent dens and a long spinous process. There is no disk between C1 and C2.",
+"ar": "له سنّ بارز وناتئ شوكي طويل، ولا يوجد قرص بين C1 وC2."
+}
+],
+"sys": "skeletal",
+"nav": "Axis",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Axis",
+"s": "Second cervical vertebra (C2). The longest in the neck, with the dens that acts as the pivot for rotation of the head and a crest-like spinous process.",
+"c": "The transverse ligament of the atlas passes over the dens and holds it in place.\nIn the cat the nuchal ligament is poorly developed or absent.\nThe transverse foramen, at the base of the transverse process, transmits the vertebral artery.\nFractures of the dens and atlantoaxial subluxation are uncommon and follow severe trauma.\nIts length and the height of its spinous process help identify the other cervical vertebrae on radiographs."
+},
+"ar": {
+"t": "المحور (C2)",
+"s": "الفقرة الرقبية الثانية وأطول فقرات الرقبة، سنّها محور دوران الرأس وناتئها الشوكي يشبه العرف.",
+"c": "الرباط القفوي في القط ضعيف التطور أو غائب."
+}
+},
+{
+"id": "biceps-brachii",
+"b": {
+"lv": "n",
+"ref": "H96",
+"en": "Superficial brachial artery (a. brachialis superficialis).",
+"ar": "الشريان العضدي السطحي (a. brachialis superficialis)."
+},
+"chk": {
+"oi": "H61",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. biceps brachii",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#B9533F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Biceps brachii",
+"s": "Spindle-shaped muscle on the cranial surface of the arm; flexes the elbow.",
+"o": "Supraglenoid tubercle of the scapula (tuberculum supraglenoidale).",
+"i": "Radial tuberosity (tuberositas radii), on the medial side of the proximal forearm.",
+"a": "Flexes the elbow and extends the shoulder.",
+"n": "Musculocutaneous nerve (n. musculocutaneus).",
+"c": "- The biceps reflex tests the musculocutaneous nerve and spinal cord segments C6–C8. In the cat it is often hard to elicit, so its absence alone means little.\n- In brachial plexus avulsion after a road accident, elbow flexion is lost when the cranial roots (C6–C7) are affected."
+},
+"ar": {
+"t": "ذات الرأسين العضدية",
+"s": "عضلة مغزلية على السطح القحفي للعضد.",
+"o": "الحديبة فوق الحقّ في لوح الكتف.",
+"i": "حدبة الكعبرة في الجهة الإنسية لأعلى الساعد.",
+"a": "تثني المرفق وتبسط الكتف.",
+"n": "العصب العضلي الجلدي (n. musculocutaneus).",
+"c": "منعكس ذات الرأسين يختبر العصب العضلي الجلدي وقطع النخاع C6–C8، لكنه كثيرًا ما يصعب إظهاره في القط، فغيابه وحده قليل الدلالة."
+}
+},
+{
+"id": "biceps-femoris",
+"b": {
+"lv": "n",
+"ref": "H106,H111",
+"en": "Caudal gluteal artery (a. glutea caudalis), and the middle and distal caudal femoral arteries.",
+"ar": "الشريان الألوي الذيلي (a. glutea caudalis)، والشريانان الفخذيان الذيليان الأوسط والقاصي."
+},
+"chk": {
+"oi": "H72",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. biceps femoris",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A23D33",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Biceps femoris",
+"s": "Broad muscle covering most of the lateral surface of the thigh.",
+"o": "Ischiatic tuberosity (tuber ischiadicum).",
+"i": "Through a broad aponeurosis continuous with the fascia lata and crural fascia:\n- patella\n- patellar ligament\n- cranial border of the tibia\n- calcaneal tuber, by a small tendon joining the common calcanean tendon",
+"a": "Extends the hip and abducts the limb. Its caudal part flexes the stifle.",
+"n": "Sciatic nerve (n. ischiadicus); the cranial part by the caudal gluteal nerve.",
+"c": "The sciatic nerve runs deep to this muscle.\nIn the cat, with little muscle mass, intramuscular injections into the caudal thigh can injure it. The quadriceps or the lumbar epaxial muscles are preferred."
+},
+"ar": {
+"t": "ذات الرأسين الفخذية",
+"s": "عضلة عريضة تغطي معظم السطح الوحشي للفخذ.",
+"o": "الحدبة الإسكية (tuber ischiadicum).",
+"i": "عبر صفاق عريض متصل باللفافة العريضة ولفافة الساق: الرضفة ورباطها والحافة القحفية للظنبوب.\n- الحدبة العقبية، بوتر صغير ينضم إلى الوتر العقبي المشترك",
+"a": "تبسط الورك وتبعّد الطرف، وجزؤها الذيلي يثني الركبة.",
+"n": "العصب الوركي (n. ischiadicus)، والجزء القحفي بالعصب الألوي الذيلي.",
+"c": "يمر العصب الوركي عميقًا تحتها. كتلة القط العضلية قليلة، فقد يصيب الحقن في الفخذ الذيلي هذا العصب؛ تُفضَّل رباعية الرؤوس أو العضلات القطنية فوق المحورية."
+}
+},
+{
+"id": "brachialis",
+"b": {
+"lv": "n",
+"ref": "H96",
+"en": "Superficial brachial artery (a. brachialis superficialis).",
+"ar": "الشريان العضدي السطحي (a. brachialis superficialis)."
+},
+"chk": {
+"oi": "H61",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. brachialis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#943229",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Brachialis",
+"s": "Elbow flexor that spirals down the lateral side of the humerus.",
+"o": "Caudolateral surface of the proximal humerus, distal to the head.",
+"i": "Proximal end of the ulna, on its medial side, just distal to the trochlear notch.",
+"a": "Flexes the elbow.",
+"n": "Musculocutaneous nerve (n. musculocutaneus).",
+"c": "In the distal half of the arm the radial nerve crosses its lateral surface, so the nerve can be injured in fractures of the humeral shaft."
+},
+"ar": {
+"t": "العضدية",
+"s": "مثنية للمرفق تلتف حلزونيًا في الثلم العضدي.",
+"o": "السطح الذيلي الوحشي لأعلى عظم العضد، أسفل الرأس.",
+"i": "النهاية القريبة للزند من جهتها الإنسية، أسفل الثلمة البكرية مباشرة.",
+"a": "تثني المرفق.",
+"n": "العصب العضلي الجلدي (n. musculocutaneus).",
+"c": "يعبر العصب الكعبري سطحها الوحشي في النصف السفلي من العضد، فقد يتأذى في كسور جسم العضد."
+}
+},
+{
+"id": "brachiocephalicus",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Superficial cervical artery (a. cervicalis superficialis), to the muscles of the neck and scapula.",
+"ar": "الشريان الرقبي السطحي (a. cervicalis superficialis)، لعضلات الرقبة والكتف."
+},
+"chk": {
+"oi": "H60",
+"n": "G83-84"
+},
+"sys": "muscular",
+"nav": "M. brachiocephalicus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A8402F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Brachiocephalicus",
+"s": "Muscle joining the arm to the head and neck; in the cat a small free clavicle divides it.",
+"o": "Cleidocervicalis: from the clavicle to the dorsal fibrous raphe of the cranial neck and the nuchal crest. Cleidomastoideus: from the clavicle to the mastoid process.",
+"i": "Cleidobrachialis: from the clavicle to the proximal end of the ulna.",
+"a": "It is the main muscle that advances the thoracic limb, by extending the shoulder.\nWith the limb fixed, it draws the head and neck ventrally and laterally.",
+"n": "- Cleidocephalicus: accessory nerve and ventral branches of the cervical nerves.\n- Cleidobrachialis: axillary nerve.",
+"c": "- It forms the dorsal border of the jugular groove. Puncture of the external jugular vein is a routine way to draw blood in the cat.\n- It covers the superficial cervical lymph nodes.\n- On radiographs the feline clavicle shows as a small bone cranial to the shoulder. It should not be mistaken for a fracture fragment or a foreign body."
+},
+"ar": {
+"t": "العضدية الرأسية",
+"s": "عضلة تصل العضد بالرأس والرقبة، وتقسمها في القط ترقوة صغيرة حرة.",
+"o": "الترقوية الرقبية: من الترقوة إلى الرفاء الليفي الظهري لأعلى الرقبة والعرف القفوي. الترقوية الخشائية: من الترقوة إلى الناتئ الخشائي.",
+"i": "الترقوية العضدية: من الترقوة إلى النهاية القريبة للزند.",
+"a": "العضلة الرئيسية لتقديم الطرف الأمامي ببسط الكتف. وعند ثبات الطرف تسحب الرأس والرقبة بطنيًا ووحشيًا.",
+"n": "الترقوية الرأسية: العصب الإضافي والفروع البطنية للأعصاب الرقبية. الترقوية العضدية: العصب الإبطي.",
+"c": "تشكل الحافة الظهرية للثلم الوداجي، وبزل الوداجي الخارجي طريقة معتادة لسحب الدم من القط. تظهر الترقوة على الأشعة كعظم صغير لا ينبغي حسبانه كسرًا أو جسمًا غريبًا."
+}
+},
+{
+"id": "brachioradialis",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Transverse cubital artery (a. transversa cubiti) and cranial interosseous artery, to the craniolateral forearm muscles.",
+"ar": "الشريان المرفقي المستعرض (a. transversa cubiti) والشريان بين العظمين القحفي، لعضلات الساعد القحفية الوحشية."
+},
+"chk": {
+"oi": "D86",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. brachioradialis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#B24E40",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Brachioradialis",
+"s": "Thin strap on the craniolateral surface of the forearm, well developed in the cat.",
+"o": "Lateral supracondylar crest of the humerus, proximal to the extensor carpi radialis.",
+"i": "Medial side of the distal end of the radius.",
+"a": "Supinates the forearm.",
+"n": "Radial nerve (n. radialis)."
+},
+"ar": {
+"t": "العضدية الكعبرية",
+"s": "شريط رقيق على السطح القحفي الوحشي للساعد، واضح التطور في القط.",
+"o": "العرف فوق اللقمة الوحشي للعضد، أعلى باسطة الرسغ الكعبرية.",
+"i": "الجهة الإنسية للنهاية البعيدة للكعبرة.",
+"a": "تستلقي بالساعد (تديره إلى الأعلى).",
+"n": "العصب الكعبري (n. radialis)."
+}
+},
+{
+"id": "brain",
+"b": {
+"lv": "n",
+"ref": "H92",
+"en": "Arterial circle, fed by the maxillary artery through its rete mirabile. The internal carotid artery closes around birth and does not reach the circle.",
+"ar": "الحلقة الشريانية، ويغذيها الشريان الفكي عبر الشبكة العجيبة. أما السباتي الباطن فينسد حول الولادة ولا يصل إليها."
+},
+"f": [
+{
+"ref": "H194",
+"en": "Meningiomas are seen mostly in cats over ten years old, males more often.",
+"ar": "يُرى الورم السحائي غالبًا في القطط التي تجاوزت عشر سنوات، والذكور أكثر."
+},
+{
+"ref": "H25,H194",
+"en": "In the adult cat the tentorium between cerebrum and cerebellum is bony. Brain swelling can push tissue beneath it onto the brainstem.",
+"ar": "الخيمة بين المخ والمخيخ عظمية في القط البالغ. وقد يدفع تورم الدماغ جزءًا منه تحتها فيضغط على جذع الدماغ."
+}
+],
+"sys": "visceral",
+"nav": "Encephalon",
+"region": "nervous",
+"paired": false,
+"color": "#D8B7AA",
+"fid": "modeled",
+"src": "cornell-feline-brain-atlas",
+"en": {
+"t": "Brain",
+"s": "Contents of the cranial cavity. Made up of the cerebrum, the cerebellum and the brainstem, which continues as the spinal cord through the foramen magnum.",
+"c": "The adult cat brain weighs about 25–30 g.\nThe feline tentorium cerebelli has an especially well developed bony part.\nThe neurological form of FIP is one of the most common causes of central nervous system disease in young cats.\nMeningioma is the most common primary intracranial tumour of the cat and can often be removed.\nPanleukopenia during gestation or the neonatal period leaves a non-progressive cerebellar hypoplasia."
+},
+"ar": {
+"t": "الدماغ",
+"s": "محتوى التجويف القحفي: المخ والمخيخ وجذع الدماغ. يزن في القط البالغ نحو 25–30 غ.",
+"c": "الورم السحائي أكثر الأورام الأولية داخل القحف شيوعًا في القط، وكثيرًا ما يمكن استئصاله."
+}
+},
+{
+"id": "carpus",
+"f": [
+{
+"ref": "H34",
+"en": "Seven bones: three in the proximal row and four in the distal. An extra sesamoid may show on the medial side.",
+"ar": "سبعة عظام: ثلاثة في الصف الداني وأربعة في القاصي. وقد يظهر عظم سمسماني إضافي في الجهة الإنسية."
+}
+],
+"sys": "skeletal",
+"nav": "Ossa carpi",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Carpus",
+"s": "Seven short bones in two rows between the forearm and the metacarpus. They form the carpal joint, which in the cat is very flexible and carries carpal vibrissae on its palmar side.",
+"c": "The radial carpal bone is the largest and results from fusion of the radial and intermediate bones.\nThe flexor and extensor carpi ulnaris insert on the accessory carpal bone.\nThe carpal vibrissae, proximal to the carpal pad, are characteristic of the cat.\nRupture of the palmar ligaments causes carpal hyperextension, treated by arthrodesis."
+},
+"ar": {
+"t": "عظام الرسغ",
+"s": "سبعة عظام قصيرة في صفين. مفصل الرسغ في القط مرن جدًا وله شعيرات حسية في جهته الراحية.",
+"c": "تمزق الأربطة الراحية يسبب فرط بسط الرسغ."
+}
+},
+{
+"id": "caudofemoralis",
+"b": {
+"lv": "r",
+"ref": "H111",
+"en": "Caudal gluteal artery (a. glutea caudalis), to the gluteal, hamstring and tail muscles.",
+"ar": "الشريان الألوي الذيلي (a. glutea caudalis)، لعضلات الألية وخلف الفخذ والذيل."
+},
+"chk": {
+"oi": "H67,D492",
+"n": "H67"
+},
+"sys": "muscular",
+"nav": "M. caudofemoralis",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#B24E40",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Caudofemoralis",
+"s": "Feline muscle from the base of the tail to the patella, between the gluteus superficialis and the biceps femoris.",
+"o": "Second to fourth caudal vertebrae.",
+"i": "Fascia lata, lateral to the patella, by an aponeurosis.",
+"a": "Abducts the thigh and extends the hip.",
+"n": "Caudal gluteal nerve (n. gluteus caudalis)."
+},
+"ar": {
+"t": "الذيلية الفخذية",
+"s": "عضلة مميزة للقط من قاعدة الذيل إلى الرضفة، بين الألوية السطحية وذات الرأسين الفخذية.",
+"o": "الفقرات الذيلية من الثانية إلى الرابعة.",
+"i": "اللفافة العريضة وحشي الرضفة، بواسطة سفاق.",
+"a": "تبعّد الفخذ وتبسط الورك.",
+"n": "العصب الألوي الذيلي (n. gluteus caudalis)."
+}
+},
+{
+"id": "clavicle",
+"f": [
+{
+"ref": "D476",
+"en": "A slender rod roughly 2 cm long. It can be felt against the cranial side of the shoulder joint.",
+"ar": "قضيب رفيع طوله نحو 2 سم، ويمكن جسه على الجهة القحفية لمفصل الكتف."
+}
+],
+"sys": "skeletal",
+"nav": "Clavicula",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "illustrative",
+"src": "placeholder",
+"en": {
+"t": "Clavicle",
+"s": "Small, curved vestigial bone floating in the brachiocephalicus muscle cranial to the shoulder joint. It does not articulate with the rest of the skeleton.",
+"c": "It is better ossified in the cat than in the dog, where it is a cartilaginous nodule or absent.\nIt lies in the clavicular intersection of the brachiocephalicus muscle.\nWithout an articulated clavicle the scapula joins the trunk only by muscles, a synsarcosis.\nOn ventrodorsal radiographs it is a normal shadow, not a foreign body."
+},
+"ar": {
+"t": "الترقوة",
+"s": "عظم أثري صغير منحنٍ يطفو داخل العضلة العضدية الرأسية أمام مفصل الكتف، ولا يتمفصل مع بقية الهيكل.",
+"c": "ظله طبيعي على الأشعة وليس جسمًا غريبًا ولا كسرًا."
+}
+},
+{
+"id": "claws",
+"f": [
+{
+"ref": "D485",
+"en": "A single short ligament and long ones on the sides keep the claw drawn back without muscle effort.",
+"ar": "يُبقي رباط قصير واحد وأربطة طويلة على الجانبين المخلب مسحوبًا دون جهد عضلي."
+},
+{
+"ref": "H35",
+"en": "If part of the germinal unguicular crest is left at declawing, a deformed claw grows back.",
+"ar": "إذا بقي جزء من العرف المخلبي المنبِت عند نزع المخالب نما مخلب مشوه."
+}
+],
+"sys": "integumentary",
+"nav": "Unguicula",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#3A322C",
+"fid": "modeled",
+"src": "lovadahn-cat-model",
+"en": {
+"t": "Claws",
+"s": "Curved, sharp horny sheaths covering the ungual process of the distal phalanx. They are retractile; at rest they stay hidden in the fur and come out when the deep digital flexor contracts.",
+"c": "At rest the dorsal elastic ligaments keep the distal phalanx folded and the claw hidden.\nThe pink dermis is the living part; trimming cuts only the tip, distal to it.\nOnychectomy requires amputation of the distal phalanx and is banned in many countries.\nParonychia with caseous exudate in several digits suggests pemphigus foliaceus.\nIn lung-digit syndrome a primary lung carcinoma metastasises to the digits."
+},
+"ar": {
+"t": "المخالب",
+"s": "أغماد قرنية حادة قابلة للانكماش، تختفي في الفرو عند الراحة وتبرز عند تقلص مثنية الأصابع العميقة.",
+"c": "نزع المخالب بتر للسلامية البعيدة، وهو محظور في بلدان كثيرة."
+}
+},
+{
+"id": "deltoideus",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Subscapular artery (a. subscapularis) and its caudal circumflex humeral branch.",
+"ar": "الشريان تحت الكتفي (a. subscapularis) وفرعه المنعطف العضدي الذيلي."
+},
+"chk": {
+"oi": "G85",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. deltoideus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A13A30",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Deltoideus",
+"s": "Muscle on the lateral side of the shoulder; flexes the shoulder and abducts the arm.",
+"o": "- Scapular part: spine of the scapula.\n- Acromial part: acromion.",
+"i": "Deltoid tuberosity (tuberositas deltoidea) of the humerus.",
+"a": "Flexes the shoulder and abducts the arm.",
+"n": "Axillary nerve (n. axillaris)."
+},
+"ar": {
+"t": "الدالية",
+"s": "عضلة في الجهة الوحشية للكتف.",
+"o": "شوكة لوح الكتف (الجزء الكتفي) والأخرم (الجزء الأخرمي).",
+"i": "الحدبة الدالية لعظم العضد.",
+"a": "تثني الكتف وتبعّد العضد.",
+"n": "العصب الإبطي (n. axillaris)."
+}
+},
+{
+"id": "diaphragm",
+"b": {
+"lv": "n",
+"ref": "H88,H101",
+"en": "Musculophrenic artery (a. musculophrenica), and the phrenicoabdominal artery to its caudal side.",
+"ar": "الشريان العضلي الحجابي (a. musculophrenica)، والشريان الحجابي البطني لجهته الذيلية."
+},
+"chk": {
+"oi": "H55",
+"n": "G52"
+},
+"sys": "muscular",
+"nav": "Diaphragma",
+"region": "trunk",
+"paired": false,
+"color": "#AE4A3E",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-muscles",
+"en": {
+"t": "Diaphragm",
+"s": "Dome-shaped musculotendinous sheet separating the thorax from the abdomen; the main muscle of inspiration.",
+"o": "- Lumbar part. Right crus on L3, left crus on L4.\n- Costal part. Eighth costal cartilage, and near the costochondral junctions of ribs 9 to 13.\n- Sternal part. Caudal sternum.",
+"i": "Central tendon.",
+"a": "Contraction flattens the dome, enlarges the thorax and produces inspiration.",
+"n": "Phrenic nerve (n. phrenicus), formed by ventral branches of the caudal cervical nerves.",
+"c": "- Traumatic diaphragmatic hernia. Occurs in the cat after road accidents and falls from height. Liver, small intestine and stomach move into the thorax. Signs may appear weeks after the trauma.\n- Peritoneopericardial diaphragmatic hernia. Congenital, and the most common pericardial anomaly in the cat. It is often an incidental finding. It is described more often in Persian, Himalayan and long-haired cats."
+},
+"ar": {
+"t": "الحجاب الحاجز",
+"s": "حاجز عضلي وتري قُبّي بين الصدر والبطن، وهو عضلة الشهيق الرئيسية.",
+"o": "- الجزء القطني: الساق اليمنى على L3 واليسرى على L4.\n- الجزء الضلعي: الغضروف الضلعي الثامن، وقرب الملتقيات الضلعية الغضروفية للأضلاع 9 إلى 13.\n- الجزء القصي: القص الذيلي.",
+"i": "الوتر المركزي.",
+"a": "تقلّصه يسطّح القبة ويوسّع الصدر فيحدث الشهيق.",
+"n": "العصب الحجابي (n. phrenicus) من الفروع البطنية للأعصاب الرقبية الذيلية.",
+"c": "يحدث الفتق الرضحي بعد حوادث الطرق والسقوط من ارتفاع، وقد تظهر علاماته بعد أسابيع. والفتق الصفاقي التاموري خلقي."
+}
+},
+{
+"id": "digastricus",
+"b": {
+"lv": "r",
+"ref": "H92",
+"en": "Branches of the external carotid artery (a. carotis externa). The book does not name the branch.",
+"ar": "فروع الشريان السباتي الظاهر (a. carotis externa)، ولم يسمِّ الكتاب الفرع."
+},
+"chk": {
+"oi": "H48",
+"n": "H48"
+},
+"x": {
+"en": "Hudson and Hamilton p. 48 place the attachment on the angular process of the mandible. König p. 321 gives the medial surface of the mandible, in a general description, which is close to our text.",
+"ar": "يضع أطلس القط (ص 48) الارتباط على الناتئ الزاوي للفك السفلي. ويذكر König (ص 321) السطح الإنسي للفك السفلي، في وصف عام للأنواع، وهو قريب من النص الأصلي."
+},
+"sys": "muscular",
+"nav": "M. digastricus",
+"region": "head",
+"paired": true,
+"color": "#A8473C",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Digastricus",
+"s": "Muscle that opens the mouth, along the ventromedial border of the mandible.",
+"o": "Paracondylar (jugular) process of the occipital bone.",
+"i": "Ventromedial border of the body of the mandible.",
+"a": "Lowers the mandible and opens the mouth.",
+"n": "- Rostral belly. Mandibular nerve (cranial nerve V).\n- Caudal belly. Facial nerve (cranial nerve VII)."
+},
+"ar": {
+"t": "ذات البطنين",
+"s": "عضلة تفتح الفم على طول الحافة البطنية الإنسية للفك السفلي.",
+"o": "الناتئ جار اللقمة للعظم القذالي.",
+"i": "الحافة البطنية الإنسية لجسم الفك السفلي.",
+"a": "تخفض الفك السفلي وتفتح الفم.",
+"n": "البطن المنقاري: العصب الفكي السفلي (V). البطن الذيلي: العصب الوجهي (VII)."
+}
+},
+{
+"id": "epaxial",
+"b": {
+"lv": "r",
+"ref": "H88,H100",
+"en": "Lumbar arteries (seven pairs) in the loin and the costocervical trunk in the neck.",
+"ar": "الشرايين القطنية (سبعة أزواج) في القطن، والجذع الضلعي الرقبي في الرقبة."
+},
+"chk": {
+"oi": "H49",
+"n": "H49"
+},
+"sys": "muscular",
+"nav": "M. iliocostalis, M. longissimus et M. transversospinalis (musculi epaxiales)",
+"region": "trunk",
+"paired": true,
+"color": "#963630",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Epaxial muscles",
+"s": "Muscle mass dorsal to the transverse processes along the vertebral column.",
+"o": "Ilium, sacrum, vertebral processes and ribs. Each bundle spans one or several segments.",
+"a": "Extend and stabilise the vertebral column. Acting on one side only, they bend it laterally.\nIn leaping and galloping, extension of the spine lengthens each stride.",
+"n": "Dorsal branches of the spinal nerves.",
+"c": "- Intramuscular injection. The lumbar epaxial muscles are, with the quadriceps, a common injection site in the cat.\n- Injection-site sarcoma. It can infiltrate these muscles along fascial planes. Surgery needs wide margins, about 5 cm laterally and two fascial planes deep, sometimes including the dorsal spinous processes.\n- Muscle condition. Their bulk is palpated for muscle condition scoring. Atrophy is an early sign of chronic disease, such as chronic kidney disease or hyperthyroidism, and of sarcopenia in older cats.\n- Ventroflexion of the neck. The way generalised muscle weakness shows in the cat, for example in hypokalaemic myopathy, thiamine deficiency or myasthenia gravis."
+},
+"ar": {
+"t": "العضلات فوق المحورية",
+"s": "كتلة عضلية ظهرية للنواتئ المستعرضة على طول العمود الفقري.",
+"o": "الحرقفة والعجز ونواتئ الفقرات والأضلاع؛ كل حزمة تمتد على قطعة أو عدة قطع.",
+"a": "تبسط العمود الفقري وتثبّته، وعمل جهة واحدة يثنيه جانبيًا. وبسط العمود يطيل الخطوة في القفز والعدو.",
+"n": "الفروع الظهرية للأعصاب الشوكية.",
+"c": "الجزء القطني موضع شائع للحقن العضلي. وقد ترتشح فيها ساركوما موضع الحقن، فتحتاج جراحتها إلى حواف واسعة."
+}
+},
+{
+"id": "esophagus",
+"b": {
+"lv": "n",
+"ref": "H158",
+"en": "Neck: branches of the common carotid arteries. Caudal part: bronchoesophageal branches. Abdominal part: left gastric artery.",
+"ar": "الرقبة: فروع السباتي الأصلي. الجزء الذيلي: فروع القصبي المريئي. الجزء البطني: المعدي الأيسر."
+},
+"x": {
+"en": "Dyce p. 430 says the muscle is striated throughout. Hudson & Hamilton p. 158 says it is smooth caudal to the heart. König p. 327 sides with Hudson & Hamilton: striated in the first two thirds, smooth in the last third.",
+"ar": "يذكر Dyce (ص 430) أن العضلة مخططة على طول المريء، ويذكر Hudson & Hamilton (ص 158) أنها ملساء ذيليًا للقلب. ويؤيد König (ص 327) أطلس القط: مخططة في الثلثين الأولين وملساء في الثلث الأخير."
+},
+"f": [
+{
+"ref": "D430",
+"en": "Caudal to the heart the mucosal folds turn oblique, giving a normal herring-bone pattern after barium.",
+"ar": "ذيليًا للقلب تصبح ثنيات المخاطية مائلة، فيظهر بعد الباريوم نمط طبيعي يشبه عظام السمك."
+},
+{
+"ref": "H158",
+"en": "It crosses the diaphragm through the right crus. Sewing needles, fish hooks and string are the usual foreign bodies.",
+"ar": "يعبر الحجاب الحاجز من ساقه اليمنى. والأجسام الغريبة المعتادة هي إبر الخياطة وخطاطيف الصيد والخيوط."
+}
+],
+"sys": "visceral",
+"nav": "Oesophagus",
+"region": "digestive",
+"paired": false,
+"color": "#C9806F",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-viscera",
+"en": {
+"t": "Esophagus",
+"s": "Muscular tube that carries food from the pharynx to the stomach. It runs through the neck, crosses the mediastinum and passes through the esophageal hiatus of the diaphragm to the cardia.",
+"c": "Its muscular coat is striated in the cranial two thirds and smooth in the caudal third.\nThe herringbone folds of the caudal thoracic esophagus on an esophagram are normal.\nRetained doxycycline or clindamycin can cause strictures; water or food should follow every dose.\nForeign bodies stop at the thoracic inlet, the heart base and the esophageal hiatus.\nThe esophagostomy tube is placed through the left side of the neck."
+},
+"ar": {
+"t": "المريء",
+"s": "أنبوب عضلي ينقل الطعام من البلعوم إلى المعدة. طبقته العضلية مخططة في الثلثين القحفيين وملساء في الثلث الذيلي.",
+"c": "بقاء الدوكسيسيكلين أو الكليندامايسين فيه قد يسبب تضيقًا؛ يُعطى ماء أو طعام بعد كل جرعة."
+}
+},
+{
+"id": "extensor-carpi-radialis",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Transverse cubital artery (a. transversa cubiti) and cranial interosseous artery, to the craniolateral forearm muscles.",
+"ar": "الشريان المرفقي المستعرض (a. transversa cubiti) والشريان بين العظمين القحفي، لعضلات الساعد القحفية الوحشية."
+},
+"chk": {
+"oi": "G87",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. extensor carpi radialis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#B04538",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Extensor carpi radialis",
+"s": "Extensor of the carpus on the cranial surface of the forearm.",
+"o": "Lateral supracondylar crest of the humerus.",
+"i": "- Extensor carpi radialis longus. Base of metacarpal bone II.\n- Extensor carpi radialis brevis. Base of metacarpal bone III.",
+"a": "Extends the carpus.",
+"n": "Radial nerve (n. radialis).",
+"c": "It is used in the neurological examination. Tapping its belly extends the carpus (extensor carpi radialis reflex), which tests the radial nerve."
+},
+"ar": {
+"t": "باسطة الرسغ الكعبرية",
+"s": "باسطة للرسغ على السطح القحفي للساعد.",
+"o": "العرف فوق اللقمة الوحشي لعظم العضد.",
+"i": "الطويلة: قاعدة عظم المشط II. القصيرة: قاعدة عظم المشط III.",
+"a": "تبسط الرسغ.",
+"n": "العصب الكعبري (n. radialis)."
+}
+},
+{
+"id": "extensor-carpi-ulnaris",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Transverse cubital artery (a. transversa cubiti) and cranial interosseous artery, to the craniolateral forearm muscles.",
+"ar": "الشريان المرفقي المستعرض (a. transversa cubiti) والشريان بين العظمين القحفي، لعضلات الساعد القحفية الوحشية."
+},
+"chk": {
+"oi": "D87",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. extensor carpi ulnaris",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#9E3E34",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Extensor carpi ulnaris",
+"s": "Caudal muscle of the lateral surface of the forearm, ending on the lateral side of the carpus.",
+"o": "Lateral epicondyle of the humerus.",
+"i": "Accessory carpal bone and the base of the fifth metacarpal.",
+"a": "Abducts the paw (bends the carpus laterally) and steadies the carpus.",
+"n": "Radial nerve (n. radialis)."
+},
+"ar": {
+"t": "باسطة الرسغ الزندية",
+"s": "العضلة الذيلية في السطح الوحشي للساعد.",
+"o": "اللقيمة الوحشية لعظم العضد.",
+"i": "العظم الرسغي الإضافي وقاعدة عظم المشط V.",
+"a": "تثني الرسغ وحشيًا وتثبّته.",
+"n": "العصب الكعبري (n. radialis)."
+}
+},
+{
+"id": "extensor-digitorum-communis",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Transverse cubital artery (a. transversa cubiti) and cranial interosseous artery, to the craniolateral forearm muscles.",
+"ar": "الشريان المرفقي المستعرض (a. transversa cubiti) والشريان بين العظمين القحفي، لعضلات الساعد القحفية الوحشية."
+},
+"chk": {
+"oi": "H61",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. extensor digitorum communis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#9C392F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Extensor digitorum communis",
+"s": "Extensor of the digits on the craniolateral surface of the forearm.",
+"o": "Lateral epicondyle of the humerus.",
+"i": "Extensor processes of the distal phalanges of digits II to V.",
+"a": "Extends the digital joints and the carpus.",
+"n": "Radial nerve (n. radialis).",
+"c": "- With a radial nerve injury the cat cannot extend its digits and knuckles over onto the dorsum of the paw.\n- Onychectomy (declawing) amputates the distal phalanx and with it the insertion of this tendon. It is banned in many countries and opposed by veterinary organisations."
+},
+"ar": {
+"t": "باسطة الأصابع المشتركة",
+"s": "باسطة للأصابع على السطح القحفي الوحشي للساعد.",
+"o": "اللقيمة الوحشية لعظم العضد.",
+"i": "النواتئ الباسطة للسلاميات القاصية للأصابع من الثاني إلى الخامس.",
+"a": "تبسط مفاصل الأصابع والرسغ.",
+"n": "العصب الكعبري (n. radialis).",
+"c": "عند إصابة العصب الكعبري لا يبسط القط أصابعه ويقف على ظهر القدم. ونزع المخالب يبتر السلامية البعيدة ومعها مرتكز هذا الوتر."
+}
+},
+{
+"id": "extensor-digitorum-lateralis",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Transverse cubital artery (a. transversa cubiti) and cranial interosseous artery, to the craniolateral forearm muscles.",
+"ar": "الشريان المرفقي المستعرض (a. transversa cubiti) والشريان بين العظمين القحفي، لعضلات الساعد القحفية الوحشية."
+},
+"chk": {
+"oi": "H61",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. extensor digitorum lateralis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A8473C",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Extensor digitorum lateralis",
+"s": "Digital extensor on the lateral surface of the forearm, caudal to the common digital extensor.",
+"o": "Lateral epicondyle of the humerus.",
+"i": "Phalanges of the lateral digits, together with the tendons of the common digital extensor.",
+"a": "Extends the joints of the lateral digits and the carpus.",
+"n": "Radial nerve (n. radialis)."
+},
+"ar": {
+"t": "باسطة الأصابع الوحشية (الطرف الأمامي)",
+"s": "باسطة للأصابع على السطح الوحشي للساعد، ذيليًا للباسطة المشتركة.",
+"o": "اللقيمة الوحشية لعظم العضد.",
+"i": "سلاميات الأصابع الوحشية مع أوتار الباسطة المشتركة.",
+"a": "تبسط مفاصل الأصابع الوحشية والرسغ.",
+"n": "العصب الكعبري (n. radialis)."
+}
+},
+{
+"id": "extensor-digitorum-longus",
+"b": {
+"lv": "r",
+"ref": "H107",
+"en": "Cranial tibial artery (a. tibialis cranialis), to the craniolateral leg muscles.",
+"ar": "الشريان الظنبوبي القحفي (a. tibialis cranialis)، لعضلات الساق القحفية الوحشية."
+},
+"chk": {
+"oi": "H73",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. extensor digitorum longus",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#AD4B3E",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Extensor digitorum longus",
+"s": "Digital extensor on the craniolateral surface of the crus, deep to the tibialis cranialis.",
+"o": "Extensor fossa of the lateral femoral condyle.",
+"i": "Extensor processes of the distal phalanges of digits II to V.",
+"a": "Extends the digits and flexes the tarsus.",
+"n": "Common fibular (peroneal) nerve (n. fibularis communis)."
+},
+"ar": {
+"t": "باسطة الأصابع الطويلة",
+"s": "باسطة للأصابع على السطح القحفي الوحشي للساق، عميقة تحت الظنبوبية القحفية.",
+"o": "الحفرة الباسطة في اللقمة الوحشية للفخذ.",
+"i": "النواتئ الباسطة للسلاميات القاصية للأصابع من الثاني إلى الخامس.",
+"a": "تبسط الأصابع وتثني الرصغ.",
+"n": "العصب الشظوي المشترك (n. fibularis communis)."
+}
+},
+{
+"id": "eyes",
+"b": {
+"lv": "n",
+"ref": "H243-244",
+"en": "Ciliary artery (a. ciliaris), from the maxillary rete. The ophthalmic artery is missing in many cats.",
+"ar": "الشريان الهدبي (a. ciliaris)، من الشبكة الفكية. ويغيب الشريان العيني في كثير من القطط."
+},
+"f": [
+{
+"ref": "H246",
+"en": "The large cornea makes up about 30% of the outer coat of the eyeball, typical of a night-active animal.",
+"ar": "تشكل القرنية الكبيرة نحو 30% من الغلاف الخارجي للمقلة، كما هو معتاد في الحيوانات الليلية."
+},
+{
+"ref": "H248",
+"en": "The tapetum fills the dorsal half of the fundus and is yellow to green. A weak ciliary muscle limits near focusing.",
+"ar": "يشغل البساط الشفاف النصف الظهري من قاع العين ولونه أصفر إلى أخضر. وضعف العضلة الهدبية يحد من المطابقة."
+}
+],
+"sys": "integumentary",
+"nav": "Oculus",
+"region": "head",
+"paired": true,
+"color": "#F4F1EA",
+"fid": "modeled",
+"src": "lovadahn-cat-model",
+"en": {
+"t": "Eyes",
+"s": "Eyeballs housed in very large, forward-facing orbits, protected by the eyelids and the third eyelid. Vertical slit pupil and a highly reflective tapetum lucidum.",
+"c": "The orbit is not closed by bone; the orbital ligament completes the ring.\nThe cornea covers almost the whole visible surface, so the sclera barely shows.\nA corneal sequestrum is a brown or black necrotic plaque typical of the cat.\nHypertensive retinopathy causes sudden blindness with dilated pupils.\nA diet poor in taurine causes retinal degeneration."
+},
+"ar": {
+"t": "العينان",
+"s": "مقلتان في حجاجين كبيرين متجهين إلى الأمام، والحدقة شق عمودي والبساط الشفاف شديد الانعكاس.",
+"c": "اعتلال الشبكية بارتفاع الضغط يسبب عمى مفاجئًا مع حدقتين متوسعتين."
+}
+},
+{
+"id": "femur",
+"f": [
+{
+"ref": "D490",
+"en": "In kittens the arteries in the ligament of the femoral head contribute much of its blood supply; in the dog they matter little.",
+"ar": "في صغار القطط تسهم شرايين رباط رأس الفخذ إسهامًا كبيرًا في ترويته، بينما أهميتها قليلة في الكلب."
+},
+{
+"ref": "H35",
+"en": "Each head of the gastrocnemius has a sesamoid bone behind the lower femur. It is normal on radiographs.",
+"ar": "لكل رأس من رأسي الساقية عظم سمسماني خلف أسفل الفخذ، وظهوره على الأشعة طبيعي."
+}
+],
+"sys": "skeletal",
+"nav": "Os femoris",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Femur",
+"s": "Long bone of the thigh. Articulates proximally with the acetabulum of the hip bone and distally with the tibia and the patella.",
+"c": "The longest bone of the cat; long, slender and fairly straight.\nIntramedullary pins and marrow aspiration enter through the trochanteric fossa.\nIn cats neutered early the capital physis closes later.\nCapital physeal dysplasia separates the femoral head without trauma, mainly in overweight neutered males.\nFeline osteosarcoma of the distal femur metastasises less than in the dog."
+},
+"ar": {
+"t": "عظم الفخذ",
+"s": "أطول عظام القط، نحيل ومستقيم نسبيًا. يتمفصل مع الحُقّ ومع الظنبوب والرضفة.",
+"c": "خلل تنسج مشاشة الرأس يفصل رأس الفخذ دون رضح، غالبًا في الذكور المخصية زائدة الوزن."
+}
+},
+{
+"id": "fibula",
+"f": [
+{
+"ref": "H35",
+"en": "It stays separate from the tibia throughout life.",
+"ar": "تبقى منفصلة عن الظنبوب مدى الحياة."
+}
+],
+"sys": "skeletal",
+"nav": "Fibula",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Fibula",
+"s": "Long, thin bone of the leg lateral to the tibia. It bears no weight, but gives attachment to muscles and forms the lateral malleolus, which stabilises the tarsus.",
+"c": "It runs the whole tibia, separated from it by the interosseous space.\nThe lateral collateral ligament of the stifle inserts on its head.\nThe fibular muscles and the lateral digital extensor arise from it.\nAn isolated fibular fracture rarely needs treatment.\nThe common fibular nerve crosses superficially near the head and can be injured."
+},
+"ar": {
+"t": "الشظية",
+"s": "عظم طويل رفيع وحشي للظنبوب لا يحمل وزنًا، ويشكل الكعب الوحشي الذي يثبّت الرصغ.",
+"c": "كسرها المعزول نادرًا ما يحتاج إلى علاج."
+}
+},
+{
+"id": "fibularis-brevis",
+"b": {
+"lv": "r",
+"ref": "H107",
+"en": "Cranial tibial artery (a. tibialis cranialis), to the craniolateral leg muscles.",
+"ar": "الشريان الظنبوبي القحفي (a. tibialis cranialis)، لعضلات الساق القحفية الوحشية."
+},
+"chk": {
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. fibularis brevis",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A5413A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Fibularis brevis",
+"s": "Small muscle of the distal lateral crus, ending on the fifth metatarsal.",
+"o": "Lateral surfaces of the distal half of the fibula and tibia.",
+"i": "Base of the fifth metatarsal.",
+"a": "Flexes the tarsus.",
+"n": "Common fibular (peroneal) nerve (n. fibularis communis)."
+},
+"ar": {
+"t": "الشظوية القصيرة",
+"s": "عضلة صغيرة في الجزء البعيد الوحشي من الساق.",
+"o": "السطوح الوحشية للنصف البعيد من الشظية والظنبوب.",
+"i": "قاعدة عظم المشط V.",
+"a": "تثني الرصغ.",
+"n": "العصب الشظوي المشترك (n. fibularis communis)."
+}
+},
+{
+"id": "fibularis-longus",
+"b": {
+"lv": "r",
+"ref": "H107",
+"en": "Cranial tibial artery (a. tibialis cranialis), to the craniolateral leg muscles.",
+"ar": "الشريان الظنبوبي القحفي (a. tibialis cranialis)، لعضلات الساق القحفية الوحشية."
+},
+"chk": {
+"oi": "G97",
+"n": "H217"
+},
+"x": {
+"en": "Dyce p. 97 names only the medial metatarsal bone as the insertion. König p. 266 agrees with Dyce: the medial metatarsal bone, in a general description.",
+"ar": "يذكر Dyce (ص 97) المشط الإنسي وحده مرتكزًا. ويوافق König (ص 266) كتاب Dyce: المشط الإنسي، في وصف عام للأنواع."
+},
+"sys": "muscular",
+"nav": "M. fibularis longus",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#9E3E34",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Fibularis longus",
+"s": "Muscle of the lateral crus whose tendon crosses the sole of the tarsus.",
+"o": "Lateral condyle of the tibia, head of the fibula and lateral collateral ligament of the stifle.",
+"i": "Fourth tarsal bone and the bases of the metatarsal bones, after crossing the plantar surface of the tarsus.",
+"a": "Rotates the paw medially (pronation) and flexes the tarsus.",
+"n": "Common fibular (peroneal) nerve (n. fibularis communis)."
+},
+"ar": {
+"t": "الشظوية الطويلة",
+"s": "عضلة وحشية في الساق يعبر وترها أسفل الرصغ.",
+"o": "اللقمة الوحشية للظنبوب، ورأس الشظية، والرباط الجانبي الوحشي للركبة.",
+"i": "العظم الرصغي الرابع وقواعد عظام المشط بعد عبور السطح الأخمصي للرصغ.",
+"a": "تدير القدم إنسيًا (كبّ) وتثني الرصغ.",
+"n": "العصب الشظوي المشترك (n. fibularis communis)."
+}
+},
+{
+"id": "flexor-carpi-radialis",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Deep antebrachial arteries (aa. profundae antebrachii), with the ulnar and caudal interosseous arteries, to the caudomedial forearm muscles.",
+"ar": "الشرايين الساعدية العميقة (aa. profundae antebrachii)، مع الزندي وبين العظمين الذيلي، لعضلات الساعد الذيلية الإنسية."
+},
+"chk": {
+"oi": "G87",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. flexor carpi radialis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A5413A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Flexor carpi radialis",
+"s": "Flexor of the carpus on the medial surface of the forearm.",
+"o": "Medial epicondyle of the humerus.",
+"i": "Palmar surface of the bases of the second and third metacarpals.",
+"a": "Flexes the carpus.",
+"n": "Median nerve (n. medianus)."
+},
+"ar": {
+"t": "مثنية الرسغ الكعبرية",
+"s": "مثنية للرسغ على السطح الإنسي للساعد.",
+"o": "اللقيمة الإنسية لعظم العضد.",
+"i": "السطح الراحي لقاعدتي عظمي المشط II وIII.",
+"a": "تثني الرسغ.",
+"n": "العصب الناصف (n. medianus)."
+}
+},
+{
+"id": "flexor-carpi-ulnaris",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Ulnar artery (a. ulnaris), which runs deep to this muscle, and the deep antebrachial arteries.",
+"ar": "الشريان الزندي (a. ulnaris)، ويمر عميقًا تحت هذه العضلة، والشرايين الساعدية العميقة."
+},
+"chk": {
+"oi": "G87",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. flexor carpi ulnaris",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A84236",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Flexor carpi ulnaris",
+"s": "Flexor of the carpus along the caudal border of the forearm.",
+"o": "- Humeral head (caput humerale). Medial epicondyle of the humerus.\n- Ulnar head (caput ulnare). Olecranon.",
+"i": "Accessory carpal bone (os carpi accessorium).",
+"a": "Flexes the carpus.",
+"n": "Ulnar nerve (n. ulnaris)."
+},
+"ar": {
+"t": "مثنية الرسغ الزندية",
+"s": "مثنية للرسغ على الحافة الذيلية للساعد.",
+"o": "الرأس العضدي: اللقيمة الإنسية للعضد. الرأس الزندي: الزُّج.",
+"i": "العظم الرسغي الإضافي.",
+"a": "تثني الرسغ.",
+"n": "العصب الزندي (n. ulnaris)."
+}
+},
+{
+"id": "flexor-digitorum-superficialis-pelvic",
+"b": {
+"lv": "r",
+"ref": "H106",
+"en": "Distal caudal femoral artery (a. caudalis femoris distalis) and muscular branches of the popliteal artery.",
+"ar": "الشريان الفخذي الذيلي القاصي (a. caudalis femoris distalis)، وفروع عضلية من الشريان المأبضي."
+},
+"chk": {
+"oi": "G98",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. flexor digitorum superficialis (membri pelvini)",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A5433A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Flexor digitorum superficialis (pelvic limb)",
+"s": "Flexor of the toes that arises between the heads of the gastrocnemius and caps the point of the hock.",
+"o": "Lateral supracondylar tuberosity of the femur.",
+"i": "Middle phalanges of digits II to V.",
+"a": "Flexes the digits and extends the tarsus.",
+"n": "Tibial nerve (n. tibialis).",
+"c": "- It is part of the common calcanean tendon. Its laceration or rupture makes the hock drop.\n- In feline aortic thromboembolism the caudal leg muscles become firm and painful from ischaemia."
+},
+"ar": {
+"t": "مثنية الأصابع السطحية (الطرف الخلفي)",
+"s": "مثنية للأصابع تنشأ بين رأسي الساقية ويغطي وترها قمة العرقوب.",
+"o": "الحدبة فوق اللقمة الوحشية لعظم الفخذ.",
+"i": "السلاميات الوسطى للأصابع II–V.",
+"a": "تثني الأصابع وتبسط الرصغ.",
+"n": "العصب الظنبوبي (n. tibialis).",
+"c": "جزء من الوتر العقبي المشترك، وانقطاعه يهبط بالعرقوب. وفي الانصمام الخثاري الأبهري تصبح عضلات الساق الذيلية صلبة ومؤلمة."
+}
+},
+{
+"id": "flexor-digitorum-superficialis-thoracic",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Deep antebrachial arteries (aa. profundae antebrachii), with the ulnar and caudal interosseous arteries, to the caudomedial forearm muscles.",
+"ar": "الشرايين الساعدية العميقة (aa. profundae antebrachii)، مع الزندي وبين العظمين الذيلي، لعضلات الساعد الذيلية الإنسية."
+},
+"chk": {
+"oi": "G87-88",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. flexor digitorum superficialis",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A44036",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Superficial digital flexor (thoracic limb)",
+"s": "Digital flexor in the middle of the caudal surface of the forearm.",
+"o": "Medial epicondyle of the humerus.",
+"i": "Palmar surface of the digits, by tendons that cross the palmar side of the carpus.",
+"a": "Flexes the digits and the carpus.",
+"n": "Median nerve (n. medianus)."
+},
+"ar": {
+"t": "مثنية الأصابع السطحية (الطرف الأمامي)",
+"s": "مثنية للأصابع في وسط السطح الذيلي للساعد.",
+"o": "اللقيمة الإنسية لعظم العضد.",
+"i": "السطح الراحي للأصابع بأوتار تعبر الجهة الراحية للرسغ.",
+"a": "تثني الأصابع والرسغ.",
+"n": "العصب الناصف (n. medianus)."
+}
+},
+{
+"id": "gastrocnemius",
+"b": {
+"lv": "r",
+"ref": "H106",
+"en": "Distal caudal femoral artery (a. caudalis femoris distalis) and muscular branches of the popliteal artery.",
+"ar": "الشريان الفخذي الذيلي القاصي (a. caudalis femoris distalis)، وفروع عضلية من الشريان المأبضي."
+},
+"chk": {
+"oi": "G97-98",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. gastrocnemius",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#9D382E",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Gastrocnemius",
+"s": "Calf muscle that extends the tarsus through the common calcanean tendon.",
+"o": "Lateral and medial supracondylar tuberosities of the femur.",
+"i": "Calcaneal tuber (tuber calcanei).",
+"a": "Extends the tarsus and flexes the stifle.",
+"n": "Tibial nerve (n. tibialis).",
+"c": "Feline aortic thromboembolism:\nIt is almost always secondary to cardiomyopathy. A thrombus lodges at the aortic trifurcation.\n- The pelvic limbs become paretic, cold and pulseless at the femoral artery, with pale or cyanotic pads.\n- The gastrocnemius and cranial tibial muscles become firm and painful from ischaemic neuromyopathy.\n- Reperfusion can cause hyperkalaemia.\nPlantigrade stance:\nDiabetic neuropathy in the cat causes a plantigrade stance: the cat walks with its hocks on the ground.\nRupture or laceration of the common calcanean tendon also makes the hock drop."
+},
+"ar": {
+"t": "الساقية (عضلة بطن الساق)",
+"s": "تبسط الرصغ عبر الوتر العقبي المشترك.",
+"o": "الحدبتان فوق اللقمتين الوحشية والإنسية لعظم الفخذ.",
+"i": "حدبة العقب.",
+"a": "تبسط الرصغ وتثني الركبة.",
+"n": "العصب الظنبوبي (n. tibialis).",
+"c": "في الانصمام الخثاري الأبهري، وغالبًا ما يكون ثانويًا لاعتلال عضلة القلب، تصبح صلبة ومؤلمة، ويكون الطرفان الخلفيان باردين بلا نبض فخذي."
+}
+},
+{
+"id": "gluteus-medius",
+"b": {
+"lv": "n",
+"ref": "H110",
+"en": "Cranial gluteal artery (a. glutea cranialis), which ends in this muscle and the deep gluteal.",
+"ar": "الشريان الألوي القحفي (a. glutea cranialis)، وينتهي في هذه العضلة وفي الألوية العميقة."
+},
+"chk": {
+"oi": "G94",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. gluteus medius",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A13B31",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Gluteus medius",
+"s": "Thick muscle of the croup from the wing of the ilium to the greater trochanter; the main extensor of the hip.",
+"o": "Gluteal surface and crest of the ilium, and the gluteal fascia.",
+"i": "Greater trochanter of the femur (trochanter major).",
+"a": "Extends the hip and abducts the pelvic limb.",
+"n": "Cranial gluteal nerve (n. gluteus cranialis)."
+},
+"ar": {
+"t": "الألوية الوسطى",
+"s": "عضلة سميكة في الكفل، وهي الباسطة الرئيسية للورك.",
+"o": "السطح الألوي للحرقفة وعرفها، واللفافة الألوية.",
+"i": "المدور الكبير لعظم الفخذ.",
+"a": "تبسط الورك وتبعّد الطرف الخلفي.",
+"n": "العصب الألوي القحفي (n. gluteus cranialis)."
+}
+},
+{
+"id": "gluteus-superficialis",
+"b": {
+"lv": "r",
+"ref": "H111",
+"en": "Caudal gluteal artery (a. glutea caudalis), to the gluteal, hamstring and tail muscles.",
+"ar": "الشريان الألوي الذيلي (a. glutea caudalis)، لعضلات الألية وخلف الفخذ والذيل."
+},
+"chk": {
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. gluteus superficialis",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#B6503F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Gluteus superficialis",
+"s": "Thin, flat muscle of the croup, caudal to the gluteus medius.",
+"o": "Last sacral vertebrae, first caudal vertebrae and gluteal fascia.",
+"i": "Greater trochanter of the femur, on the caudolateral side of its base. Some of its fibres continue into the fascia lata.",
+"a": "Extends the hip and abducts the pelvic limb.",
+"n": "Caudal gluteal nerve (n. gluteus caudalis)."
+},
+"ar": {
+"t": "الألوية السطحية",
+"s": "عضلة رقيقة مسطحة في الكفل، ذيلية للألوية الوسطى.",
+"o": "آخر الفقرات العجزية وأولى الفقرات الذيلية واللفافة الألوية.",
+"i": "المدور الكبير للفخذ عند الجانب الذيلي الوحشي لقاعدته، وتستمر بعض أليافها في اللفافة العريضة.",
+"a": "تبسط الورك وتبعّد الطرف الخلفي.",
+"n": "العصب الألوي الذيلي (n. gluteus caudalis)."
+}
+},
+{
+"id": "gracilis",
+"b": {
+"lv": "r",
+"ref": "H106",
+"en": "Medial circumflex femoral artery (from the deep femoral) and proximal caudal femoral artery.",
+"ar": "الشريان المنعطف الفخذي الإنسي (من الفخذي العميق)، والشريان الفخذي الذيلي الداني."
+},
+"chk": {
+"oi": "G95",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. gracilis",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#B95646",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Gracilis",
+"s": "Broad, flat muscle of the medial thigh.",
+"o": "Pelvic symphysis, through the symphyseal tendon.",
+"i": "Medial surface of the proximal tibia, through an aponeurosis continuous with the crural fascia.",
+"a": "Adducts the pelvic limb, extends the hip and flexes the stifle.",
+"n": "Obturator nerve (n. obturatorius).",
+"c": "Fibrotic myopathy of the caudal thigh muscles is known in German Shepherd dogs. In the cat it is only exceptionally reported."
+},
+"ar": {
+"t": "الرشيقة",
+"s": "عضلة عريضة مسطحة في الجهة الإنسية للفخذ.",
+"o": "الارتفاق الحوضي عبر الوتر الارتفاقي.",
+"i": "السطح الإنسي لأعلى الظنبوب عبر صفاق متصل بلفافة الساق.",
+"a": "تقرّب الطرف وتبسط الورك وتثني الركبة.",
+"n": "العصب السدادي (n. obturatorius).",
+"c": "الاعتلال الليفي لعضلات الفخذ الذيلية معروف في الراعي الألماني، ونادر جدًا في القط."
+}
+},
+{
+"id": "great-vessels",
+"f": [
+{
+"ref": "H101",
+"en": "Paired branches of the abdominal aorta, from cranial to caudal: phrenicoabdominal, renal, ovarian or testicular, deep circumflex iliac.",
+"ar": "الفروع المزدوجة للأبهر البطني من القحفي إلى الذيلي: الحجابي البطني، ثم الكلوي، ثم المبيضي أو الخصوي، ثم المنعطف الحرقفي العميق."
+},
+{
+"ref": "H101",
+"en": "The caudal vena cava forms at about L7–S1, where the two common iliac veins meet.",
+"ar": "يتكون الأجوف الذيلي عند نحو L7–S1 من التقاء الوريدين الحرقفيين المشتركين."
+}
+],
+"sys": "visceral",
+"nav": "Aorta et vena cava caudalis",
+"region": "cardiovascular",
+"paired": false,
+"color": "#B02A24",
+"fid": "modeled",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Aorta and caudal vena cava",
+"s": "Great vessels of the trunk. The descending aorta runs along the roof of the thorax and abdomen; the caudal vena cava returns blood from the abdomen and pelvic limbs to the right atrium.",
+"c": "The aorta ends at the aortic trifurcation, giving the internal iliacs and the median sacral artery.\nThe thrombus forms in an enlarged left atrium, mostly from hypertrophic cardiomyopathy.\nIt lodges most often at the trifurcation as a saddle thrombus.\nCold, paralysed pelvic limbs with no femoral pulse point to thromboembolism.\nFeline portosystemic shunts are usually single and extrahepatic, often from the left gastric vein."
+},
+"ar": {
+"t": "الأبهر والوريد الأجوف الذيلي",
+"s": "ينزل الأبهر على سقف الصدر والبطن، ويعيد الأجوف الذيلي الدم من البطن والطرفين الخلفيين إلى الأذين الأيمن.",
+"c": "تستقر الخثرة غالبًا عند التفرع الأبهري (الخثرة السرجية)، وطرفان خلفيان باردان بلا نبض يشيران إليها."
+}
+},
+{
+"id": "heart",
+"b": {
+"lv": "n",
+"ref": "H81",
+"en": "Right and left coronary arteries (aa. coronariae); the left is the larger.",
+"ar": "الشريانان التاجيان (aa. coronariae)، والأيسر هو الأكبر."
+},
+"f": [
+{
+"ref": "H80",
+"en": "It weighs about 9–12 g in adult females and 11–18 g in adult males.",
+"ar": "يزن نحو 9–12 غ في الأنثى البالغة و11–18 غ في الذكر البالغ."
+},
+{
+"ref": "H84-85",
+"en": "Hypertrophic cardiomyopathy thickens the left ventricle; the dilated form has been linked to taurine deficiency. Both can throw a clot.",
+"ar": "يثخّن اعتلال العضلة الضخامي البطين الأيسر، أما الشكل التوسعي فارتبط بنقص التورين. وكلاهما قد يسبب خثرة."
+},
+{
+"ref": "H80",
+"en": "To drain the pericardium, the needle enters the ventral part of the right sixth or seventh intercostal space, with the cat lying on its left side.",
+"ar": "لبزل التامور تُدخل الإبرة في الجزء البطني من الحيز الوربي السادس أو السابع الأيمن والقط مستلقٍ على جنبه الأيسر."
+}
+],
+"sys": "visceral",
+"nav": "Cor",
+"region": "cardiovascular",
+"paired": false,
+"color": "#9A2D26",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-viscera",
+"en": {
+"t": "Heart",
+"s": "Four-chambered muscular organ in the middle mediastinum, roughly between the 3rd and 6th ribs. In the cat it is small and elongated, and with age it tends to lie more horizontally on the sternum.",
+"c": "Thrombi in the cardiomyopathies form in the left auricle.\nA gallop rhythm in a cat is always abnormal and suggests cardiomyopathy.\nThe normal vertebral heart score is about 7.5 ± 0.3 vertebrae, lower than in the dog.\nThe left ventricular septum and free wall measure under 6 mm in diastole.\nHypertrophic cardiomyopathy affects roughly one in seven apparently healthy cats."
+},
+"ar": {
+"t": "القلب",
+"s": "عضو عضلي بأربع حجرات بين الضلعين 3 و6 تقريبًا. صغير متطاول في القط، ويميل مع العمر إلى الاستلقاء على القص.",
+"c": "مقياس القلب الفقري الطبيعي نحو 7.5 ± 0.3، أقل من الكلب. ونظم الخبب غير طبيعي دائمًا."
+}
+},
+{
+"id": "humerus",
+"f": [
+{
+"ref": "D480,H34",
+"en": "The supracondylar foramen carries the brachial artery as well as the median nerve, but not the vein. Both are at risk in fractures here.",
+"ar": "يمر في الثقبة فوق اللقمة الشريان العضدي مع العصب الناصف، لا الوريد. وكلاهما معرض للأذى في كسور هذه المنطقة."
+}
+],
+"sys": "skeletal",
+"nav": "Humerus",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Humerus",
+"s": "Long bone of the arm. It articulates with the scapula at the shoulder and with the radius and ulna at the elbow.",
+"c": "In the medial approach the median nerve must be protected at the supracondylar foramen.\nUnlike the dog, the cat has no supratrochlear foramen.\nThe radial nerve crosses the distal third of the bone and is at risk in shaft fractures.\nThe greater tubercle is palpable and forms the \"point of the shoulder\".\nFeline osteosarcoma metastasises far less than canine, so amputation can give long survival."
+},
+"ar": {
+"t": "عظم العضد",
+"s": "عظم طويل يتمفصل مع لوح الكتف ومع الكعبرة والزند. فيه ثقبة فوق اللقمة يمر فيها العصب الناصف.",
+"c": "خلافًا للكلب لا توجد في القط ثقبة فوق البكرة. ويجب حماية العصب الناصف في المدخل الإنسي."
+}
+},
+{
+"id": "hyoid",
+"f": [
+{
+"ref": "H25",
+"en": "Only the basihyoid is single; all other parts are paired. It joins the skull dorsally and the thyroid cartilage caudally.",
+"ar": "العظم القاعدي وحده مفرد، وبقية الأجزاء مزدوجة. ويتصل ظهريًا بالجمجمة وذيليًا بالغضروف الدرقي."
+}
+],
+"sys": "skeletal",
+"nav": "Apparatus hyoideus",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "illustrative",
+"src": "placeholder",
+"en": {
+"t": "Hyoid apparatus",
+"s": "Chain of small bones that suspends the tongue and larynx from the skull. In the domestic cat it is fully ossified.",
+"c": "It hangs from the tympanic region of the skull and does not articulate with the mandible.\nThe basihyoid, unpaired and transverse, is the body of the apparatus at the root of the tongue.\nThe thyrohyoids articulate with the thyroid cartilage of the larynx.\nPurring comes from rhythmic contraction of the intrinsic muscles of the larynx.\nIn every vomiting cat, lift the tongue to look for a linear foreign body."
+},
+"ar": {
+"t": "الجهاز اللامي",
+"s": "سلسلة عظام صغيرة تعلّق اللسان والحنجرة بالجمجمة، متعظمة بالكامل في القط الأليف.",
+"c": "القطعة القاعدية المفردة هي جسم الجهاز عند جذر اللسان."
+}
+},
+{
+"id": "infraspinatus",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Suprascapular artery (a. suprascapularis) to the cranial scapular region, and the subscapular artery to the rest of the shoulder.",
+"ar": "الشريان فوق الكتفي (a. suprascapularis) لمنطقة الكتف القحفية، والشريان تحت الكتفي لبقية الكتف."
+},
+"chk": {
+"oi": "G84",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. infraspinatus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#973329",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Infraspinatus",
+"s": "Fills the infraspinous fossa of the scapula. It is a lateral rotator and stabiliser of the shoulder.",
+"o": "Infraspinous fossa (fossa infraspinata) of the scapula.",
+"i": "Lateral surface of the greater tubercle of the humerus, distal to the supraspinatus insertion.",
+"a": "- Abducts the arm and rotates it laterally.\n- Depending on the position of the shoulder, it helps flex or extend it.\n- It also works as a lateral collateral ligament of the joint.",
+"n": "Suprascapular nerve (n. suprascapularis).",
+"c": "- Suprascapular nerve injury causes atrophy of the supraspinatus and infraspinatus. The spine of the scapula is left very prominent.\n- Palpating the muscle over the scapula is part of muscle condition scoring in the cat."
+},
+"ar": {
+"t": "تحت الشوكة",
+"s": "تملأ الحفرة تحت الشوكة وتثبّت الكتف.",
+"o": "الحفرة تحت الشوكة في لوح الكتف.",
+"i": "السطح الوحشي للحديبة الكبرى للعضد، أسفل مرتكز فوق الشوكة.",
+"a": "تبعّد العضد وتديره وحشيًا، وتعمل كرباط جانبي وحشي للمفصل.",
+"n": "العصب فوق الكتف (n. suprascapularis).",
+"c": "إصابة العصب فوق الكتف تضمرها مع فوق الشوكة فتبرز شوكة الكتف بوضوح."
+}
+},
+{
+"id": "kidneys",
+"b": {
+"lv": "n",
+"ref": "H101,H172",
+"en": "Renal arteries (aa. renales), from the aorta near L1–L2. Together the kidneys take 25% of cardiac output.",
+"ar": "الشريانان الكلويان (aa. renales)، من الأبهر قرب L1–L2. تستقبل الكليتان معًا 25% من نتاج القلب."
+},
+"f": [
+{
+"ref": "H172",
+"en": "The right kidney extends from L1 to L4 and the left from L2 to L5.",
+"ar": "تمتد اليمنى من L1 إلى L4 واليسرى من L2 إلى L5."
+},
+{
+"ref": "H172",
+"en": "Its large capsular veins, unique among domestic mammals, make bleeding after needle biopsy more likely.",
+"ar": "أوردتها المحفظية الكبيرة، التي تنفرد بها بين الثدييات الأليفة، تزيد احتمال النزف بعد الخزعة بالإبرة."
+},
+{
+"ref": "D457",
+"en": "The cut surface looks yellowish red from normal fat in the tubules, most marked in neutered males and pregnant females.",
+"ar": "يبدو سطح المقطع أحمر مصفرًا بسبب دهن طبيعي في النبيبات، ويكون أوضح في الذكور المخصية والإناث الحوامل."
+}
+],
+"sys": "visceral",
+"nav": "Renes",
+"region": "urinary",
+"paired": true,
+"color": "#7A3428",
+"fid": "scan",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Kidneys",
+"s": "Bean-shaped retroperitoneal organs on either side of the aorta and caudal vena cava. In the cat they are relatively large, mobile and easy to palpate, with capsular veins visible on their surface.",
+"c": "The right kidney lies at about L1–L4; the left, somewhat more caudal, at L2–L5.\nOn a ventrodorsal radiograph each kidney measures 2 to 3 times the body of L2.\nChronic kidney disease is staged with creatinine and SDMA.\nPolycystic kidney disease of Persians is autosomal dominant, from the PKD1 gene.\nWith a ureterolith the obstructed kidney enlarges while the other is often already atrophied."
+},
+"ar": {
+"t": "الكليتان",
+"s": "كبيرتان نسبيًا ومتحركتان وسهلتا الجس في القط، وتظهر الأوردة المحفظية على سطحهما.",
+"c": "طول الكلية الطبيعي 2–3 أضعاف جسم L2. وتعدد كيسات الكلى في الفارسي وراثي سائد."
+}
+},
+{
+"id": "large-intestine",
+"b": {
+"lv": "n",
+"ref": "H100,H163",
+"en": "Cranial mesenteric, caudal mesenteric and internal pudendal arteries, in order from caecum to rectum.",
+"ar": "المساريقي القحفي ثم المساريقي الذيلي ثم الفرجي الباطن، بالترتيب من الأعور إلى المستقيم."
+},
+"f": [
+{
+"ref": "H163",
+"en": "The cecum is short and comma-shaped but rich in lymph nodules. The colon turns left at about L2.",
+"ar": "الأعور قصير بشكل فاصلة لكنه غني بالعقيدات اللمفية. وينعطف القولون يسارًا عند نحو L2."
+},
+{
+"ref": "D446",
+"en": "The ileocecocolic junction is palpable at L4. Its firmness can be mistaken for a tumor or an intussusception.",
+"ar": "يُجس الملتقى اللفائفي الأعوري القولوني عند L4، وقد تُظن صلابته ورمًا أو انغلافًا معويًا."
+}
+],
+"sys": "visceral",
+"nav": "Intestinum crassum",
+"region": "digestive",
+"paired": false,
+"color": "#CF9476",
+"fid": "modeled",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Large intestine",
+"s": "Final part of the digestive tube, from the ileocolic orifice to the anus. In the cat it is short and simple, shaped like a question mark, and made up of a small caecum, the colon and the rectum.",
+"c": "The descending colon is the longest segment and runs along the left dorsal abdomen.\nThe most common form of megacolon is idiopathic.\nA colon to L5 body ratio above about 1.5 suggests megacolon.\nMalunited pelvic fractures narrow the pelvic canal and can cause megacolon.\nIn young cattery cats with colitis, consider Tritrichomonas blagburni."
+},
+"ar": {
+"t": "الأمعاء الغليظة",
+"s": "قصيرة وبسيطة تشبه علامة الاستفهام: أعور صغير وقولون ومستقيم.",
+"c": "نسبة قطر القولون إلى جسم L5 فوق نحو 1.5 توحي بتضخم القولون."
+}
+},
+{
+"id": "latissimus-dorsi",
+"b": {
+"lv": "n",
+"ref": "H96",
+"en": "Thoracodorsal artery (a. thoracodorsalis), from the subscapular, and the lateral thoracic artery.",
+"ar": "الشريان الصدري الظهري (a. thoracodorsalis) من تحت الكتفي، والشريان الصدري الوحشي."
+},
+"chk": {
+"oi": "G84",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. latissimus dorsi",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#B8584A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Latissimus dorsi",
+"s": "Large triangular muscle of the thoracic wall that draws the thoracic limb caudally.",
+"o": "Thoracolumbar fascia, which attaches it to the spinous processes of the caudal thoracic and lumbar vertebrae.",
+"i": "Teres major tuberosity (tuberositas teres major), on the medial surface of the humerus.",
+"a": "- Flexes the shoulder and draws the limb caudally.\n- With the limb planted, it pulls the trunk cranially, as when climbing.",
+"n": "Thoracodorsal nerve (n. thoracodorsalis).",
+"c": "- Feline injection-site sarcoma on the lateral thoracic wall or in the interscapular region can infiltrate this muscle. It then has to be partly removed.\n- Its size and constant vascular pedicle make it a useful muscle flap for reconstructing defects of the thoracic wall, including those left by resection of these sarcomas."
+},
+"ar": {
+"t": "العريضة الظهرية",
+"s": "عضلة مثلثة كبيرة على جدار الصدر.",
+"o": "اللفافة الصدرية القطنية المرتبطة بالنواتئ الشوكية للفقرات الصدرية الذيلية والقطنية.",
+"i": "حدبة المدورة الكبيرة على السطح الإنسي للعضد.",
+"a": "تثني الكتف وتسحب الطرف ذيليًا، وعند ثبات الطرف تسحب الجذع قحفيًا كما في التسلق.",
+"n": "العصب الصدري الظهري (n. thoracodorsalis).",
+"c": "قد ترتشح فيها ساركوما موضع الحقن، وسويقتها الوعائية الثابتة تجعلها سديلة مفيدة لترميم جدار الصدر."
+}
+},
+{
+"id": "liver",
+"b": {
+"lv": "n",
+"ref": "H166",
+"en": "Hepatic artery (a. hepatica) for nutrition and the portal vein for function.",
+"ar": "الشريان الكبدي (a. hepatica) للتغذية، والوريد البابي للدم الوظيفي."
+},
+"f": [
+{
+"ref": "H166",
+"en": "Lobes: left lateral and medial, quadrate, right medial and lateral, and caudate with two processes. The right kidney fits against the caudate process.",
+"ar": "الفصوص: أيسر وحشي وإنسي، ومربع، وأيمن إنسي ووحشي، ومذنّب ذو ناتئين. وتستند الكلية اليمنى إلى الناتئ المذنّب."
+},
+{
+"ref": "H166",
+"en": "The gallbladder sits so deep that it can be seen from both surfaces of the liver. It is sometimes double.",
+"ar": "تقع المرارة عميقًا حتى إنها تُرى من سطحي الكبد كليهما، وقد تكون مزدوجة أحيانًا."
+}
+],
+"sys": "visceral",
+"nav": "Hepar",
+"region": "digestive",
+"paired": false,
+"color": "#6B2A21",
+"fid": "scan",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Liver",
+"s": "The largest gland of the body. It fills the cranial abdomen against the diaphragm, almost entirely within the costal arch, and is divided by deep fissures into well-separated lobes.",
+"c": "The bile duct joins the main pancreatic duct before the major duodenal papilla.\nThat common opening favours triaditis of the biliary tract, pancreas and small intestine.\nHepatic lipidosis develops when a cat, often obese, stops eating for several days.\nLipidosis is treated with assisted feeding, usually through an esophagostomy tube.\nIts limited glucuronidation makes paracetamol toxic to the cat."
+},
+"ar": {
+"t": "الكبد",
+"s": "أكبر غدد الجسم، داخل القوس الضلعية بالكامل تقريبًا، وتقسمه شقوق عميقة إلى فصوص واضحة الانفصال.",
+"c": "يحدث التشحم الكبدي حين يتوقف القط، السمين غالبًا، عن الأكل عدة أيام؛ وعلاجه التغذية المساعدة."
+}
+},
+{
+"id": "lungs",
+"b": {
+"lv": "n",
+"ref": "H88-89",
+"en": "Bronchi: bronchial arteries, from the bronchoesophageal. Gas exchange: pulmonary arteries.",
+"ar": "القصبات: الشرايين القصبية من القصبي المريئي. تبادل الغازات: الشرايين الرئوية."
+},
+"f": [
+{
+"ref": "H145",
+"en": "Drain the chest at the middle of the eighth intercostal space, just dorsal to the costochondral junction, to stay clear of heart and lung.",
+"ar": "يُبزل الصدر في منتصف الحيز الوربي الثامن، ظهريًا للملتقى الضلعي الغضروفي مباشرة، لتجنب القلب والرئة."
+},
+{
+"ref": "H146",
+"en": "They can be heard well only in a small triangle behind the triceps, below the back muscles, bounded caudally by a line from the sixth costochondral junction to the eleventh space.",
+"ar": "لا تُسمع جيدًا إلا في مثلث صغير خلف ثلاثية الرؤوس وتحت عضلات الظهر، يحده ذيليًا خط من الملتقى الضلعي الغضروفي السادس إلى الحيز الحادي عشر."
+}
+],
+"sys": "visceral",
+"nav": "Pulmones",
+"region": "respiratory",
+"paired": true,
+"color": "#E3A3A0",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-viscera",
+"en": {
+"t": "Lungs",
+"s": "Organs of gas exchange that fill the pleural cavity. As in the dog, the left lung has two lobes and the right lung four.",
+"c": "The thin, often incomplete feline mediastinum makes pneumothorax usually bilateral.\nThoracocentesis is done at about the 7th–8th intercostal space.\nIn feline asthma the right middle lobe can collapse.\nThrough lung-digit syndrome, pulmonary carcinoma can present as lameness.\nAelurostrongylus abstrusus causes a bronchointerstitial pattern that can be mistaken for asthma."
+},
+"ar": {
+"t": "الرئتان",
+"s": "عضوا تبادل الغازات. لليسرى فصان ولليمنى أربعة كما في الكلب.",
+"c": "المنصف الرقيق يجعل استرواح الصدر ثنائي الجانب عادة. وفي ربو القطط قد ينخمص الفص الأوسط الأيمن."
+}
+},
+{
+"id": "mandible",
+"f": [
+{
+"ref": "H24",
+"en": "The symphysis is a fibrocartilaginous joint; the jaw joint is synovial and contains a disk. König p. 321 calls that disk very thin or absent in the cat.",
+"ar": "الارتفاق الفكي مفصل ليفي غضروفي، أما مفصل الفك فزليلي وفيه قرص. ويصفه König (ص 321) في القط بأنه رقيق جدًا أو غائب."
+}
+],
+"sys": "skeletal",
+"nav": "Mandibula",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "scan",
+"src": "risd-nature-lab",
+"en": {
+"t": "Mandible",
+"s": "Bone of the lower jaw. Two hemimandibles joined by a symphysis that never ossifies, holding the lower teeth, with a condyle that works as a hinge against the temporal bone.",
+"c": "Symphyseal separation is the most common mandibular injury of the cat.\nThe permanent dental formula of the cat adds up to 30 teeth.\nThe lower first molar (309/409) is the lower carnassial tooth.\nThe mandibular third premolars (307/407) are the teeth most affected by tooth resorption.\nSquamous cell carcinoma is the most common malignant oral tumour of the cat."
+},
+"ar": {
+"t": "الفك السفلي",
+"s": "نصفان يلتقيان عند ارتفاق لا يتعظم، ولقمته تعمل كمفصلة مع العظم الصدغي.",
+"c": "انفصال الارتفاق أكثر إصابات الفك السفلي شيوعًا في القط."
+}
+},
+{
+"id": "masseter",
+"b": {
+"lv": "n",
+"ref": "H92",
+"en": "Superficial temporal artery (a. temporalis superficialis).",
+"ar": "الشريان الصدغي السطحي (a. temporalis superficialis)."
+},
+"chk": {
+"oi": "H48",
+"n": "H48"
+},
+"sys": "muscular",
+"nav": "M. masseter",
+"region": "head",
+"paired": true,
+"color": "#B04A3A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Masseter",
+"s": "Thick masticatory muscle of the cheek, between the zygomatic arch and the mandible.",
+"o": "Ventral border and medial surface of the zygomatic arch.",
+"i": "Masseteric fossa and ventral border of the caudal part of the mandible.",
+"a": "Elevates the mandible and closes the mouth.",
+"n": "Masseteric nerve, from the mandibular nerve (cranial nerve V).",
+"c": "Atrophy limited to one side suggests a lesion of the mandibular nerve on that side."
+},
+"ar": {
+"t": "الماضغة",
+"s": "عضلة مضغ سميكة في الخد.",
+"o": "الحافة البطنية والسطح الإنسي للقوس الوجني.",
+"i": "الحفرة الماضغية والحافة البطنية للجزء الذيلي من الفك السفلي.",
+"a": "ترفع الفك السفلي وتغلق الفم.",
+"n": "العصب الماضغي من العصب الفكي السفلي (العصب القحفي V).",
+"c": "ضمور جهة واحدة يوحي بآفة في العصب الفكي السفلي لتلك الجهة."
+}
+},
+{
+"id": "metacarpus",
+"f": [
+{
+"ref": "H34",
+"en": "Behind the joint between each of metacarpals II–V and its digit lies a pair of small sesamoid bones.",
+"ar": "خلف مفصل كل من الأمشاط II–V مع إصبعه يوجد زوج من العظام السمسمانية الصغيرة."
+}
+],
+"sys": "skeletal",
+"nav": "Ossa metacarpalia",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Metacarpus",
+"s": "Five long bones of the forepaw, between the carpus and the digits. The first, of the dewclaw, is short; the third and fourth are the longest.",
+"c": "The cat is digitigrade and stands on its digits only, with the metacarpus nearly vertical.\nThe central metacarpals III and IV bear most of the load.\nEach digit has two proximal sesamoid bones on the palmar side of the metacarpal head.\nFractures of one or two metacarpals are often managed with a splint.\nInherited polydactyly mainly affects the medial side of the forepaw."
+},
+"ar": {
+"t": "عظام المشط الأمامية",
+"s": "خمسة عظام طويلة بين الرسغ والأصابع. III وIV الأطول.",
+"c": "كسر عظم أو عظمين يُعالج غالبًا بجبيرة."
+}
+},
+{
+"id": "metatarsus",
+"f": [
+{
+"ref": "H35",
+"en": "The four complete metatarsals are about twice as long as the metacarpals.",
+"ar": "طول عظام المشط الأربعة الكاملة نحو ضعف نظيراتها في الطرف الأمامي."
+}
+],
+"sys": "skeletal",
+"nav": "Ossa metatarsalia",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Metatarsus",
+"s": "Long bones of the hind paw between the tarsus and the digits. The cat has four functional metatarsals (II to V); the first is a vestige.",
+"c": "With only a vestigial metatarsal I, the cat usually has no dewclaw on the pelvic limb.\nThe metatarsals are longer than the metacarpals.\nThe central metatarsals III and IV bear most of the load.\nScottish Fold osteochondrodysplasia gives short metatarsals with plantar exostoses.\nIn diabetic neuropathy the whole metatarsus rests on the ground."
+},
+"ar": {
+"t": "عظام المشط الخلفية",
+"s": "أربعة عظام وظيفية (II–V)، والأول أثري.",
+"c": "خلل التنسج العظمي الغضروفي في السكوتش فولد يقصّرها مع أعران أخمصية."
+}
+},
+{
+"id": "mylohyoideus",
+"b": {
+"lv": "r",
+"ref": "H92",
+"en": "Branches of the external carotid artery (a. carotis externa). The book does not name the branch.",
+"ar": "فروع الشريان السباتي الظاهر (a. carotis externa)، ولم يسمِّ الكتاب الفرع."
+},
+"chk": {
+"oi": "H48",
+"n": "H48"
+},
+"sys": "muscular",
+"nav": "M. mylohyoideus",
+"region": "head",
+"paired": true,
+"color": "#AD4B3E",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Mylohyoideus",
+"s": "Thin transverse sheet between the two halves of the mandible, in the floor of the mouth.",
+"o": "Medial surface of the body of the mandible.",
+"i": "Median fibrous raphe, shared with the muscle of the other side, and the basihyoid bone.",
+"a": "Raises the floor of the mouth and the tongue, as in the first stage of swallowing.",
+"n": "Mylohyoid nerve, from the mandibular nerve (cranial nerve V)."
+},
+"ar": {
+"t": "الضرسية اللامية",
+"s": "صفيحة مستعرضة رقيقة بين نصفي الفك السفلي في أرضية الفم.",
+"o": "السطح الإنسي لجسم الفك السفلي.",
+"i": "الرفاء الليفي الناصف والعظم اللامي القاعدي.",
+"a": "ترفع أرضية الفم واللسان في المرحلة الأولى من البلع.",
+"n": "العصب الضرسي اللامي من العصب الفكي السفلي (V)."
+}
+},
+{
+"id": "obliquus-capitis-caudalis",
+"b": {
+"lv": "r",
+"ref": "H92",
+"en": "Occipital artery (a. occipitalis), which joins the vertebral artery.",
+"ar": "الشريان القذالي (a. occipitalis)، ويتفاغر مع الشريان الفقري."
+},
+"chk": {
+"oi": "H49",
+"n": "H49"
+},
+"sys": "muscular",
+"nav": "M. obliquus capitis caudalis",
+"region": "neck",
+"paired": true,
+"color": "#A44036",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Obliquus capitis caudalis",
+"s": "The largest of the short muscles of the head, from the spine of the axis to the wing of the atlas.",
+"o": "Lateral surface of the spinous process of the axis.",
+"i": "Dorsal surface of the wing of the atlas.",
+"a": "Turns the atlas, and with it the head, about the dens of the axis.",
+"n": "Dorsal branches of the first cervical nerves."
+},
+"ar": {
+"t": "المائلة الرأسية الذيلية",
+"s": "أكبر عضلات الرأس القصيرة، من شوكة المحور إلى جناح الأطلس.",
+"o": "السطح الوحشي للناتئ الشوكي للمحور.",
+"i": "السطح الظهري لجناح الأطلس.",
+"a": "تدير الأطلس ومعه الرأس حول سن المحور.",
+"n": "الفروع الظهرية للأعصاب الرقبية الأولى."
+}
+},
+{
+"id": "obliquus-capitis-cranialis",
+"b": {
+"lv": "r",
+"ref": "H92",
+"en": "Occipital artery (a. occipitalis), which joins the vertebral artery.",
+"ar": "الشريان القذالي (a. occipitalis)، ويتفاغر مع الشريان الفقري."
+},
+"chk": {
+"oi": "H49",
+"n": "H49"
+},
+"sys": "muscular",
+"nav": "M. obliquus capitis cranialis",
+"region": "neck",
+"paired": true,
+"color": "#9E3E34",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Obliquus capitis cranialis",
+"s": "Short muscle between the wing of the atlas and the back of the skull.",
+"o": "Lateral border and ventral surface of the wing of the atlas.",
+"i": "Nuchal crest and mastoid region of the occipital bone.",
+"a": "Extends the atlanto-occipital joint. Acting alone, it tilts the head to its own side.",
+"n": "Dorsal branch of the first cervical nerve."
+},
+"ar": {
+"t": "المائلة الرأسية القحفية",
+"s": "عضلة قصيرة بين جناح الأطلس ومؤخرة الجمجمة.",
+"o": "الحافة الوحشية والسطح البطني لجناح الأطلس.",
+"i": "العرف القفوي والمنطقة الخشائية للعظم القذالي.",
+"a": "تبسط المفصل الأطلسي القذالي، وعمل جهة واحدة يميل الرأس إليها.",
+"n": "الفرع الظهري للعصب الرقبي الأول."
+}
+},
+{
+"id": "obliquus-externus-abdominis",
+"b": {
+"lv": "r",
+"ref": "H101",
+"en": "Phrenicoabdominal artery to the craniolateral wall and deep circumflex iliac artery to the caudolateral wall.",
+"ar": "الشريان الحجابي البطني للجدار القحفي الجانبي، والمنعطف الحرقفي العميق للجدار الذيلي الجانبي."
+},
+"chk": {
+"oi": "G53",
+"n": "G55"
+},
+"sys": "muscular",
+"nav": "M. obliquus externus abdominis",
+"region": "trunk",
+"paired": true,
+"color": "#B65649",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "External abdominal oblique",
+"s": "The most superficial muscle of the lateral abdominal wall; its fibres run caudoventrally.",
+"o": "- Costal part. Lateral surfaces of the caudal ribs, by digitations alternating with those of the serratus ventralis.\n- Lumbar part. Thoracolumbar fascia.",
+"i": "Through its aponeurosis, on the linea alba, the prepubic tendon and the inguinal ligament.",
+"a": "- Compresses the abdomen in expiration, defecation, urination and parturition.\n- Bends the trunk to the same side.",
+"n": "Ventral branches of the caudal thoracic and cranial lumbar nerves.",
+"c": "Its aponeurosis contains the superficial inguinal ring. Abdominal wall ruptures from road accidents or bite wounds can tear it."
+},
+"ar": {
+"t": "المائلة البطنية الظاهرة",
+"s": "أكثر عضلات جدار البطن الجانبي سطحية، وأليافها تتجه ذيليًا بطنيًا.",
+"o": "الجزء الضلعي: السطوح الوحشية للأضلاع الذيلية. الجزء القطني: اللفافة الصدرية القطنية.",
+"i": "عبر صفاقها: الخط الأبيض والوتر أمام العانة والرباط الأربي.",
+"a": "تضغط البطن (الزفير والتغوط والتبول والولادة) وتثني الجذع إلى الجهة نفسها.",
+"n": "الفروع البطنية للأعصاب الصدرية الذيلية والقطنية القحفية.",
+"c": "يحوي صفاقها الحلقة الأربية السطحية، وقد تمزقه حوادث الطرق أو جروح العض."
+}
+},
+{
+"id": "obliquus-internus-abdominis",
+"b": {
+"lv": "r",
+"ref": "H101",
+"en": "Phrenicoabdominal artery to the craniolateral wall and deep circumflex iliac artery to the caudolateral wall.",
+"ar": "الشريان الحجابي البطني للجدار القحفي الجانبي، والمنعطف الحرقفي العميق للجدار الذيلي الجانبي."
+},
+"chk": {
+"oi": "G53",
+"n": "G55"
+},
+"sys": "muscular",
+"nav": "M. obliquus internus abdominis",
+"region": "trunk",
+"paired": true,
+"color": "#A5413A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Obliquus internus abdominis",
+"s": "Middle layer of the lateral abdominal wall, deep to the external oblique.",
+"o": "Tuber coxae, inguinal ligament and thoracolumbar fascia.",
+"i": "Last rib and costal arch, and through its aponeurosis the linea alba.",
+"a": "Compresses the abdomen, as in expiration, defecation and parturition. Acting on one side, it bends the trunk laterally.",
+"n": "Ventral branches of the last thoracic and the lumbar nerves.",
+"c": "In a flank approach to the abdomen it is split along its fibres after the external oblique, and before the transversus abdominis."
+},
+"ar": {
+"t": "المائلة البطنية الباطنة",
+"s": "الطبقة الوسطى من جدار البطن الجانبي، عميقة تحت المائلة الظاهرة.",
+"o": "الحدبة الحرقفية والرباط الأربي واللفافة الصدرية القطنية.",
+"i": "الضلع الأخير والقوس الضلعية، وعبر صفاقها الخط الأبيض.",
+"a": "تضغط البطن، وعمل جهة واحدة يثني الجذع جانبيًا.",
+"n": "الفروع البطنية لآخر الأعصاب الصدرية والأعصاب القطنية.",
+"c": "في المدخل الخاصري إلى البطن تُفصل على امتداد أليافها بعد المائلة الظاهرة."
+}
+},
+{
+"id": "omotransversarius",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Superficial cervical artery (a. cervicalis superficialis), to the muscles of the neck and scapula.",
+"ar": "الشريان الرقبي السطحي (a. cervicalis superficialis)، لعضلات الرقبة والكتف."
+},
+"chk": {
+"oi": "G83",
+"n": "G83"
+},
+"sys": "muscular",
+"nav": "M. omotransversarius",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#9A372E",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-muscles",
+"en": {
+"t": "Omotransversarius",
+"s": "Strap-like muscle joining the atlas to the distal spine of the scapula.",
+"o": "Metacromion and distal part of the spine of the scapula.",
+"i": "Wing of the atlas.",
+"a": "- Advances the thoracic limb.\n- With the limb fixed, bends the neck to the same side.",
+"n": "Accessory nerve (n. accessorius).",
+"c": "Together with the brachiocephalicus it covers the superficial cervical lymph nodes, which are palpated cranial to the scapula."
+},
+"ar": {
+"t": "الكتفية المستعرضة",
+"s": "عضلة شريطية تصل الأطلس بالجزء البعيد من شوكة لوح الكتف.",
+"o": "بعد الأخرم والجزء البعيد من شوكة لوح الكتف.",
+"i": "جناح الأطلس.",
+"a": "تقدّم الطرف الأمامي، وعند ثباته تثني الرقبة إلى الجهة نفسها.",
+"n": "العصب الإضافي (n. accessorius).",
+"c": "تغطي مع العضدية الرأسية العقد اللمفية الرقبية السطحية التي تُجسّ أمام لوح الكتف."
+}
+},
+{
+"id": "os-coxae",
+"f": [
+{
+"ref": "H35",
+"en": "The two sides run almost parallel, so the pelvis looks like a rectangle on a ventrodorsal radiograph.",
+"ar": "يسير الجانبان متوازيين تقريبًا، ولذلك يبدو الحوض مستطيلًا في الصورة البطنية الظهرية."
+}
+],
+"sys": "skeletal",
+"nav": "Os coxae",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Hip bone",
+"s": "Bone of the hip, formed by the fusion of the ilium, ischium and pubis. The two hip bones and the sacrum form the pelvis, which is long and narrow in the cat.",
+"c": "The ilium, ischium and pubis meet at the acetabulum.\nThe ischiatic tuberosity is palpable on each side of the tail base.\nPelvic fractures break the ring in at least two places, often with sacroiliac luxation.\nMalunion narrows the pelvic canal and can cause megacolon.\nFeline hip dysplasia is mainly a shallow acetabulum; the Maine Coon is predisposed."
+},
+"ar": {
+"t": "عظم الورك",
+"s": "ينتج عن التحام الحرقفة والإسك والعانة. حوض القط طويل وضيق.",
+"c": "التحام الكسور المعيب يضيّق القناة الحوضية وقد يسبب تضخم القولون."
+}
+},
+{
+"id": "pancreas",
+"b": {
+"lv": "n",
+"ref": "H100",
+"en": "Left lobe: splenic artery. Right lobe: cranial and caudal pancreaticoduodenal arteries.",
+"ar": "الفص الأيسر: الشريان الطحالي. الفص الأيمن: البنكرياسيان الاثنا عشريان القحفي والذيلي."
+},
+"f": [
+{
+"ref": "H162",
+"en": "Only about 20% of cats have an accessory duct. It opens about 2 cm beyond the major papilla.",
+"ar": "لا توجد القناة الإضافية إلا في نحو 20% من القطط، وتفتح بعد الحليمة الكبرى بنحو 2 سم."
+},
+{
+"ref": "H131",
+"en": "Islet cells make up about 2% of its mass: alpha cells secrete glucagon, beta cells insulin.",
+"ar": "تشكل خلايا الجزر نحو 2% من كتلته: تفرز خلايا ألفا الغلوكاغون وخلايا بيتا الإنسولين."
+}
+],
+"sys": "visceral",
+"nav": "Pancreas",
+"region": "digestive",
+"paired": false,
+"color": "#E5BE8A",
+"fid": "modeled",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Pancreas",
+"s": "V-shaped mixed gland, both exocrine and endocrine. It lies along the duodenum and the greater curvature of the stomach, and in the cat its main duct joins the bile duct before reaching the duodenum.",
+"c": "Only about 20% of cats have an accessory pancreatic duct.\nFeline pancreatitis is usually chronic, with vague signs.\nDiagnosis relies on feline pancreas-specific lipase and ultrasound.\nWith early glycaemic control, many diabetic cats go into remission.\nIn the cat exocrine insufficiency comes with cobalamin deficiency."
+},
+"ar": {
+"t": "البنكرياس",
+"s": "غدة بشكل V خارجية وداخلية الإفراز. تنضم قناته الرئيسية في القط إلى القناة الصفراوية قبل بلوغ العفج.",
+"c": "التهاب البنكرياس في القط مزمن عادة وعلاماته مبهمة."
+}
+},
+{
+"id": "patella",
+"f": [
+{
+"ref": "H35",
+"en": "The more pointed end is distal, and there is a single patellar ligament.",
+"ar": "الطرف الأكثر استدقاقًا هو القاصي، والرباط الرضفي واحد."
+}
+],
+"sys": "skeletal",
+"nav": "Patella",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Patella",
+"s": "The largest sesamoid bone of the body, set in the tendon of the quadriceps femoris. It glides in the femoral trochlea and is part of the extensor mechanism of the stifle.",
+"c": "In the cat patellar luxation is almost always medial and often bilateral.\nThe Devon Rex and Abyssinian are predisposed to luxation.\nLuxation frequently coexists with hip dysplasia.\nSpontaneous fractures are transverse fatigue fractures in young adult cats.\nThese fractures may be associated with retained deciduous teeth."
+},
+"ar": {
+"t": "الرضفة",
+"s": "أكبر العظام السمسمانية، داخل وتر رباعية الرؤوس، تنزلق في بكرة الفخذ.",
+"c": "خلعها في القط إنسي دائمًا تقريبًا وكثيرًا ما يكون ثنائيًا."
+}
+},
+{
+"id": "pectorales",
+"b": {
+"lv": "n",
+"ref": "H96",
+"en": "External thoracic artery (a. thoracica externa) to both the superficial and deep pectorals; lateral thoracic artery to the deep pectoral.",
+"ar": "الشريان الصدري الظاهر (a. thoracica externa) للصدرية السطحية والعميقة، والشريان الصدري الوحشي للعميقة."
+},
+"chk": {
+"oi": "H60",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "Mm. pectorales superficiales; M. pectoralis profundus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#9E3A31",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Pectoral muscles",
+"s": "Muscles of the ventral thorax joining the sternum to the thoracic limb; adductors of the limb.",
+"o": "- Superficial pectorals: manubrium and first sternebrae.\n- Deep pectoral: body of the sternum and xiphoid process.",
+"i": "- Superficial pectorals: cranial surface of the humerus. The pectoantebrachialis continues into the antebrachial fascia.\n- Deep pectoral: proximal humerus.\n- The superficial pectoral also reaches the ulna in the cat.",
+"a": "They adduct the thoracic limb.\nThe deep pectoral also draws the limb caudally. With the limb planted, it pulls the trunk cranially.",
+"n": "Cranial and caudal pectoral nerves (nn. pectorales) from the brachial plexus."
+},
+"ar": {
+"t": "العضلات الصدرية",
+"s": "عضلات بطن الصدر التي تصل القص بالعضد.",
+"o": "السطحية: قبضة القص والقطع القصية الأولى. العميقة: جسم القص والناتئ الرهابي.",
+"i": "السطحية: السطح القحفي للعضد، ويستمر جزء منها في لفافة الساعد. العميقة: أعلى العضد.\n- تصل الصدرية السطحية في القط إلى الزند أيضًا.",
+"a": "تقرّب الطرف الأمامي. والعميقة تسحبه ذيليًا، وعند ثباته تسحب الجذع قحفيًا.",
+"n": "الأعصاب الصدرية القحفية والذيلية (nn. pectorales) من الضفيرة العضدية."
+}
+},
+{
+"id": "phalanges-pelvic",
+"f": [
+{
+"ref": "H35",
+"en": "Extra toes can occur on the hindpaw as well as the forepaw.",
+"ar": "قد توجد أصابع زائدة في القدم الخلفية كما في الأمامية."
+}
+],
+"sys": "skeletal",
+"nav": "Ossa digitorum pedis",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Phalanges of the pelvic limb",
+"s": "Bones of the four digits of the hind paw (II to V), each with three phalanges. The distal phalanx carries a retractile claw, as in the forepaw.",
+"c": "The cat stands on the digital pads, with the proximal phalanges nearly horizontal.\nThe dorsal elastic ligaments hold the claw retracted at rest.\nContraction of the deep digital flexor protrudes the claw.\nScottish Fold osteochondrodysplasia deforms the phalanges and ankyloses the distal joints.\nOnychectomy involves amputating the distal phalanx."
+},
+"ar": {
+"t": "عظام أصابع القدم الخلفية",
+"s": "أربعة أصابع (II–V) لكل منها ثلاث سلاميات، والبعيدة تحمل مخلبًا قابلًا للانكماش.",
+"c": "خلل السكوتش فولد يشوّه السلاميات ويصلّب المفاصل البعيدة."
+}
+},
+{
+"id": "phalanges-thoracic",
+"f": [
+{
+"ref": "H34",
+"en": "At rest the distal phalanx lies just lateral to the middle one, with the joint strongly overextended.",
+"ar": "عند الراحة تستقر السلامية البعيدة وحشيًا للوسطى مباشرة، والمفصل في فرط بسط شديد."
+}
+],
+"sys": "skeletal",
+"nav": "Ossa digitorum manus",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Phalanges of the thoracic limb",
+"s": "Bones of the five digits of the forepaw. The distal phalanx carries the claw and, at rest, is held retracted over the middle phalanx by dorsal elastic ligaments.",
+"c": "Digit I, the dewclaw, does not touch the ground and has only two phalanges.\nThe dorsal elastic ligaments hold the claw retracted with no muscular effort.\nContraction of the deep digital flexor rotates the distal phalanx and brings the claw out.\nOnychectomy is not a nail trim but amputation of the distal phalanx.\nIn lung-digit syndrome, lung carcinoma metastasises to the distal phalanges."
+},
+"ar": {
+"t": "سلاميات القدم الأمامية",
+"s": "خمسة أصابع. تبقى السلامية البعيدة عند الراحة مسحوبة فوق الوسطى بأربطة مرنة ظهرية.",
+"c": "نزع المخالب ليس تقليمًا بل بتر للسلامية البعيدة."
+}
+},
+{
+"id": "pronator-teres",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Deep antebrachial arteries (aa. profundae antebrachii), with the ulnar and caudal interosseous arteries, to the caudomedial forearm muscles.",
+"ar": "الشرايين الساعدية العميقة (aa. profundae antebrachii)، مع الزندي وبين العظمين الذيلي، لعضلات الساعد الذيلية الإنسية."
+},
+"chk": {
+"oi": "D86",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. pronator teres",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#AD4B3E",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Pronator teres",
+"s": "Oblique muscle on the craniomedial side of the elbow, from the humerus to the radius.",
+"o": "Medial epicondyle of the humerus.",
+"i": "Medial border of the radius, in its proximal half.",
+"a": "Pronates the forearm and helps flex the elbow.",
+"n": "Median nerve (n. medianus)."
+},
+"ar": {
+"t": "الكابّة المدورة",
+"s": "عضلة مائلة في الجهة القحفية الإنسية للمرفق.",
+"o": "اللقيمة الإنسية لعظم العضد.",
+"i": "الحافة الإنسية للكعبرة في نصفها القريب.",
+"a": "تكبّ الساعد وتساعد في ثني المرفق.",
+"n": "العصب الناصف (n. medianus)."
+}
+},
+{
+"id": "prostate",
+"b": {
+"lv": "n",
+"ref": "H111",
+"en": "Prostatic artery (a. prostatica), from the internal pudendal.",
+"ar": "الشريان البروستاتي (a. prostatica)، من الفرجي الباطن."
+},
+"x": {
+"en": "Dyce p. 467 places it 3–4 cm caudal to the bladder neck. Hudson & Hamilton p. 179 says just caudal to the neck.",
+"ar": "يضعها Dyce (ص 467) ذيليًا لعنق المثانة بمسافة 3–4 سم، ويقول Hudson & Hamilton (ص 179) إنها ذيلية للعنق مباشرة."
+},
+"f": [
+{
+"ref": "H179",
+"en": "It covers only the dorsal and lateral sides of the urethra. The bulbourethral glands lie at the ischial arch and shrink after castration.",
+"ar": "تغطي السطحين الظهري والجانبي للإحليل فقط. وتقع الغدتان البصليتان عند القوس الإسكية وتضمران بعد الخصاء."
+}
+],
+"sys": "visceral",
+"nav": "Prostata",
+"region": "genital",
+"paired": false,
+"color": "#C68A7B",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-viscera",
+"en": {
+"t": "Prostate",
+"s": "Small accessory sex gland of the tomcat, on the pelvic urethra some distance from the bladder neck. The cat also has bulbourethral glands.",
+"c": "A long preprostatic urethra separates it from the bladder neck, unlike in the dog.\nThe bulbourethral glands are the surgical landmark for perineal urethrostomy.\nThe cat has no vesicular glands.\nProstatic disease is rare in the cat.\nPlugs and stones lodge in the penile urethra, distal to the bulbourethral glands."
+},
+"ar": {
+"t": "البروستاتة",
+"s": "غدة جنسية ملحقة صغيرة على الإحليل الحوضي بعيدًا عن عنق المثانة. وللقط أيضًا غدتان بصليتان إحليليتان.",
+"c": "الغدتان البصليتان مَعلَم لفغر الإحليل العجاني، وأمراض البروستاتة نادرة في القط."
+}
+},
+{
+"id": "quadriceps-femoris",
+"b": {
+"lv": "r",
+"ref": "H106,D250",
+"en": "First lateral branch of the femoral artery, to the cranial thigh muscles. The cat atlas prints it as \"lateral circumflex iliac\"; Dyce lists it as the lateral circumflex femoral artery.",
+"ar": "الفرع الوحشي الأول للشريان الفخذي، لعضلات الفخذ القحفية. سمّاه أطلس القط «المنعطف الحرقفي الوحشي»، وهو في Dyce المنعطف الفخذي الوحشي."
+},
+"chk": {
+"oi": "G97",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. quadriceps femoris",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A6402F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Quadriceps femoris",
+"s": "Large extensor of the stifle covering the cranial surface and sides of the femur.",
+"o": "- Rectus femoris (m. rectus femoris). Body of the ilium, cranial to the acetabulum. The only head that crosses the hip.\n- Vasti (m. vastus lateralis, medialis, intermedius). Proximal femur.",
+"i": "Tibial tuberosity, through the patella and the patellar ligament.",
+"a": "Extends the stifle. The rectus femoris also flexes the hip.",
+"n": "Femoral nerve (n. femoralis).",
+"c": "- Patellar reflex. Tapping the patellar ligament extends the stifle. It tests the femoral nerve and spinal cord segments L4–L6.\n- Intramuscular injections. Its craniolateral part is, together with the lumbar epaxial muscles, the preferred site in the cat.\n- Medial patellar luxation. The pull of the quadriceps is displaced medially. In the cat it is often bilateral and is described in breeds such as the Devon Rex and the Abyssinian."
+},
+"ar": {
+"t": "رباعية الرؤوس الفخذية",
+"s": "باسطة الركبة الكبيرة، تغطي السطح القحفي وجانبي الفخذ.",
+"o": "المستقيمة الفخذية: جسم الحرقفة قحفيًا للحُقّ، وهي الرأس الوحيد الذي يعبر الورك. المتسعات: أعلى الفخذ.",
+"i": "حدبة الظنبوب عبر الرضفة ورباطها.",
+"a": "تبسط الركبة، والمستقيمة الفخذية تثني الورك أيضًا.",
+"n": "العصب الفخذي (n. femoralis).",
+"c": "منعكس الرضفة يختبر العصب الفخذي وقطع النخاع L4–L6. جزؤها القحفي الوحشي مع العضلات القطنية فوق المحورية هو الموضع المفضل للحقن العضلي في القط."
+}
+},
+{
+"id": "radius",
+"f": [
+{
+"ref": "D483",
+"en": "The cat rotates its forearm through 100° or more; the dog manages only about 50° of supination and 20° of pronation, and passively.",
+"ar": "يدير القط ساعده 100° أو أكثر، أما الكلب فلا يتجاوز نحو 50° استلقاءً و20° كبًّا، وبتحريك خارجي."
+},
+{
+"ref": "H34",
+"en": "Absence of the radius is the commonest congenital limb deformity in cats.",
+"ar": "غياب الكعبرة أكثر تشوهات الأطراف الخلقية شيوعًا في القط."
+}
+],
+"sys": "skeletal",
+"nav": "Radius",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Radius",
+"s": "Bone of the forearm lying cranial to the ulna. In the cat it rotates widely around the ulna, letting the paw turn to catch prey and to groom.",
+"c": "It is the main weight-bearing bone of the forearm, from elbow to carpus.\nIts range of pronation and supination is much greater than in the dog.\nThe radial tuberosity receives the insertion of the biceps brachii.\nIntramedullary pins are not suitable for repairing the radius.\nLoss of forearm rotation suggests joint injury or fracture."
+},
+"ar": {
+"t": "الكعبرة",
+"s": "عظم الساعد القحفي. يدور بحرية حول الزند فيقلب القط كفه للصيد والتنظيف.",
+"c": "المسامير داخل النقي غير مناسبة لتثبيت كسورها."
+}
+},
+{
+"id": "rectus-abdominis",
+"b": {
+"lv": "n",
+"ref": "H88,H106",
+"en": "Cranial epigastric artery (a. epigastrica cranialis), and the caudal epigastric artery to the caudoventral wall.",
+"ar": "الشريان الشرسوفي القحفي (a. epigastrica cranialis)، والشرسوفي الذيلي للجدار البطني الذيلي."
+},
+"chk": {
+"oi": "G53",
+"n": "G55"
+},
+"sys": "muscular",
+"nav": "M. rectus abdominis",
+"region": "trunk",
+"paired": true,
+"color": "#9F3B32",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Rectus abdominis",
+"s": "Ventral muscular band on each side of the linea alba, from the sternum to the pubis.",
+"o": "Sternum and the cartilages of the first ribs.",
+"i": "Pecten of the pubis, through the prepubic tendon.",
+"a": "Compresses the abdomen and flexes the vertebral column.",
+"n": "Ventral branches of the caudal thoracic and cranial lumbar nerves.",
+"c": "- Ventral midline laparotomy goes through the linea alba, between the two recti. It is one of the approaches for ovariohysterectomy in the queen, along with the flank approach.\n- The prepubic tendon can rupture after trauma."
+},
+"ar": {
+"t": "المستقيمة البطنية",
+"s": "شريط عضلي بطني على جانبي الخط الأبيض.",
+"o": "القص وغضاريف الأضلاع الأولى.",
+"i": "مشط العانة عبر الوتر أمام العانة.",
+"a": "تضغط البطن وتثني العمود الفقري.",
+"n": "الفروع البطنية للأعصاب الصدرية الذيلية والقطنية القحفية.",
+"c": "يمر فتح البطن الناصف عبر الخط الأبيض بين المستقيمتين، وهو أحد مداخل استئصال المبيض والرحم."
+}
+},
+{
+"id": "rectus-capitis-dorsalis",
+"b": {
+"lv": "r",
+"ref": "H92",
+"en": "Occipital artery (a. occipitalis), which joins the vertebral artery.",
+"ar": "الشريان القذالي (a. occipitalis)، ويتفاغر مع الشريان الفقري."
+},
+"chk": {
+"oi": "H49",
+"n": "H49"
+},
+"sys": "muscular",
+"nav": "M. rectus capitis dorsalis",
+"region": "neck",
+"paired": true,
+"color": "#9C3A31",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Rectus capitis dorsalis",
+"s": "Short muscles on either side of the midline between the axis, the atlas and the occipital bone.",
+"o": "Spinous process of the axis and dorsal arch of the atlas.",
+"i": "Occipital bone, ventral to the nuchal crest.",
+"a": "Extend the atlanto-occipital joint.",
+"n": "Dorsal branch of the first cervical nerve.",
+"c": "For cerebrospinal fluid collection from the cerebellomedullary cistern, the needle is passed on the dorsal midline between the occipital bone and the atlas, between the muscles of the two sides."
+},
+"ar": {
+"t": "المستقيمة الرأسية الظهرية",
+"s": "عضلات قصيرة على جانبي الخط الناصف بين المحور والأطلس والعظم القذالي.",
+"o": "الناتئ الشوكي للمحور والقوس الظهرية للأطلس.",
+"i": "العظم القذالي، بطنيًا للعرف القفوي.",
+"a": "تبسط المفصل الأطلسي القذالي.",
+"n": "الفرع الظهري للعصب الرقبي الأول.",
+"c": "لجمع السائل الدماغي الشوكي تُدخل الإبرة على الخط الناصف بين القذالي والأطلس، بين عضلات الجهتين."
+}
+},
+{
+"id": "rhomboideus",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Costocervical trunk (truncus costocervicalis), to the cervical and thoracic muscles.",
+"ar": "الجذع الضلعي الرقبي (truncus costocervicalis)، لعضلات الرقبة والصدر."
+},
+"chk": {
+"oi": "G84",
+"n": "G84"
+},
+"sys": "muscular",
+"nav": "M. rhomboideus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A8473C",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Rhomboideus",
+"s": "Muscle deep to the trapezius that binds the dorsal border of the scapula to the neck and withers.",
+"o": "- Head part (m. rhomboideus capitis). Nuchal crest of the occipital bone.\n- Cervical part (m. rhomboideus cervicis). Dorsal midline of the neck.\n- Thoracic part (m. rhomboideus thoracis). Spinous processes of the first thoracic vertebrae.",
+"i": "Dorsal border of the scapula and adjacent medial surface.",
+"a": "Holds the scapula against the trunk and draws it dorsally and cranially. With the limb fixed, the head part helps raise the head.",
+"n": "Ventral branches of the cervical and first thoracic nerves."
+},
+"ar": {
+"t": "المعينية",
+"s": "عضلة عميقة تحت شبه المنحرفة تربط الحافة الظهرية للوح الكتف بالرقبة والحارك.",
+"o": "الجزء الرأسي: العرف القفوي. الجزء الرقبي: الخط الظهري للرقبة. الجزء الصدري: النواتئ الشوكية لأولى الفقرات الصدرية.",
+"i": "الحافة الظهرية للوح الكتف والسطح الإنسي المجاور.",
+"a": "تثبّت لوح الكتف على الجذع وتسحبه ظهريًا وقحفيًا، وعند ثبات الطرف يساعد جزؤها الرأسي في رفع الرأس.",
+"n": "الفروع البطنية للأعصاب الرقبية وأولى الأعصاب الصدرية."
+}
+},
+{
+"id": "ribs",
+"f": [
+{
+"ref": "H31",
+"en": "Cartilages 1–9 reach the sternum, 10–12 form the costal arch, and the last rib floats.",
+"ar": "تبلغ الغضاريف 1–9 القص، وتكوّن 10–12 القوس الضلعية، والضلع الأخير سائب."
+}
+],
+"sys": "skeletal",
+"nav": "Costae",
+"region": "axial",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Ribs",
+"s": "Thirteen pairs of curved bones forming the lateral walls of the thorax. Nine sternal and four asternal pairs; the last pair is floating.",
+"c": "The cat has thirteen pairs of ribs, one per thoracic vertebra.\nThe cartilages of pairs 10 to 12 form the costal arch.\nThe intercostal vessels and nerve run along the caudal border of each rib.\nThoracocentesis is done in the ventral third of spaces 7–8, cranial to the rib.\nIn flail chest the free segment moves paradoxically during breathing."
+},
+"ar": {
+"t": "الأضلاع",
+"s": "ثلاثة عشر زوجًا: تسعة قصّية وأربعة لاقصّية، والأخير سائب.",
+"c": "يُجرى بزل الصدر في الثلث البطني للحيزين 7–8، أمام الضلع مباشرة."
+}
+},
+{
+"id": "sacrocaudales",
+"b": {
+"lv": "n",
+"ref": "H100,H111",
+"en": "Median caudal artery (a. caudalis mediana), continuing the median sacral, and the caudal gluteal artery.",
+"ar": "الشريان الذيلي الناصف (a. caudalis mediana)، امتداد العجزي الناصف، والشريان الألوي الذيلي."
+},
+"chk": {
+"oi": "G48",
+"n": "G47,G325"
+},
+"sys": "muscular",
+"nav": "Mm. sacrocaudales",
+"region": "trunk",
+"paired": true,
+"color": "#9E3E34",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Tail muscles",
+"s": "Long muscles along the caudal vertebrae that raise, lower and swing the tail.",
+"o": "Sacrum and caudal vertebrae; each segment ends on a vertebra further along the tail.",
+"a": "The dorsal muscles raise the tail, the ventral ones lower it, and those of one side bend it to that side.",
+"n": "Dorsal and ventral branches of the caudal nerves.",
+"c": "When the tail is caught or pulled, the sacrocaudal region can be fractured or luxated and the nerves of the cauda equina stretched. The tail then hangs limp and is insensitive, and there may be urinary and faecal incontinence."
+},
+"ar": {
+"t": "العجزية الذيلية",
+"s": "عضلات طويلة على امتداد الفقرات الذيلية ترفع الذيل وتخفضه وتحركه.",
+"o": "العجز والفقرات الذيلية، وتنتهي كل قطعة على فقرة أبعد في الذيل.",
+"a": "الظهرية ترفع الذيل والبطنية تخفضه، وعضلات جهة واحدة تثنيه إليها.",
+"n": "الفروع الظهرية والبطنية للأعصاب الذيلية.",
+"c": "سحب الذيل قد يكسر المنطقة العجزية الذيلية أو يخلعها ويشد أعصاب ذيل الفرس، فيرتخي الذيل وقد يحدث سلس."
+}
+},
+{
+"id": "sacrum",
+"f": [
+{
+"ref": "H30",
+"en": "The spinous processes of its three vertebrae stay separate even after the bodies fuse.",
+"ar": "تبقى النواتئ الشوكية لفقراته الثلاث منفصلة حتى بعد التحام أجسامها."
+}
+],
+"sys": "skeletal",
+"nav": "Os sacrum",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Sacrum",
+"s": "Bone formed by the fusion of three sacral vertebrae. It joins the spine to the pelvis through the sacroiliac joints and continues into the caudal vertebrae.",
+"c": "The promontory of S1 marks the dorsal boundary of the pelvic inlet.\nThe auricular surface of the wings articulates with the ilium.\nSacroiliac luxation is very common in feline pelvic trauma.\nIn tail pull injury, prognosis depends on perineal sensation and anal tone.\nMalunion of pelvic fractures can narrow the canal and cause megacolon."
+},
+"ar": {
+"t": "العجز",
+"s": "عظم من ثلاث فقرات ملتحمة يصل العمود الفقري بالحوض.",
+"c": "الخلع العجزي الحرقفي شائع جدًا في رضوح حوض القط."
+}
+},
+{
+"id": "sartorius",
+"b": {
+"lv": "r",
+"ref": "H106,D250",
+"en": "First lateral branch of the femoral artery, to the cranial thigh muscles. The cat atlas prints it as \"lateral circumflex iliac\"; Dyce lists it as the lateral circumflex femoral artery.",
+"ar": "الفرع الوحشي الأول للشريان الفخذي، لعضلات الفخذ القحفية. سمّاه أطلس القط «المنعطف الحرقفي الوحشي»، وهو في Dyce المنعطف الفخذي الوحشي."
+},
+"chk": {
+"oi": "H72",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. sartorius",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#BA5A48",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Sartorius",
+"s": "Broad strap-like muscle covering the cranial border and the cranial half of the medial thigh.",
+"o": "Crest and cranial ventral iliac spine of the ilium.",
+"i": "Patella and cranial border of the tibia, on its medial side, through the medial femoral fascia.",
+"a": "Adducts the thigh, flexes the hip and helps extend the stifle.",
+"n": "Femoral nerve (n. femoralis), through the saphenous nerve.",
+"c": "Its caudal border forms the cranial border of the femoral triangle, where the femoral pulse is palpated.\nIn the cat, an absent or weak femoral pulse is a key sign of aortic thromboembolism."
+},
+"ar": {
+"t": "الخياطية",
+"s": "عضلة شريطية عريضة تغطي الحافة القحفية والنصف القحفي من السطح الإنسي للفخذ.",
+"o": "عرف الحرقفة والشوكة الحرقفية البطنية القحفية.",
+"i": "الرضفة والحافة القحفية للظنبوب من جهتها الإنسية عبر اللفافة الفخذية الإنسية.",
+"a": "تقرّب الفخذ وتثني الورك وتساعد في بسط الركبة.",
+"n": "العصب الفخذي (n. femoralis) عبر العصب الصافن.",
+"c": "تشكل حافتها الذيلية الحافة القحفية للمثلث الفخذي. غياب النبض الفخذي أو ضعفه علامة أساسية للانصمام الخثاري الأبهري."
+}
+},
+{
+"id": "scapula",
+"f": [
+{
+"ref": "H34",
+"en": "Its dorsal border stands higher than the thoracic spines, which is why it shows in a stalking cat.",
+"ar": "تعلو حافته الظهرية شوكات الفقرات الصدرية، ولذلك يظهر بوضوح في القط المتربص."
+}
+],
+"sys": "skeletal",
+"nav": "Scapula",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Scapula",
+"s": "Flat bone of the shoulder, joined to the trunk only by muscles. In the cat its acromion has two projections, the hamate and suprahamate processes.",
+"c": "It has no bony joint with the trunk; the shoulder girdle muscles hold it.\nThe spine divides the lateral surface into the supraspinous and infraspinous fossae.\nThe suprahamate process of the acromion is directed caudally.\nThe supraglenoid tubercle is the origin of the biceps brachii.\nIn dorsal luxation the dorsal border rises above the back when the limb bears weight."
+},
+"ar": {
+"t": "لوح الكتف",
+"s": "عظم مسطح يتصل بالجذع بالعضلات فقط. لأخرمه في القط ناتئان: الكلّابي وفوق الكلّابي.",
+"c": "الناتئ فوق الكلّابي يتجه ذيليًا."
+}
+},
+{
+"id": "semimembranosus",
+"b": {
+"lv": "n",
+"ref": "H106,H111",
+"en": "Caudal gluteal artery (a. glutea caudalis), and the middle and distal caudal femoral arteries.",
+"ar": "الشريان الألوي الذيلي (a. glutea caudalis)، والشريانان الفخذيان الذيليان الأوسط والقاصي."
+},
+"chk": {
+"oi": "G96",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. semimembranosus",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#95342B",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Semimembranosus",
+"s": "Bulky muscle of the caudomedial thigh.",
+"o": "Ischiatic tuberosity (tuber ischiadicum) and ramus of the ischium.",
+"i": "- Cranial belly: medial epicondyle of the femur.\n- Caudal belly: medial condyle of the tibia.",
+"a": "Extends the hip and adducts the limb.\nDepending on the position of the stifle, it helps extend or flex it.",
+"n": "Sciatic nerve (n. ischiadicus)."
+},
+"ar": {
+"t": "نصف الغشائية",
+"s": "عضلة ضخمة في الجهة الذيلية الإنسية للفخذ.",
+"o": "الحدبة الإسكية وفرع الإسك.",
+"i": "البطن القحفي: اللقيمة الإنسية للفخذ. البطن الذيلي: اللقمة الإنسية للظنبوب.",
+"a": "تبسط الورك وتقرّب الطرف، وتساعد في بسط الركبة أو ثنيها حسب وضعها.",
+"n": "العصب الوركي (n. ischiadicus)."
+}
+},
+{
+"id": "semitendinosus",
+"b": {
+"lv": "n",
+"ref": "H106,H111",
+"en": "Caudal gluteal artery (a. glutea caudalis), and the middle and distal caudal femoral arteries.",
+"ar": "الشريان الألوي الذيلي (a. glutea caudalis)، والشريانان الفخذيان الذيليان الأوسط والقاصي."
+},
+"chk": {
+"oi": "H72",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. semitendinosus",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#B24A3D",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Semitendinosus",
+"s": "Long muscle forming the caudal border of the thigh, between the biceps femoris and the semimembranosus.",
+"o": "Ischiatic tuberosity (tuber ischiadicum).",
+"i": "Medial surface of the proximal tibia and, by a small tendon joining the common calcanean tendon, the calcaneal tuber.",
+"a": "Extends the hip and flexes the stifle.",
+"n": "Sciatic nerve (n. ischiadicus).",
+"c": "- The sciatic nerve runs between the biceps femoris and the caudal thigh muscles. Intramuscular injections into this region are not recommended in the cat.\n- Fibrotic myopathy of this muscle, typical of German Shepherd dogs, is only exceptionally reported in the cat."
+},
+"ar": {
+"t": "نصف الوترية",
+"s": "عضلة طويلة تشكل الحافة الذيلية للفخذ، بين ذات الرأسين الفخذية ونصف الغشائية.",
+"o": "الحدبة الإسكية (tuber ischiadicum).",
+"i": "السطح الإنسي للظنبوب الداني، والحدبة العقبية بوتر صغير ينضم إلى الوتر العقبي المشترك.",
+"a": "تبسط الورك وتثني الركبة.",
+"n": "العصب الوركي (n. ischiadicus).",
+"c": "يمر العصب الوركي بين ذات الرأسين الفخذية وعضلات الفخذ الذيلية، لذلك لا يُنصح بالحقن العضلي هنا في القط."
+}
+},
+{
+"id": "serratus-ventralis",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Costocervical trunk (truncus costocervicalis), to the cervical and thoracic muscles.",
+"ar": "الجذع الضلعي الرقبي (truncus costocervicalis)، لعضلات الرقبة والصدر."
+},
+"chk": {
+"oi": "G84",
+"n": "H216"
+},
+"x": {
+"en": "Dyce p. 84 gives the origin as the fourth cervical vertebra to the tenth rib, in a description shared by all species. König p. 189 gives the first seven ribs, also in a description shared by all species.",
+"ar": "يجعل Dyce (ص 84) المنشأ من الفقرة الرقبية الرابعة حتى الضلع العاشر، في وصف عام لكل الأنواع. ويذكر König (ص 189) الأضلاع السبعة الأولى، في وصف عام للأنواع أيضًا."
+},
+"sys": "muscular",
+"nav": "M. serratus ventralis",
+"region": "trunk",
+"paired": true,
+"color": "#A9473C",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Serratus ventralis",
+"s": "Large fan-shaped muscle that suspends the trunk between the thoracic limbs.",
+"o": "- Cervical part: transverse processes of the last five cervical vertebrae.\n- Thoracic part: first ribs, by digitations.",
+"i": "Serrated face (facies serrata), on the dorsal part of the medial surface of the scapula.",
+"a": "Supports the trunk and moves the scapula.\n- The cervical part draws the dorsal angle of the scapula cranially.\n- The thoracic part draws it caudally. With the limb fixed, it assists inspiration.",
+"n": "- Cervical part: ventral branches of the cervical nerves.\n- Thoracic part: long thoracic nerve (n. thoracicus longus)."
+},
+"ar": {
+"t": "المنشارية البطنية",
+"s": "عضلة مروحية كبيرة تعلّق الجذع بين الطرفين الأماميين.",
+"o": "الجزء الرقبي: النواتئ المستعرضة لآخر خمس فقرات رقبية. الجزء الصدري: الأضلاع الأولى.",
+"i": "الوجه المنشاري على الجزء الظهري من السطح الإنسي للوح الكتف.",
+"a": "تحمل الجذع وتحرّك لوح الكتف، وعند ثبات الطرف يساعد جزؤها الصدري في الشهيق.",
+"n": "الجزء الرقبي: الفروع البطنية للأعصاب الرقبية. الجزء الصدري: العصب الصدري الطويل (n. thoracicus longus)."
+}
+},
+{
+"id": "skin",
+"f": [
+{
+"ref": "H11",
+"en": "The skin over the neck and loins normally returns slowly when lifted, so skin tenting can mislead when judging dehydration.",
+"ar": "يعود الجلد فوق الرقبة والقطن ببطء طبيعي بعد رفعه، ولذلك قد يضلل اختبار ثنية الجلد عند تقدير التجفاف."
+},
+{
+"ref": "H11",
+"en": "Whisker follicles sit in a blood-filled sinus with nerve endings, so even air currents are felt.",
+"ar": "تقع جريبات الشعيرات الحسية في جيب مملوء بالدم وغني بالنهايات العصبية، فيحس القط حتى بتيارات الهواء."
+}
+],
+"sys": "integumentary",
+"nav": "Cutis",
+"region": "trunk",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "lovadahn-cat-model",
+"en": {
+"t": "Skin",
+"s": "Organ covering the whole body. In the cat it is thin, elastic and very mobile, with specialised sebaceous glands on the chin and tail base, facial and carpal vibrissae and pads with sweat glands.",
+"c": "Eccrine sweat glands are found only in the pads; panting is a warning sign.\nCats have no circumanal glands, unlike the dog.\nVaccines go in the distal limbs or tail because of injection-site sarcoma.\nThe 3-2-1 rule says when to biopsy a mass at an injection site.\nDermatophytosis by Microsporum canis is a zoonosis."
+},
+"ar": {
+"t": "الجلد",
+"s": "رقيق ومرن وشديد الحركة، فيه غدد دهنية متخصصة في الذقن وقاعدة الذيل وشعيرات حسية.",
+"c": "اللهاث في القط علامة تحذير. وتُعطى اللقاحات في أسفل الأطراف أو الذيل بسبب ساركوما موضع الحقن."
+}
+},
+{
+"id": "skull",
+"f": [
+{
+"ref": "H24-25",
+"en": "It has about 29 bones. Unlike the dog, the cat has no alar canal, so the round foramen opens directly on the outer surface.",
+"ar": "فيها نحو 29 عظمًا. وخلافًا للكلب لا توجد في القط قناة جناحية، فتفتح الثقبة المستديرة مباشرة على السطح الخارجي."
+}
+],
+"sys": "skeletal",
+"nav": "Cranium",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "scan",
+"src": "risd-nature-lab",
+"en": {
+"t": "Skull",
+"s": "The bones of the head without the mandible. In the cat it is short and rounded, with very large forward-facing orbits, large tympanic bullae and an upper arcade of shearing teeth.",
+"c": "The orbital rim is incomplete; the orbital ligament closes the gap.\nA bony septum divides the tympanic bulla in two; osteotomy must open both compartments.\nThe upper fourth premolar (108/208) is the carnassial tooth.\nWith a very short infraorbital canal, a nerve block needle can puncture the globe.\nIn high-rise syndrome, mandibular symphysis separation and palate fractures are typical."
+},
+"ar": {
+"t": "الجمجمة",
+"s": "قصيرة مستديرة بحجاجين كبيرين متجهين إلى الأمام وفقاعتين طبليتين كبيرتين.",
+"c": "يقسم حاجز عظمي الفقاعة الطبلية قسمين، ويجب فتح كليهما عند بضعها."
+}
+},
+{
+"id": "small-intestine",
+"b": {
+"lv": "n",
+"ref": "H100,H162",
+"en": "Cranial mesenteric artery (a. mesenterica cranialis). The descending duodenum also receives a coeliac branch.",
+"ar": "الشريان المساريقي القحفي (a. mesenterica cranialis)، ويصل الاثني عشر النازل فرع من الزلاقي."
+},
+"f": [
+{
+"ref": "H162",
+"en": "The descending duodenum turns at about L5. The bile and pancreatic ducts open on the major duodenal papilla.",
+"ar": "ينعطف العفج النازل عند نحو L5. وتفتح القناتان الصفراوية والبنكرياسية على الحليمة العفجية الكبرى."
+},
+{
+"ref": "D445",
+"en": "After contrast the duodenum often looks like a string of pearls. This is normal here but not elsewhere in the bowel.",
+"ar": "كثيرًا ما يبدو العفج بعد مادة التباين كعقد اللؤلؤ، وهذا طبيعي هنا لا في بقية الأمعاء."
+}
+],
+"sys": "visceral",
+"nav": "Intestinum tenue",
+"region": "digestive",
+"paired": false,
+"color": "#E2A28C",
+"fid": "scan",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Small intestine",
+"s": "Part of the digestive tube between the pylorus and the ileocolic orifice. Relatively short, as befits an obligate carnivore; its loops fill most of the ventral abdomen.",
+"c": "The bile duct, already joined by the pancreatic duct, opens at the major duodenal papilla.\nSmall cell lymphoma is the most common form of lymphoma in older cats.\nOn ultrasound the normal wall measures about 2–2.5 mm.\nA loop diameter above about 12 mm on radiographs suggests obstruction.\nLinear foreign bodies pleat the loops and can perforate the mesenteric border."
+},
+"ar": {
+"t": "الأمعاء الدقيقة",
+"s": "قصيرة نسبيًا كما يناسب آكل لحوم حصريًا، وتملأ عراها معظم البطن البطني.",
+"c": "لمفومة الخلايا الصغيرة أكثر أشكال اللمفومة شيوعًا في القطط المسنة."
+}
+},
+{
+"id": "soleus",
+"b": {
+"lv": "r",
+"ref": "H106",
+"en": "Distal caudal femoral artery (a. caudalis femoris distalis) and muscular branches of the popliteal artery.",
+"ar": "الشريان الفخذي الذيلي القاصي (a. caudalis femoris distalis)، وفروع عضلية من الشريان المأبضي."
+},
+"chk": {
+"oi": "H73",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. soleus",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#A8473C",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Soleus",
+"s": "Flat muscle on the caudolateral crus that joins the gastrocnemius tendon; present in the cat, not in the dog.",
+"o": "Head and proximal part of the fibula.",
+"i": "Calcaneal tuber, through the common calcanean tendon.",
+"a": "Extends the tarsus.",
+"n": "Tibial nerve (n. tibialis).",
+"c": "As part of the common calcanean tendon, it is involved when that tendon is torn or cut, which lets the hock sink."
+},
+"ar": {
+"t": "النعلية",
+"s": "عضلة مسطحة ذيلية وحشية في الساق تنضم إلى وتر الساقية؛ موجودة في القط وغائبة في الكلب.",
+"o": "رأس الشظية وجزؤها القريب.",
+"i": "حدبة العقب عبر الوتر العقبي المشترك.",
+"a": "تبسط الرصغ.",
+"n": "العصب الظنبوبي (n. tibialis).",
+"c": "جزء من الوتر العقبي المشترك، وانقطاعه يهبط بالعرقوب."
+}
+},
+{
+"id": "spleen",
+"b": {
+"lv": "n",
+"ref": "H100",
+"en": "Splenic artery (a. lienalis), from the coeliac.",
+"ar": "الشريان الطحالي (a. lienalis)، من الزلاقي."
+},
+"f": [
+{
+"ref": "H125",
+"en": "Its caudal half lies beyond the costal arch. A normal one feels like an empty bowel loop; if it is easily identified, it is probably enlarged.",
+"ar": "يقع نصفه الذيلي خلف القوس الضلعية. وملمس الطبيعي منه كعروة أمعاء فارغة، فإن سهل تمييزه فالأرجح أنه متضخم."
+}
+],
+"sys": "visceral",
+"nav": "Lien",
+"region": "endocrine-lymphatic",
+"paired": false,
+"color": "#6B2D46",
+"fid": "scan",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Spleen",
+"s": "Elongated, tongue-shaped lymphoid and haematopoietic organ, attached to the greater curvature of the stomach by the gastrosplenic ligament in the left cranial abdomen.",
+"c": "The head is the most fixed part, between the gastric fundus and the left kidney.\nThe feline spleen is non-sinusal, without the true venous sinuses of the dog.\nA clearly visible spleen on the lateral view suggests splenomegaly.\nSplenic mast cell tumour is a common cause of diffuse splenomegaly; splenectomy is the treatment of choice.\nHaemangiosarcoma is much less common than in the dog."
+},
+"ar": {
+"t": "الطحال",
+"s": "عضو لمفي متطاول بشكل لسان، مرتبط بالانحناء الكبير للمعدة في البطن القحفي الأيسر.",
+"c": "ورم الخلايا البدينة سبب شائع لتضخم الطحال المنتشر في القط."
+}
+},
+{
+"id": "sternocephalicus",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Superficial cervical artery (a. cervicalis superficialis), to the muscles of the neck and scapula.",
+"ar": "الشريان الرقبي السطحي (a. cervicalis superficialis)، لعضلات الرقبة والكتف."
+},
+"chk": {
+"oi": "H54",
+"n": "G69"
+},
+"sys": "muscular",
+"nav": "M. sternocephalicus",
+"region": "neck",
+"paired": true,
+"color": "#A2392F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Sternocephalicus",
+"s": "Long muscle of the ventrolateral neck, from the sternum to the head.",
+"o": "Manubrium of the sternum.",
+"i": "Mastoid process of the temporal bone and nuchal crest of the occipital bone.",
+"a": "Draws the head and neck ventrally or to the same side.",
+"n": "Ventral branch of the accessory nerve (n. accessorius).",
+"c": "- It forms the ventral border of the jugular groove, used to locate and puncture the external jugular vein. This is a routine site for drawing blood in the cat.\n- When examining a cat for suspected hyperthyroidism, the fingertips are slid along both sides of the trachea, from the larynx towards the thoracic inlet, to detect an enlarged thyroid lobe."
+},
+"ar": {
+"t": "القصّية الرأسية",
+"s": "عضلة طويلة في الجهة البطنية الوحشية للرقبة.",
+"o": "قبضة القص.",
+"i": "الناتئ الخشائي للصدغي والعرف القفوي للقذالي.",
+"a": "تسحب الرأس والرقبة بطنيًا أو إلى الجهة نفسها.",
+"n": "الفرع البطني للعصب الإضافي (n. accessorius).",
+"c": "تشكل الحافة البطنية للثلم الوداجي، وهو موضع معتاد لسحب الدم من القط."
+}
+},
+{
+"id": "sternohyoideus",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Superficial cervical artery (a. cervicalis superficialis), to the muscles of the neck and scapula.",
+"ar": "الشريان الرقبي السطحي (a. cervicalis superficialis)، لعضلات الرقبة والكتف."
+},
+"chk": {
+"oi": "H54",
+"n": "G69"
+},
+"sys": "muscular",
+"nav": "M. sternohyoideus",
+"region": "neck",
+"paired": true,
+"color": "#A5413A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Sternohyoideus",
+"s": "Long, thin strap on the ventral surface of the neck, next to its partner on the midline.",
+"o": "Manubrium of the sternum and first costal cartilage.",
+"i": "Basihyoid bone.",
+"a": "Draws the hyoid apparatus and the root of the tongue caudally, as in swallowing.",
+"n": "Ventral branches of the first cervical nerves.",
+"c": "In a ventral approach to the neck, for example to the trachea or the thyroid gland, the two muscles are separated along the midline."
+},
+"ar": {
+"t": "القصّية اللامية",
+"s": "شريط طويل رقيق على السطح البطني للرقبة قرب الخط الناصف.",
+"o": "قبضة القص والغضروف الضلعي الأول.",
+"i": "العظم اللامي القاعدي.",
+"a": "تسحب الجهاز اللامي وجذر اللسان ذيليًا كما في البلع.",
+"n": "الفروع البطنية لأولى الأعصاب الرقبية.",
+"c": "في المدخل البطني إلى الرغامى أو الدرقية تُفصل العضلتان على الخط الناصف."
+}
+},
+{
+"id": "sternum",
+"f": [
+{
+"ref": "H31",
+"en": "The first costal cartilage joins the manubrium itself; the other sternal ones meet the cartilage between sternebrae.",
+"ar": "يتصل الغضروف الضلعي الأول بالقبضة نفسها، أما بقية الغضاريف القصية فتلتقي بالغضروف بين القطع القصية."
+}
+],
+"sys": "skeletal",
+"nav": "Sternum",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Sternum",
+"s": "Unpaired bone of the floor of the thorax, formed in the cat by eight sternebrae from the manubrium to the xiphoid process. It receives the cartilages of the first nine pairs of ribs.",
+"c": "The intersternebral cartilages ossify with age.\nCostal cartilages 2 to 9 articulate at the costal notches, level with the intersternebral spaces.\nThe linea alba inserts on the xiphoid cartilage.\nSevere pectus excavatum is corrected while the cartilages are still pliable.\nMineralisation of the costal cartilages is normal in older cats."
+},
+"ar": {
+"t": "القص",
+"s": "ثماني قطع من القبضة إلى الناتئ الرهابي، يستقبل غضاريف الأزواج التسعة الأولى من الأضلاع.",
+"c": "يُصحح تقعر الصدر الشديد ما دامت الغضاريف لينة."
+}
+},
+{
+"id": "stomach",
+"b": {
+"lv": "n",
+"ref": "H100,H159",
+"en": "All three branches of the coeliac artery (a. celiaca): hepatic, left gastric and splenic.",
+"ar": "الفروع الثلاثة للشريان الزلاقي (a. celiaca): الكبدي والمعدي الأيسر والطحالي."
+},
+"f": [
+{
+"ref": "H159",
+"en": "Moderately full, it lies entirely in the left half of the abdomen, with the pylorus near the midline. The whole lining is glandular.",
+"ar": "وهي متوسطة الامتلاء تقع كلها في النصف الأيسر من البطن والبواب قرب الخط الناصف. وبطانتها كلها غدية."
+}
+],
+"sys": "visceral",
+"nav": "Ventriculus (gaster)",
+"region": "digestive",
+"paired": false,
+"color": "#D58E7C",
+"fid": "scan",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Stomach",
+"s": "Dilated part of the digestive tube between the esophagus and the duodenum. In the cat it is small and J-shaped, suited to many small meals a day; it lies in the left cranial abdomen, behind the liver.",
+"c": "The pylorus lies close to the midline, more medial than in the dog.\nFrequent vomiting of trichobezoars is not normal.\nThe base of the tongue should always be checked in a vomiting cat.\nGastric lymphoma is the most common gastric neoplasm of the cat.\nGastric dilatation-volvulus is exceptional in the cat."
+},
+"ar": {
+"t": "المعدة",
+"s": "صغيرة بشكل حرف J، تناسب وجبات صغيرة متعددة، خلف الكبد في البطن القحفي الأيسر.",
+"c": "يجب فحص قاعدة اللسان دائمًا في القط الذي يتقيأ."
+}
+},
+{
+"id": "supraspinatus",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Suprascapular artery (a. suprascapularis) to the cranial scapular region, and the subscapular artery to the rest of the shoulder.",
+"ar": "الشريان فوق الكتفي (a. suprascapularis) لمنطقة الكتف القحفية، والشريان تحت الكتفي لبقية الكتف."
+},
+"chk": {
+"oi": "G84",
+"n": "H216"
+},
+"x": {
+"en": "Dyce p. 84 places the insertion on both tubercles of the humerus, in a description shared by all species. König p. 190 agrees with our text: in carnivores one tendon, on the greater tubercle only; two tubercles applies to the other domestic mammals.",
+"ar": "يضع Dyce (ص 84) المرتكز على حدبتي العضد كلتيهما، في وصف عام لكل الأنواع. ويوافق König (ص 190) النص الأصلي: وتر واحد على الحديبة الكبرى فقط في اللواحم، أما الحدبتان ففي بقية الثدييات الأليفة."
+},
+"sys": "muscular",
+"nav": "M. supraspinatus",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#B44A3C",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Supraspinatus",
+"s": "Fills the supraspinous fossa of the scapula and extends the shoulder.",
+"o": "Supraspinous fossa (fossa supraspinata) and spine of the scapula.",
+"i": "Greater tubercle of the humerus (tuberculum majus).",
+"a": "Extends and stabilises the shoulder.",
+"n": "Suprascapular nerve (n. suprascapularis).",
+"c": "Injury to the suprascapular nerve causes atrophy of the supraspinatus and infraspinatus, and the spine of the scapula becomes very prominent.\nIt happens, for example, in brachial plexus injuries after a road accident."
+},
+"ar": {
+"t": "فوق الشوكة",
+"s": "تملأ الحفرة فوق الشوكة وتبسط الكتف.",
+"o": "الحفرة فوق الشوكة وشوكة لوح الكتف.",
+"i": "الحديبة الكبرى لعظم العضد.",
+"a": "تبسط الكتف وتثبّته.",
+"n": "العصب فوق الكتف (n. suprascapularis).",
+"c": "إصابة العصب فوق الكتف، كما في رضوح الضفيرة العضدية، تضمرها مع تحت الشوكة."
+}
+},
+{
+"id": "tarsus",
+"f": [
+{
+"ref": "D498",
+"en": "On oblique radiographs a wide gap between tibia and fibula at the hock is normal, not a luxation.",
+"ar": "في الصور المائلة تكون الفجوة الواسعة بين الظنبوب والشظية عند العرقوب طبيعية وليست خلعًا."
+}
+],
+"sys": "skeletal",
+"nav": "Ossa tarsi",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Tarsus",
+"s": "Seven short bones between the leg and the metatarsus. The calcaneus forms the point of the hock, where the common calcaneal tendon inserts.",
+"c": "The trochlea of the talus forms the tarsocrural joint, where almost all tarsal movement occurs.\nThe sustentaculum tali guides the tendon of the deep digital flexor.\nA plantigrade stance is a classic sign of diabetic neuropathy in the cat.\nScottish Fold osteochondrodysplasia causes plantar exostoses on the tarsus and metatarsus.\nShearing injuries of the tarsus after road accidents are often open."
+},
+"ar": {
+"t": "عظام الرصغ (العرقوب)",
+"s": "سبعة عظام قصيرة. يشكل العقب قمة العرقوب حيث يرتكز الوتر العقبي المشترك.",
+"c": "الوقفة على العقب علامة كلاسيكية لاعتلال الأعصاب السكري في القط."
+}
+},
+{
+"id": "temporalis",
+"b": {
+"lv": "r",
+"ref": "H92",
+"en": "Superficial temporal artery (a. temporalis superficialis), to the temporal region.",
+"ar": "الشريان الصدغي السطحي (a. temporalis superficialis)، للمنطقة الصدغية."
+},
+"chk": {
+"oi": "H48",
+"n": "H48"
+},
+"sys": "muscular",
+"nav": "M. temporalis",
+"region": "head",
+"paired": true,
+"color": "#A3402F",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Temporalis",
+"s": "Powerful masticatory muscle that fills the temporal fossa and closes the mouth.",
+"o": "Temporal fossa, external sagittal crest and nuchal crest.",
+"i": "Coronoid process of the mandible.",
+"a": "Elevates the mandible and closes the mouth.",
+"n": "Mandibular nerve (n. mandibularis), a branch of the trigeminal nerve (cranial nerve V).",
+"c": "It is palpated over the skull for muscle condition scoring.\nIts atrophy is common in older cats and in chronic diseases such as chronic kidney disease, hyperthyroidism or neoplasia."
+},
+"ar": {
+"t": "الصدغية",
+"s": "عضلة مضغ قوية تملأ الحفرة الصدغية.",
+"o": "الحفرة الصدغية والعرف السهمي الخارجي والعرف القفوي.",
+"i": "الناتئ المنقاري للفك السفلي.",
+"a": "ترفع الفك السفلي وتغلق الفم.",
+"n": "العصب الفكي السفلي (n. mandibularis) من العصب ثلاثي التوائم (V).",
+"c": "تُجسّ لتقييم الحالة العضلية، وضمورها شائع في القطط المسنة وفي الأمراض المزمنة كمرض الكلى المزمن وفرط الدرقية."
+}
+},
+{
+"id": "tensor-fasciae-latae",
+"b": {
+"lv": "r",
+"ref": "H106,D250",
+"en": "First lateral branch of the femoral artery, to the cranial thigh muscles. The cat atlas prints it as \"lateral circumflex iliac\"; Dyce lists it as the lateral circumflex femoral artery.",
+"ar": "الفرع الوحشي الأول للشريان الفخذي، لعضلات الفخذ القحفية. سمّاه أطلس القط «المنعطف الحرقفي الوحشي»، وهو في Dyce المنعطف الفخذي الوحشي."
+},
+"chk": {
+"oi": "G95",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. tensor fasciae latae",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#B85A47",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Tensor fasciae latae",
+"s": "Muscle of the craniolateral thigh that tenses the fascia lata.",
+"o": "Tuber coxae and the cranial half of the ventral border of the ilium.",
+"i": "Fascia lata and, through it, the patella.",
+"a": "Flexes the hip and extends the stifle by tensing the fascia lata.",
+"n": "Cranial gluteal nerve (n. gluteus cranialis)."
+},
+"ar": {
+"t": "موترة اللفافة العريضة",
+"s": "عضلة مثلثة في الجهة القحفية الوحشية للفخذ.",
+"o": "الحدبة الحرقفية والنصف القحفي من الحافة البطنية للحرقفة.",
+"i": "اللفافة العريضة، وعبرها الرضفة.",
+"a": "تثني الورك وتبسط الركبة بشدّ اللفافة العريضة.",
+"n": "العصب الألوي القحفي (n. gluteus cranialis)."
+}
+},
+{
+"id": "teres-major",
+"b": {
+"lv": "r",
+"ref": "H96",
+"en": "Subscapular artery (a. subscapularis) and its caudal circumflex humeral branch.",
+"ar": "الشريان تحت الكتفي (a. subscapularis) وفرعه المنعطف العضدي الذيلي."
+},
+"chk": {
+"oi": "G85",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. teres major",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#AD4B3E",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Teres major",
+"s": "Muscle along the caudal border of the scapula, on the medial side of the shoulder.",
+"o": "Caudal angle and adjacent caudal border of the scapula.",
+"i": "Teres major tuberosity on the medial surface of the humerus, together with the latissimus dorsi.",
+"a": "Flexes the shoulder joint and draws the humerus caudally.",
+"n": "Axillary nerve (n. axillaris)."
+},
+"ar": {
+"t": "المدورة الكبيرة",
+"s": "عضلة على الحافة الذيلية للوح الكتف، في الجهة الإنسية للكتف.",
+"o": "الزاوية الذيلية للوح الكتف والحافة الذيلية المجاورة.",
+"i": "حدبة المدورة الكبيرة على السطح الإنسي للعضد مع العريضة الظهرية.",
+"a": "تثني الكتف وتسحب العضد ذيليًا.",
+"n": "العصب الإبطي (n. axillaris)."
+}
+},
+{
+"id": "thyroid",
+"b": {
+"lv": "n",
+"ref": "H130",
+"en": "Cranial thyroid artery (a. thyroidea cranialis). Most cats have no caudal thyroid artery.",
+"ar": "الشريان الدرقي القحفي (a. thyroidea cranialis). ولا يوجد الدرقي الذيلي في معظم القطط."
+},
+"f": [
+{
+"ref": "D404",
+"en": "Each lobe is about 2 cm long and 0.3 cm wide.",
+"ar": "طول كل فص نحو 2 سم وعرضه 0.3 سم."
+},
+{
+"ref": "H130-131",
+"en": "Normally it cannot be felt. In thyroidectomy, preserve the external parathyroid and its blood supply to avoid low calcium.",
+"ar": "لا تُجس في الحالة الطبيعية. وعند استئصالها يجب الحفاظ على الغدة جار الدرقية الخارجية وترويتها لتجنب نقص الكالسيوم."
+}
+],
+"sys": "visceral",
+"nav": "Glandula thyroidea",
+"region": "endocrine-lymphatic",
+"paired": true,
+"color": "#A3473B",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-viscera",
+"en": {
+"t": "Thyroid gland",
+"s": "Endocrine gland of two elongated lobes, on either side of the first tracheal rings, caudal to the larynx. In the cat it is the source of the most common endocrinopathy, hyperthyroidism.",
+"c": "In the cat the two lobes are normally not joined by an isthmus.\nEach lobe has two parathyroid glands, one external and one internal.\nHyperthyroidism affects both lobes in about 70% of cases.\nRadioiodine (I-131) is the curative treatment of choice.\nHyperfunctional ectopic thyroid tissue explains some failures of thyroidectomy."
+},
+"ar": {
+"t": "الغدة الدرقية",
+"s": "فصان متطاولان على جانبي الحلقات الرغامية الأولى، لا يصل بينهما برزخ عادة.",
+"c": "فرط الدرقية أكثر اعتلالات الغدد الصم شيوعًا في القط، ويصيب الفصين في نحو 70% من الحالات."
+}
+},
+{
+"id": "tibia",
+"f": [
+{
+"ref": "D492",
+"en": "The cat can straighten its stifle considerably further than the dog, whose joint opens to about 150°.",
+"ar": "يستطيع القط بسط ركبته أكثر بكثير من الكلب الذي لا تنفتح ركبته إلى أكثر من نحو 150°."
+}
+],
+"sys": "skeletal",
+"nav": "Tibia",
+"region": "pelvic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Tibia",
+"s": "Main bone of the leg. It articulates with the femur at the stifle and with the talus at the tarsus, and carries almost all the weight of the segment.",
+"c": "Its medial surface is subcutaneous and can be felt directly under the skin.\nWith so little muscle cover, many tibial fractures are open.\nThe meniscal ossicle in the medial meniscus is normal on feline stifle radiographs.\nCranial cruciate ligament rupture usually affects overweight cats, often without clear trauma.\nThe tibial tuberosity receives the patellar ligament."
+},
+"ar": {
+"t": "الظنبوب",
+"s": "عظم الساق الرئيسي، يحمل معظم الوزن بين الركبة والرصغ.",
+"c": "سطحه الإنسي تحت الجلد مباشرة، فكثير من كسوره مفتوحة."
+}
+},
+{
+"id": "tibialis-cranialis",
+"b": {
+"lv": "r",
+"ref": "H107",
+"en": "Cranial tibial artery (a. tibialis cranialis), to the craniolateral leg muscles.",
+"ar": "الشريان الظنبوبي القحفي (a. tibialis cranialis)، لعضلات الساق القحفية الوحشية."
+},
+"chk": {
+"oi": "G97",
+"n": "H217"
+},
+"sys": "muscular",
+"nav": "M. tibialis cranialis",
+"region": "pelvic-limb",
+"paired": true,
+"color": "#B1493B",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Tibialis cranialis",
+"s": "The most cranial muscle of the leg; flexes the tarsus.",
+"o": "- proximal end of the tibia, on the cranial border and lateral surface\n- head of the fibula\n- interosseous membrane",
+"i": "Medial side of the distal tarsus, on the rudimentary metatarsal bone I.",
+"a": "Flexes the tarsus.",
+"n": "Common fibular or common peroneal nerve (n. fibularis communis).",
+"c": "In the neurological examination its belly is tapped to elicit tarsal flexion. This is the cranial tibial reflex, which tests the fibular nerve.\nIn feline aortic thromboembolism, this muscle and the gastrocnemius become firm and painful from ischaemia."
+},
+"ar": {
+"t": "الظنبوبية القحفية",
+"s": "أكثر عضلات الساق قحفيةً، تثني الرصغ.",
+"o": "الحافة القحفية والسطح الوحشي لأعلى الظنبوب، ورأس الشظية، والغشاء بين العظمين.",
+"i": "الجهة الإنسية للرصغ البعيد عند عظم المشط I الأثري.",
+"a": "تثني الرصغ.",
+"n": "العصب الشظوي المشترك (n. fibularis communis).",
+"c": "يُنقر بطنها في الفحص العصبي لاختبار العصب الشظوي. وتصبح مع الساقية صلبة ومؤلمة في الانصمام الخثاري الأبهري."
+}
+},
+{
+"id": "trachea",
+"f": [
+{
+"ref": "H141",
+"en": "It has about 40 rings (38–43). For tracheostomy, part the sternohyoid muscles and cut across an annular ligament, not a ring.",
+"ar": "فيها نحو 40 حلقة (38–43). وعند فغرها تُباعد العضلتان القصيتان اللاميتان ويُشق الرباط الحلقي عرضًا لا الحلقة نفسها."
+}
+],
+"sys": "visceral",
+"nav": "Trachea",
+"region": "respiratory",
+"paired": false,
+"color": "#E6D7C3",
+"fid": "illustrative",
+"src": "vet-atlas-procedural-viscera",
+"en": {
+"t": "Trachea",
+"s": "Cartilaginous tube that carries air from the larynx to the principal bronchi. It runs along the ventral neck and the cranial mediastinum to the heart base.",
+"c": "The tracheal cartilages are C-shaped rings of hyaline cartilage, open dorsally.\nIn carnivores the trachealis muscle attaches to the outer surface of the cartilages.\nThe feline larynx is prone to laryngospasm, so topical lidocaine is applied before intubation.\nAn overinflated cuff can cause a tracheal tear, with subcutaneous emphysema days later.\nTracheal collapse is rare in the cat, unlike the dog."
+},
+"ar": {
+"t": "الرغامى",
+"s": "أنبوب من حلقات غضروفية بشكل C من الحنجرة إلى القصبتين الرئيسيتين.",
+"c": "حنجرة القط سريعة التشنج، لذلك يوضع ليدوكايين موضعي قبل التنبيب. وفرط نفخ الكفة قد يمزق الرغامى."
+}
+},
+{
+"id": "trapezius",
+"b": {
+"lv": "r",
+"ref": "H88",
+"en": "Superficial cervical artery (a. cervicalis superficialis), to the muscles of the neck and scapula.",
+"ar": "الشريان الرقبي السطحي (a. cervicalis superficialis)، لعضلات الرقبة والكتف."
+},
+"chk": {
+"oi": "G83",
+"n": "G83"
+},
+"sys": "muscular",
+"nav": "M. trapezius",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#B24B3E",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Trapezius",
+"s": "Thin muscular sheet joining the dorsal midline of the neck and thorax to the spine of the scapula.",
+"o": "Median fibrous raphe of the neck and spinous processes of the thoracic vertebrae.",
+"i": "Spine of the scapula (spina scapulae), including the metacromion.",
+"a": "Elevates and abducts the thoracic limb.\nThe cervical part draws the scapula craniodorsally, the thoracic part caudodorsally.",
+"n": "Dorsal branch of the accessory nerve (n. accessorius, cranial nerve XI).",
+"c": "It lies under the skin of the interscapular region, for years the usual site for vaccines and injections in the cat.\nInjection-site sarcomas here are hard to remove with wide margins. For that reason current guidelines recommend vaccinating in the distal limbs or the tail."
+},
+"ar": {
+"t": "شبه المنحرفة",
+"s": "صفيحة مثلثة رقيقة تصل الخط الظهري للرقبة والحارك بشوكة الكتف.",
+"o": "الرفاء الليفي الناصف للرقبة والنواتئ الشوكية للفقرات الصدرية.",
+"i": "شوكة لوح الكتف بما فيها بعد الأخرم.",
+"a": "ترفع الطرف الأمامي وتبعّده. الجزء الرقبي يسحب اللوح قحفيًا ظهريًا والصدري ذيليًا ظهريًا.",
+"n": "الفرع الظهري للعصب الإضافي (n. accessorius، XI).",
+"c": "تقع تحت جلد ما بين الكتفين حيث تصعب إزالة ساركوما موضع الحقن بحواف واسعة؛ لذلك يُنصح بالتلقيح في أسفل الأطراف أو الذيل."
+}
+},
+{
+"id": "triceps-brachii",
+"b": {
+"lv": "n",
+"ref": "H96",
+"en": "Deep brachial artery (a. profunda brachii), running with the radial nerve.",
+"ar": "الشريان العضدي العميق (a. profunda brachii)، ويسير مع العصب الكعبري."
+},
+"chk": {
+"oi": "H60",
+"n": "H216"
+},
+"sys": "muscular",
+"nav": "M. triceps brachii",
+"region": "thoracic-limb",
+"paired": true,
+"color": "#A9443A",
+"fid": "modeled",
+"src": "westerly-feline-ecorche",
+"en": {
+"t": "Triceps brachii",
+"s": "Large muscle mass caudal to the humerus; the main extensor of the elbow.",
+"o": "- Long head (caput longum). Caudal border of the scapula. The only head that crosses the shoulder.\n- Lateral head (caput laterale). Tricipital line on the lateral surface of the proximal humerus.\n- Medial head (caput mediale). Medial surface of the humerus.\n- Accessory head (caput accessorium). Shaft of the humerus. The medial head also has a short distal part.",
+"i": "Olecranon tuber (tuber olecrani) of the ulna.",
+"a": "Extends the elbow and supports body weight when standing.\nThe long head also flexes the shoulder.",
+"n": "Radial nerve (n. radialis).",
+"c": "Brachial plexus avulsion after road accidents is common in the cat.\nWhen it involves the caudal roots (C7–T1), which form the radial nerve, the cat cannot extend the elbow or bear weight on the limb, and knuckles over onto the dorsum of the paw."
+},
+"ar": {
+"t": "ثلاثية الرؤوس العضدية",
+"s": "كتلة عضلية كبيرة خلف العضد، وهي الباسطة الرئيسية للمرفق.",
+"o": "الرأس الطويل: الحافة الذيلية للوح الكتف، وهو الوحيد الذي يعبر الكتف. الرأس الوحشي: الخط الثلاثي على أعلى العضد. الرأس الإنسي: السطح الإنسي للثلث القريب من العضد.\n- الرأس الإضافي (caput accessorium): جسم العضد. وللرأس الإنسي جزء قصير قاصٍ.",
+"i": "حدبة الزُّج في الزند.",
+"a": "تبسط المرفق وتحمل وزن الجسم وقوفًا، والرأس الطويل يثني الكتف أيضًا.",
+"n": "العصب الكعبري (n. radialis).",
+"c": "قلع الضفيرة العضدية بعد حوادث الطرق شائع في القط. إصابة الجذور الذيلية (C7–T1) تمنع بسط المرفق وحمل الوزن."
+}
+},
+{
+"id": "ulna",
+"f": [
+{
+"ref": "H34",
+"en": "A fairly wide gap between the lower ends of radius and ulna is normal on radiographs.",
+"ar": "الفجوة الواسعة نسبيًا بين الطرفين السفليين للكعبرة والزند طبيعية على الأشعة."
+}
+],
+"sys": "skeletal",
+"nav": "Ulna",
+"region": "thoracic-limb",
+"paired": true,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Ulna",
+"s": "Bone of the forearm lying caudolateral to the radius. It forms the olecranon, the point of the elbow, and articulates with the humerus through the trochlear notch.",
+"c": "The olecranon forms the palpable point of the elbow and receives the triceps brachii.\nThe anconeal process fits into the olecranon fossa of the humerus when the elbow is extended.\nIn the cat it keeps a complete body down to the carpus, around which the radius turns.\nOlecranon fractures are repaired with pins and a tension-band wire.\nElbow osteoarthritis is very common in older cats."
+},
+"ar": {
+"t": "الزند",
+"s": "عظم ذيلي وحشي للكعبرة، يشكل الزُّج ويحتفظ في القط بجسم كامل حتى الرسغ.",
+"c": "الزُّج هو قمة المرفق المجسوسة وموضع ارتكاز ثلاثية الرؤوس."
+}
+},
+{
+"id": "urinary-bladder",
+"b": {
+"lv": "n",
+"ref": "H110-111",
+"en": "Cranial vesical artery (from the umbilical); the caudal part from the prostatic or vaginal artery.",
+"ar": "الشريان المثاني القحفي (من السري)، والجزء الذيلي من الشريان البروستاتي أو المهبلي."
+},
+"f": [
+{
+"ref": "H173",
+"en": "It always lies at least partly in the abdomen, which makes cystocentesis easier.",
+"ar": "تبقى دائمًا داخل البطن ولو جزئيًا، وهذا يسهّل بزلها."
+},
+{
+"ref": "H173",
+"en": "Blockage is far commoner in males because the penile urethra is long and narrow.",
+"ar": "الانسداد أكثر بكثير في الذكور لأن الإحليل القضيبي طويل وضيق."
+}
+],
+"sys": "visceral",
+"nav": "Vesica urinaria",
+"region": "urinary",
+"paired": false,
+"color": "#E8C6A4",
+"fid": "scan",
+"src": "pixelbeaker-feline-digestive",
+"en": {
+"t": "Urinary bladder",
+"s": "Pear-shaped urine reservoir. In the cat it stays within the abdomen even when empty, with a long neck that continues as the urethra.",
+"c": "Unlike the dog's, the feline bladder is abdominal even when empty.\nThe penile urethra is the narrowest part, where plugs and stones lodge.\nFeline idiopathic cystitis is the most common cause of lower urinary tract disease in young and middle-aged cats.\nUrethral obstruction produces hyperkalaemia, bradycardia and azotaemia.\nFeline struvite is usually sterile and can be dissolved by diet; oxalate cannot."
+},
+"ar": {
+"t": "المثانة البولية",
+"s": "كمثرية الشكل، تبقى داخل البطن حتى وهي فارغة، وعنقها طويل.",
+"c": "انسداد الإحليل يسبب فرط بوتاسيوم الدم وبطء القلب وآزوتيمية؛ وهو حالة طارئة."
+}
+},
+{
+"id": "vertebrae-caudal",
+"f": [
+{
+"ref": "H30",
+"en": "Usually 18–20. Manx cats may lack most or all of them, sometimes with serious nerve deficits.",
+"ar": "عددها عادة 18–20. وقد تغيب كلها أو معظمها في قطط المانكس، مع اضطرابات عصبية شديدة أحيانًا."
+}
+],
+"sys": "skeletal",
+"nav": "Vertebrae caudales",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Caudal vertebrae",
+"s": "The vertebrae of the tail, about twenty in the cat. The first ones keep a vertebral arch and processes; towards the tip they become simple cylindrical bodies.",
+"c": "The vertebral canal of the first caudals holds only the last nerve roots, not spinal cord.\nThe haemal arches protect the median caudal artery.\nSacrocaudal luxation causes a flaccid tail and urinary or faecal incontinence.\nA stiff tail is an early sign of Scottish Fold osteochondrodysplasia.\nVaccines go in the distal tail so that amputation with wide margins is possible."
+},
+"ar": {
+"t": "الفقرات الذيلية",
+"s": "نحو عشرين فقرة، الأولى لها قوس ونواتئ ثم تصبح أجسامًا أسطوانية بسيطة.",
+"c": "خلع المفصل العجزي الذيلي يسبب ذيلًا رخوًا وسلسًا بوليًا أو برازيًا."
+}
+},
+{
+"id": "vertebrae-cervical",
+"f": [
+{
+"ref": "H30",
+"en": "C6 is recognized on a lateral radiograph by its larger transverse processes, which project ventrally.",
+"ar": "تُعرف C6 في الصورة الجانبية بنواتئها المستعرضة الأكبر المتجهة بطنيًا."
+}
+],
+"sys": "skeletal",
+"nav": "Vertebrae cervicales III–VII",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Cervical vertebrae III–VII",
+"s": "The five caudal vertebrae of the neck. Short bodies, large articular processes and transverse processes pierced by the transverse foramen (except in C7).",
+"c": "From C3 to C6 the transverse foramen carries the vertebral artery and vein.\nThe ventral lamina of C6 is a landmark on lateral radiographs.\nThe seventh cervical has no transverse foramen and articulates with the first rib.\nHypervitaminosis A from liver-rich diets fuses the cervical vertebrae.\nVentroflexion of the neck usually reflects neuromuscular weakness, not vertebral disease."
+},
+"ar": {
+"t": "الفقرات الرقبية III–VII",
+"s": "الفقرات الخمس الذيلية للرقبة. تخترق نواتئها المستعرضة ثقبة، ما عدا C7.",
+"c": "فرط فيتامين A من غذاء غني بالكبد يلحم الفقرات الرقبية."
+}
+},
+{
+"id": "vertebrae-lumbar",
+"x": {
+"en": "End of the spinal cord: our text says about L7, Hudson & Hamilton p. 200 about S1. Dyce p. 414 reports L7 to S3 depending on the author, with the cranial limit likelier in adults.",
+"ar": "نهاية النخاع الشوكي: نحو L7 في النص الأصلي، ونحو S1 في Hudson & Hamilton (ص 200). وينقل Dyce (ص 414) مدى من L7 إلى S3 حسب المؤلف، والحد القحفي أرجح في البالغ."
+},
+"f": [
+{
+"ref": "D412",
+"en": "The space between L6 and L7 is also wide enough for injection into the vertebral canal.",
+"ar": "الحيز بين L6 وL7 واسع أيضًا بما يكفي للحقن في القناة الفقرية."
+}
+],
+"sys": "skeletal",
+"nav": "Vertebrae lumbales",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Lumbar vertebrae",
+"s": "The seven vertebrae of the loin, between the thorax and the sacrum. Long bodies and long cranioventrally directed transverse processes give the cat a very mobile lumbar spine.",
+"c": "They are the largest vertebrae of the column.\nThe transverse processes anchor the psoas, quadratus lumborum and abdominal aponeurosis.\nIn the cat the spinal cord ends at about L7, further caudally than in the dog.\nAt lumbosacral epidural, accidental intrathecal injection is more likely than in the dog.\nLumbosacral stenosis causes reluctance to jump and pelvic limb deficits."
+},
+"ar": {
+"t": "الفقرات القطنية",
+"s": "سبع فقرات طويلة الأجسام تمنح القط عمودًا قطنيًا شديد الحركة.",
+"c": "ينتهي النخاع الشوكي عند نحو L7، أبعد ذيليًا من الكلب، فيزداد احتمال الحقن داخل القراب عند التخدير القطني العجزي."
+}
+},
+{
+"id": "vertebrae-thoracic",
+"f": [
+{
+"ref": "H30",
+"en": "The anticlinal vertebra, where the spines change direction, is T11.",
+"ar": "الفقرة المضادة للميل، حيث يتغير اتجاه النواتئ الشوكية، هي T11."
+}
+],
+"sys": "skeletal",
+"nav": "Vertebrae thoracicae",
+"region": "axial",
+"paired": false,
+"color": null,
+"fid": "modeled",
+"src": "westerly-feline-skeleton",
+"en": {
+"t": "Thoracic vertebrae",
+"s": "The thirteen vertebrae of the back, each articulating with a pair of ribs. Tall spinous processes cranially, becoming shorter towards the lumbar region.",
+"c": "The head of each rib articulates between two consecutive vertebrae, except in the last ones.\nThe anticlinal vertebra, around T10–T11, has a nearly vertical spinous process.\nSpinal lymphoma is the most common tumour of the feline vertebral canal.\nThe anticlinal vertebra and the rib count help to locate lesions on radiographs."
+},
+"ar": {
+"t": "الفقرات الصدرية",
+"s": "ثلاث عشرة فقرة، تتمفصل كل منها مع زوج أضلاع.",
+"c": "الفقرة المضادة للميل نحو T10–T11، ناتئها الشوكي شبه قائم."
+}
+}
+]

@@ -1,0 +1,72 @@
+name: Build iPhone app
+
+# The web files are already built in ios/App/App/public.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ios-build]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Version
+        run: |
+          echo "APP_VERSION=$(node -p "require('./package.json').version")" >> "$GITHUB_ENV"
+          xcodebuild -version
+
+      - name: Build for the simulator
+        working-directory: ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" \
+            MARKETING_VERSION="$APP_VERSION" CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
+            CODE_SIGNING_ALLOWED=NO build | tail -40
+
+      - name: Open it in the simulator and take a picture
+        run: |
+          UDID=$(xcrun simctl list devices available -j | node -e "const d=JSON.parse(require('fs').readFileSync(0));for(const [r,l] of Object.entries(d.devices).reverse())if(/iOS/.test(r))for(const x of l)if(/iPhone/.test(x.name)){console.log(x.udid);process.exit()}")
+          xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$RUNNER_TEMP/sim/Build/Products/Release-iphonesimulator/App.app"
+          xcrun simctl launch "$UDID" com.vetref.app
+          sleep 40
+          xcrun simctl io "$UDID" screenshot "$RUNNER_TEMP/simulator.png"
+          xcrun simctl spawn "$UDID" launchctl list | grep -q com.vetref.app   # still running, not crashed
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vetref-ios-screenshot
+          path: ${{ runner.temp }}/simulator.png
+
+      # Unsigned: each iPhone needs it signed with an Apple account (see docs/IOS.md).
+      - name: Build the .ipa for a real iPhone (unsigned)
+        working-directory: ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphoneos \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/VetRef.xcarchive" \
+            MARKETING_VERSION="$APP_VERSION" CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
+            CODE_SIGNING_ALLOWED=NO archive | tail -40
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/VetRef.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa" && zip -qry "VetRef-$APP_VERSION-unsigned.ipa" Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vetref-ios-unsigned-ipa
+          path: ${{ runner.temp }}/ipa/*.ipa
